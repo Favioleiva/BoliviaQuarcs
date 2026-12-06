@@ -1,6 +1,18 @@
-# v1.1.1 technical candidate / candidato técnico
+# v1.1.1 — 2026-12-07
 
-Application transport only; scientific version 1.1.0-rc.5 and original identifiers unchanged. Local validation in progress; external assets and human publication pending.
+Technical transport and scientific distribution release; scientific version
+1.1.0-rc.5, all values, geography and interface preserved. Local and hosted
+acceptance tests pass. Public scientific assets are verified by SHA-256.
+The supervisor accepts all 20 criteria and the measured performance tradeoffs.
+Manual production publication is authorized. Formal Contract 16 closure follows
+successful production deployment and final verification. The project remains
+ACTIVE; Contract 17 is not initiated.
+
+Versión técnica de transporte y distribución científica; se conservan la versión
+1.1.0-rc.5, los valores, la geografía y la interfaz. Validación local y alojada
+completada. El supervisor acepta los 20 criterios y los compromisos de rendimiento.
+Publicación manual autorizada; cierre formal tras despliegue y verificación final
+de producción satisfactorios. El proyecto sigue ACTIVO; no se inicia el Contrato 17.
 
 # Changelog
 

@@ -32,8 +32,8 @@
     "bytes": 6430
   },
   "CHANGELOG.md": {
-    "sha256": "c07ea9fd24130bc3e562b1fc2eb1244595ccb03c8034c8d7eedd9d0d37666c0b",
-    "bytes": 7003
+    "sha256": "1537203074da755de93fa37a356c4e3ccd011e1fcdb612cf86ac60eb8cb48efd",
+    "bytes": 7724
   },
   "CITATION.cff": {
     "sha256": "a1b7de26e013acf6cfaede262e9936ceadef5b13602b66e67a41392304151dbc",
@@ -60,8 +60,8 @@
     "bytes": 3887
   },
   "DOWNLOAD_MANIFEST_v1.1.1.json": {
-    "sha256": "4780ff7121afe011e954910d62a8323d21cdf5671828e8abb1f6f03bc60a39ca",
-    "bytes": 5265626
+    "sha256": "5444a38240eb2db89e027af9305babe4681d05c5aa9bc53aa878bd90b549b12e",
+    "bytes": 5997975
   },
   "DOWNLOAD_ROUTE_MAP.csv": {
     "sha256": "4acae45945d6c372761b47e13c4b21f06518309afd77ad167a8a6800938a8ce3",
@@ -160,20 +160,20 @@
     "bytes": 6872
   },
   "README.md": {
-    "sha256": "35e8e83ab0011f4aecddea8c89e5d33a06b24555482e07db41d548a67ab8d908",
-    "bytes": 23110
+    "sha256": "6430a005a1c63c436b737db69bd81c7e6d37433e244d209d0c3fb6a9e296011a",
+    "bytes": 22893
   },
   "release.js": {
-    "sha256": "fa61d21d5baf1856934be714d76404f511d9733426bbc2f917176f2a8906d4f5",
-    "bytes": 10003
+    "sha256": "1a901eebf84a4e484e8c391bca0b20778078641579f074eb6391ad2a994c2f38",
+    "bytes": 10613
   },
   "release.json": {
-    "sha256": "da3d4fd00a05004a498b0b3a30a3211b15b5585419089e0a056b157d7f6ea473",
-    "bytes": 881
+    "sha256": "66a2c9f41f834621331d4b1170f7a90731fd01e342745c5fb2eb812aeab3a45e",
+    "bytes": 977
   },
   "release_history.json": {
-    "sha256": "7bd2c2de37df9a54f267a710655a2e19cbb88e4a880594ddef10dfbed1b05db4",
-    "bytes": 10124
+    "sha256": "fdffa63fb5aa517f42a64277b2bd232dacd0c7337682355dfd2dff71ca8fb484",
+    "bytes": 10496
   },
   "REPRODUCIBILITY.md": {
     "sha256": "58cad7ea3b3b104d62237be16a12a8d9dec09c9ddfc1555a069d8712582f35b4",

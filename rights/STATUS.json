@@ -15,7 +15,7 @@
   "authorization_scope": "Supervisor manual release authorized; SDSN municipal license documented; other source-specific conditions remain",
   "hosting_prerequisites": "ROOT_DIRECTORY_PRODUCTION_BRANCH_AND_GITHUB_LFS_CAPACITY_PENDING",
   "previous_publication_is_permission": false,
-  "inventory_sha256": "d01939cd4c337638f1b4051a6ae4a5da395b475fb94f996d956f6896f09d3e10",
+  "inventory_sha256": "9e720071fbc95bd3fb4a0cdb7fae0d6a58968cbc0f29bfd22affb809a59fd337",
   "case_counts": {
     "NO_SDSN_RESTRICTION_ESTABLISHED": 1610,
     "SDSN_MUNICIPAL_CC_BY_4_0_OTHER_SOURCE_TERMS_RETAINED": 704

@@ -1,26 +1,23 @@
-# Application candidate v1.1.1 / candidato de aplicación v1.1.1
+# Application v1.1.1 / aplicación v1.1.1
 
-This technical release uses lossless column transport and on-demand shared columns.
-Scientific values, original identifiers (including 1.1.0-rc.5), accepted definitions,
-geography, qualifications and the ES/EN interface remain unchanged. Original
-scientific files retain their filenames and bytes through compatible download
-routes. This candidate is under Contract 16 validation; it is not a published or
-human-accepted release.
+Human-accepted technical release after local and hosted validation. Lossless
+transport preserves scientific values, identifiers, definitions, geography,
+qualifications and the Spanish/English interface. The 2,264 scientific assets
+remain available through verified public releases and compatible legacy routes.
+Scientific baseline: v1.1.0 / 1.1.0-rc.5. All 20 Contract 16 criteria and measured
+performance tradeoffs are accepted. Manual publication is authorized; formal
+closure follows successful production deployment and verification. The project
+remains ACTIVE; Contract 17 is not initiated.
 
-Esta versión técnica usa columnas compactas sin pérdida y carga compartida bajo
-demanda. Se conservan los valores, identificadores originales, definiciones,
-geografía, salvedades e interfaz ES/EN. Las descargas científicas mantienen sus
-nombres y bytes. Candidato del Contrato 16; publicación y aceptación pendientes.
+Versión técnica autorizada tras validación local y alojada. Se conservan todos
+los valores, definiciones, geografía e interfaz ES/EN. Las 2.264 descargas
+científicas están verificadas y mantienen rutas compatibles. El supervisor acepta
+los 20 criterios y los compromisos de rendimiento. Publicación manual autorizada;
+cierre tras despliegue y verificación final. El proyecto sigue ACTIVO; sin Contrato 17.
 
+- [Scientific download manifest](DOWNLOAD_MANIFEST_v1.1.1.json)
 - [Transport specification](SERIALIZATION_SPEC.md)
-- [Versioned scientific download manifest](DOWNLOAD_MANIFEST_v1.1.1.json)
-- [Compatible download routes](DOWNLOAD_ROUTE_MAP.csv)
-- [Distribution, limits and cost assessment](DISTRIBUTION_AND_COST_ASSESSMENT.md)
-
-The static deployment is separate from the complete academic resource. Planned
-GitHub Release links require publication and anonymous verification before this
-application may replace v1.1.0. The preserved v1.1.0 repository remains available
-for rollback. No scientific reconstruction is required to build this application.
+- [Compatible routes](DOWNLOAD_ROUTE_MAP.csv)
 
 The historical README below documents the accepted scientific baseline.
 
