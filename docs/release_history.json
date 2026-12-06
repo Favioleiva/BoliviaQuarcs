@@ -1,5 +1,19 @@
 [
   {
+    "version": "1.1.1",
+    "date": "2026-12-06",
+    "title_es": "Optimización técnica sin cambios científicos",
+    "title_en": "Technical optimization with unchanged scientific content",
+    "changes_es": [
+      "Carga compacta sin pérdida de precisión; se conservan los valores, la interfaz y la versión científica 1.1.0-rc.5.",
+      "Distribución científica completa con manifiestos de integridad y uso local independiente. Candidato en validación; publicación pendiente."
+    ],
+    "changes_en": [
+      "Compact loading without precision loss; values, interface and scientific version 1.1.0-rc.5 are preserved.",
+      "Complete scientific distribution with integrity manifests and independent local use. Candidate under validation; publication pending."
+    ]
+  },
+  {
     "version": "1.1.0",
     "date": "2026-12-06",
     "title_es": "Observatorio censal de Bolivia",

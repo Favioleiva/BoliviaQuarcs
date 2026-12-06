@@ -2,7 +2,7 @@
 from pathlib import Path
 import json,subprocess,sys,argparse
 ROOT=Path(__file__).resolve().parents[1]
-GIT=['git','-c','safe.directory='+str(ROOT),'-C',str(ROOT)]
+GIT=['git','-c','safe.directory='+ROOT.as_posix(),'-C',str(ROOT)]
 def git(*args):return subprocess.check_output(GIT+list(args)).decode('utf-8')
 def validate(reader):
  history=json.loads(reader('docs/release_history.json'))

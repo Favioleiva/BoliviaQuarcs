@@ -1,3 +1,7 @@
+# v1.1.1 technical candidate / candidato técnico
+
+Application transport only; scientific version 1.1.0-rc.5 and original identifiers unchanged. Local validation in progress; external assets and human publication pending.
+
 # Changelog
 
 ## v1.1.0 — 2026-12-06

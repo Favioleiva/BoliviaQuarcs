@@ -1,3 +1,31 @@
+# Application candidate v1.1.1 / candidato de aplicación v1.1.1
+
+This technical release uses lossless column transport and on-demand shared columns.
+Scientific values, original identifiers (including 1.1.0-rc.5), accepted definitions,
+geography, qualifications and the ES/EN interface remain unchanged. Original
+scientific files retain their filenames and bytes through compatible download
+routes. This candidate is under Contract 16 validation; it is not a published or
+human-accepted release.
+
+Esta versión técnica usa columnas compactas sin pérdida y carga compartida bajo
+demanda. Se conservan los valores, identificadores originales, definiciones,
+geografía, salvedades e interfaz ES/EN. Las descargas científicas mantienen sus
+nombres y bytes. Candidato del Contrato 16; publicación y aceptación pendientes.
+
+- [Transport specification](SERIALIZATION_SPEC.md)
+- [Versioned scientific download manifest](DOWNLOAD_MANIFEST_v1.1.1.json)
+- [Compatible download routes](DOWNLOAD_ROUTE_MAP.csv)
+- [Distribution, limits and cost assessment](DISTRIBUTION_AND_COST_ASSESSMENT.md)
+
+The static deployment is separate from the complete academic resource. Planned
+GitHub Release links require publication and anonymous verification before this
+application may replace v1.1.0. The preserved v1.1.0 repository remains available
+for rollback. No scientific reconstruction is required to build this application.
+
+The historical README below documents the accepted scientific baseline.
+
+---
+
 ## Estado del proyecto / Project status
 
 **Proyecto / Project: ACTIVE. Contrato / Contract 15: CLOSED — ACCEPTED WITH QUALIFICATIONS.**
@@ -9,16 +37,6 @@ Futuras extensiones contractuales podrán incorporar nuevos censos de población
 The supervisor accepts v1.1.0 and closes Contract 15 only, with qualifications. The project remains ACTIVE as permanent, evolving scientific infrastructure. Contract 16 is not initiated and no additional development is authorized. Manual publication is authorized subject to applicable redistribution rights and verified hosting requirements; T20 is PASS: the SDSN CC BY 4.0 license is documented.
 
 Future contractual extensions may address new population and housing censuses, historical census information, indicators, methodological improvements, scientific corrections, technological updates and academic collaborations. This perspective does not authorize starting that work now.
-
-# Bolivia Census Observatory v1.1.0 — complete publication candidate
-
-**ES:** La aplicación completa permanece en `docs/`, con acceso directo. T20 PASS: licencia SDSN CC BY 4.0 documentada; ver RIGHTS.md. Los ajustes de alojamiento pendientes se confirman antes del push manual.
-
-**EN:** The complete application remains under `docs/` with direct access. T20 PASS: the source-specific SDSN CC BY 4.0 license is documented; see RIGHTS.md. Confirm remaining hosting settings before the manual push.
-
-Local: `python -m http.server 8000 --bind 127.0.0.1 --directory docs`. Git-based Vercel hosting: output `docs`, with Git LFS enabled. See `HOSTING.md` for root-directory alternatives and unresolved account settings. No cloud deployment has been executed.
-
----
 
 # Observatorio Censal de Bolivia / Bolivia Census Observatory
 
@@ -287,7 +305,7 @@ Reconocemos al **profesor Carlos Méndez y QuaRCS Lab** por la infraestructura d
 
 **T20 PASS — SDSN municipal geometry: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).** La licencia específica y su aplicabilidad están documentadas; se conservan la atribución a SDSN Bolivia, Carlos Méndez y QuaRCS Lab y las condiciones de las demás fuentes. / Source-specific licensing and applicability are documented; original-provider attribution and other source terms remain. See `RIGHTS.md` and the downloadable license notice. La entrega académica aceptada permanece intacta / The accepted academic release remains unchanged.
 
-[Nota y documentación descargable / Downloadable note](docs/CARTOGRAPHIC_REFERENCES.md) · [BibTeX](docs/cartographic_references.bib) · [Metadatos cartográficos / Cartographic metadata](docs/data/Geography/PROVENANCE.json).
+[Nota y documentación descargable / Downloadable note](CARTOGRAPHIC_REFERENCES.md) · [BibTeX](cartographic_references.bib) · [Metadatos cartográficos / Cartographic metadata](data/Geography/PROVENANCE.json).
 
 
-Actualización documental / Documentary update: 2026-12-06 — licencia SDSN verificada, T20 PASS. Evidencia y modificaciones: docs/SDSN_LICENSE_NOTICE.md.
+Actualización documental / Documentary update: 2026-12-06 — licencia SDSN verificada, T20 PASS. Evidencia y modificaciones: SDSN_LICENSE_NOTICE.md.

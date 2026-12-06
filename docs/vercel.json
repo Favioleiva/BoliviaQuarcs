@@ -2,5 +2,1048 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
   "buildCommand": "node build-preflight.cjs",
-  "outputDirectory": "."
+  "outputDirectory": ".",
+  "redirects": [
+    {
+      "source": "/data/Blocks/290AMC/:file",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-blocks-290amc/:file",
+      "permanent": false
+    },
+    {
+      "source": "/data/Blocks/339/:file",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-blocks-339/:file",
+      "permanent": false
+    },
+    {
+      "source": "/data/Blocks/343/:file",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-blocks-343/:file",
+      "permanent": false
+    },
+    {
+      "source": "/data/Blocks/native/:file",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-blocks-native/:file",
+      "permanent": false
+    },
+    {
+      "source": "/public/Blocks/290AMC/:file",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-public-blocks-290amc/:file",
+      "permanent": false
+    },
+    {
+      "source": "/public/Blocks/339/:file",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-public-blocks-339/:file",
+      "permanent": false
+    },
+    {
+      "source": "/public/Blocks/343/:file",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-public-blocks-343/:file",
+      "permanent": false
+    },
+    {
+      "source": "/data/Crosswalks/application_1976.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-crosswalks/application_1976.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Crosswalks/locked_assignments_1976.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-crosswalks/locked_assignments_1976.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Crosswalks/operational_290AMC.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-crosswalks/operational_290AMC.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Crosswalks/operational_339.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-crosswalks/operational_339.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Crosswalks/operational_343.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-crosswalks/operational_343.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Crosswalks/original_1976_to_339.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-crosswalks/original_1976_to_339.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Crosswalks/original_1976_to_amc.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-crosswalks/original_1976_to_amc.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Crosswalks/original_1992_1992_290AMC.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-crosswalks/original_1992_1992_290AMC.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Crosswalks/original_1992_1992_339.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-crosswalks/original_1992_1992_339.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Crosswalks/original_1992_1992_343.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-crosswalks/original_1992_1992_343.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Crosswalks/original_2001_2001_343m_290AMC.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-crosswalks/original_2001_2001_343m_290AMC.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Crosswalks/original_2001_2001_343m_339.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-crosswalks/original_2001_2001_343m_339.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Crosswalks/original_2001_2001_343m_343.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-crosswalks/original_2001_2001_343m_343.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Crosswalks/original_2012_2012_343m_290AMC.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-crosswalks/original_2012_2012_343m_290AMC.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Crosswalks/original_2012_2012_343m_339.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-crosswalks/original_2012_2012_343m_339.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Crosswalks/original_2012_2012_343m_343.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-crosswalks/original_2012_2012_343m_343.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Crosswalks/original_2012_2012_com_290AMC.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-crosswalks/original_2012_2012_com_290AMC.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Crosswalks/original_2012_2012_com_339.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-crosswalks/original_2012_2012_com_339.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Crosswalks/original_2024_2024_290AMC.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-crosswalks/original_2024_2024_290AMC.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Crosswalks/original_2024_2024_339.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-crosswalks/original_2024_2024_339.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Crosswalks/original_2024_2024_343.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-crosswalks/original_2024_2024_343.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Crosswalks/supplement_1976_343.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-crosswalks/supplement_1976_343.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Data/c14_55_original_values.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-data/c14_55_original_values.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Data/c14_72_original_values.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-data/c14_72_original_values.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Data/component_conservation.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-data/component_conservation.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Data/coverage_1976_architectures.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-data/coverage_1976_architectures.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Data/coverage_summary.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-data/coverage_summary.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Geography/290AMC.geojson",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-geography/290AMC.geojson",
+      "permanent": false
+    },
+    {
+      "source": "/data/Geography/339.geojson",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-geography/339.geojson",
+      "permanent": false
+    },
+    {
+      "source": "/data/Geography/343.geojson",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-geography/343.geojson",
+      "permanent": false
+    },
+    {
+      "source": "/data/Geography/PROVENANCE.json",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-geography/PROVENANCE.json",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/1976_predecessor_change_ledger.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/1976_predecessor_change_ledger.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/1976_predecessor_reconciliation.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/1976_predecessor_reconciliation.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/block_inventory.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/block_inventory.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/bounds_units_successor.json",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/bounds_units_successor.json",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/bridge_qualification_successor.json",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/bridge_qualification_successor.json",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/bridge_value_change_ledger.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/bridge_value_change_ledger.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/build_checks.json",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/build_checks.json",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/C12_accepted_qualifications.json",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/C12_accepted_qualifications.json",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/c12_five_census_definition_matrix.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/c12_five_census_definition_matrix.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/C13_accepted_qualifications.json",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/C13_accepted_qualifications.json",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/c14_55_original_coverage.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/c14_55_original_coverage.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/c14_aliases.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/c14_aliases.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/c14_original_dictionary_55.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/c14_original_dictionary_55.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/c14_original_dictionary_72.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/c14_original_dictionary_72.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/denominator_support_change_ledger.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/denominator_support_change_ledger.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/denominator_support_successor.json",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/denominator_support_successor.json",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/estimation_destination_bounds.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/estimation_destination_bounds.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/estimation_sensitivity.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/estimation_sensitivity.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/geography_case_ledger.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/geography_case_ledger.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/geography_policy.json",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/geography_policy.json",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/geometry_validation.json",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/geometry_validation.json",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/historical_integrity_17.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/historical_integrity_17.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/inherited_formula_aliases.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/inherited_formula_aliases.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/missingness_successor_changes.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/missingness_successor_changes.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/operational_policy.json",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/operational_policy.json",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/original_portfolio_127.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/original_portfolio_127.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/predecessor_reconciliation_scope.json",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/predecessor_reconciliation_scope.json",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/public_rights_status.json",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/public_rights_status.json",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/references_catalog.json",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/references_catalog.json",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/references_complete.bib",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/references_complete.bib",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/registry_counts.json",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/registry_counts.json",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/residential_bounds_rc3.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/residential_bounds_rc3.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/residential_remaining_exclusions.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/residential_remaining_exclusions.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/residential_restoration_ledger.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/residential_restoration_ledger.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/residential_sensitivity_rc3.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/residential_sensitivity_rc3.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/residential_sex_gap_bounds_rc3.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/residential_sex_gap_bounds_rc3.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/semantic_disposition_ledger.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/semantic_disposition_ledger.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/semantic_source_extracts.json",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/semantic_source_extracts.json",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/sensitivity_overlay_policy.json",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/sensitivity_overlay_policy.json",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/sensitivity_validation.json",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/sensitivity_validation.json",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/sex_gap_sensitivity_bounds.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/sex_gap_sensitivity_bounds.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/source_entity_label_successors.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/source_entity_label_successors.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/source_rules_five_censuses.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/source_rules_five_censuses.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/targeted_extraction_plan.json",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/targeted_extraction_plan.json",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/unidentified_sex_propagation.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/unidentified_sex_propagation.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/value_change_ledger.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/value_change_ledger.csv",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/version.json",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/version.json",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/water2024_authoritative_metadata.json",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/water2024_authoritative_metadata.json",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/water2024_witness.json",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/water2024_witness.json",
+      "permanent": false
+    },
+    {
+      "source": "/data/Metadata/water_holds_preserved.json",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-data-metadata/water_holds_preserved.json",
+      "permanent": false
+    },
+    {
+      "source": "/downloads/boundaries_290AMC_shapefile_v1.1.0.zip",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-downloads/boundaries_290AMC_shapefile_v1.1.0.zip",
+      "permanent": false
+    },
+    {
+      "source": "/downloads/boundaries_339_shapefile_v1.1.0.zip",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-downloads/boundaries_339_shapefile_v1.1.0.zip",
+      "permanent": false
+    },
+    {
+      "source": "/downloads/boundaries_343_shapefile_v1.1.0.zip",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-downloads/boundaries_343_shapefile_v1.1.0.zip",
+      "permanent": false
+    },
+    {
+      "source": "/downloads/census_complete_panels_v1.1.0.zip",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-downloads/census_complete_panels_v1.1.0.zip",
+      "permanent": false
+    },
+    {
+      "source": "/downloads/crosswalks_and_weights_v1.1.0.zip",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-downloads/crosswalks_and_weights_v1.1.0.zip",
+      "permanent": false
+    },
+    {
+      "source": "/downloads/dictionary_method_provenance_v1.1.0.zip",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-downloads/dictionary_method_provenance_v1.1.0.zip",
+      "permanent": false
+    },
+    {
+      "source": "/downloads/exact_only_research_panels_v1.1.0.zip",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-downloads/exact_only_research_panels_v1.1.0.zip",
+      "permanent": false
+    },
+    {
+      "source": "/downloads/extended_research_panels_v1.1.0.zip",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-downloads/extended_research_panels_v1.1.0.zip",
+      "permanent": false
+    },
+    {
+      "source": "/downloads/historical_research_panels_v1.1.0.zip",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-downloads/historical_research_panels_v1.1.0.zip",
+      "permanent": false
+    },
+    {
+      "source": "/downloads/metadata.json",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-downloads/metadata.json",
+      "permanent": false
+    },
+    {
+      "source": "/downloads/national_controls.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-downloads/national_controls.csv",
+      "permanent": false
+    },
+    {
+      "source": "/downloads/native_1976_C14_CSV_v1.1.0.zip",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-downloads/native_1976_C14_CSV_v1.1.0.zip",
+      "permanent": false
+    },
+    {
+      "source": "/downloads/native_all_censuses_components_CSV_v1.1.0.zip",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-downloads/native_all_censuses_components_CSV_v1.1.0.zip",
+      "permanent": false
+    },
+    {
+      "source": "/downloads/Panel339_counts_by_sex.parquet",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-downloads/Panel339_counts_by_sex.parquet",
+      "permanent": false
+    },
+    {
+      "source": "/downloads/Panel339_rates_by_sex.parquet",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-downloads/Panel339_rates_by_sex.parquet",
+      "permanent": false
+    },
+    {
+      "source": "/downloads/Panel343_counts_by_sex.parquet",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-downloads/Panel343_counts_by_sex.parquet",
+      "permanent": false
+    },
+    {
+      "source": "/downloads/Panel343_rates_by_sex.parquet",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-downloads/Panel343_rates_by_sex.parquet",
+      "permanent": false
+    },
+    {
+      "source": "/downloads/PanelAMC_counts_by_sex.parquet",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-downloads/PanelAMC_counts_by_sex.parquet",
+      "permanent": false
+    },
+    {
+      "source": "/downloads/PanelAMC_rates_by_sex.parquet",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-downloads/PanelAMC_rates_by_sex.parquet",
+      "permanent": false
+    },
+    {
+      "source": "/downloads/research_package_v1.1.0.zip",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-downloads/research_package_v1.1.0.zip",
+      "permanent": false
+    },
+    {
+      "source": "/downloads/sex_applicability_catalog.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-downloads/sex_applicability_catalog.csv",
+      "permanent": false
+    },
+    {
+      "source": "/downloads/water2024_native_code3_and_code8.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-downloads/water2024_native_code3_and_code8.csv",
+      "permanent": false
+    },
+    {
+      "source": "/Panel339/assets/interaction.js",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel339-assets/interaction.js",
+      "permanent": false
+    },
+    {
+      "source": "/Panel339/assets/megapanel_data.js",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel339-assets/megapanel_data.js",
+      "permanent": false
+    },
+    {
+      "source": "/Panel339/assets/sex_female.js",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel339-assets/sex_female.js",
+      "permanent": false
+    },
+    {
+      "source": "/Panel339/assets/sex_male.js",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel339-assets/sex_male.js",
+      "permanent": false
+    },
+    {
+      "source": "/Panel339/assets/sex_total.js",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel339-assets/sex_total.js",
+      "permanent": false
+    },
+    {
+      "source": "/Panel339/assignments_2024_affected10.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel339/assignments_2024_affected10.csv",
+      "permanent": false
+    },
+    {
+      "source": "/Panel339/code_bridge_2024_seven_corrections.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel339/code_bridge_2024_seven_corrections.csv",
+      "permanent": false
+    },
+    {
+      "source": "/Panel339/dictionary_2024_to_geo4bolivia339.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel339/dictionary_2024_to_geo4bolivia339.csv",
+      "permanent": false
+    },
+    {
+      "source": "/Panel339/harmonization_2001_summary.json",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel339/harmonization_2001_summary.json",
+      "permanent": false
+    },
+    {
+      "source": "/Panel339/intersections_2024_affected10.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel339/intersections_2024_affected10.csv",
+      "permanent": false
+    },
+    {
+      "source": "/Panel339/LEEME.txt",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel339/LEEME.txt",
+      "permanent": false
+    },
+    {
+      "source": "/Panel339/megapanel_counts_long.parquet",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel339/megapanel_counts_long.parquet",
+      "permanent": false
+    },
+    {
+      "source": "/Panel339/megapanel_dictionary.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel339/megapanel_dictionary.csv",
+      "permanent": false
+    },
+    {
+      "source": "/Panel339/megapanel_rates_long.parquet",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel339/megapanel_rates_long.parquet",
+      "permanent": false
+    },
+    {
+      "source": "/Panel339/population2024_six_reconstructed.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel339/population2024_six_reconstructed.csv",
+      "permanent": false
+    },
+    {
+      "source": "/Panel339/population_1992.png",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel339/population_1992.png",
+      "permanent": false
+    },
+    {
+      "source": "/Panel339/population_1992.svg",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel339/population_1992.svg",
+      "permanent": false
+    },
+    {
+      "source": "/Panel339/population_1992_en.png",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel339/population_1992_en.png",
+      "permanent": false
+    },
+    {
+      "source": "/Panel339/population_1992_en.svg",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel339/population_1992_en.svg",
+      "permanent": false
+    },
+    {
+      "source": "/Panel339/population_2001.png",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel339/population_2001.png",
+      "permanent": false
+    },
+    {
+      "source": "/Panel339/population_2001.svg",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel339/population_2001.svg",
+      "permanent": false
+    },
+    {
+      "source": "/Panel339/population_2001_en.png",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel339/population_2001_en.png",
+      "permanent": false
+    },
+    {
+      "source": "/Panel339/population_2001_en.svg",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel339/population_2001_en.svg",
+      "permanent": false
+    },
+    {
+      "source": "/Panel339/population_2012.png",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel339/population_2012.png",
+      "permanent": false
+    },
+    {
+      "source": "/Panel339/population_2012.svg",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel339/population_2012.svg",
+      "permanent": false
+    },
+    {
+      "source": "/Panel339/population_2012_en.png",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel339/population_2012_en.png",
+      "permanent": false
+    },
+    {
+      "source": "/Panel339/population_2012_en.svg",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel339/population_2012_en.svg",
+      "permanent": false
+    },
+    {
+      "source": "/Panel339/population_2024.png",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel339/population_2024.png",
+      "permanent": false
+    },
+    {
+      "source": "/Panel339/population_2024.svg",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel339/population_2024.svg",
+      "permanent": false
+    },
+    {
+      "source": "/Panel339/population_2024_en.png",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel339/population_2024_en.png",
+      "permanent": false
+    },
+    {
+      "source": "/Panel339/population_2024_en.svg",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel339/population_2024_en.svg",
+      "permanent": false
+    },
+    {
+      "source": "/Panel339/population_panel_1992_2024_long.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel339/population_panel_1992_2024_long.csv",
+      "permanent": false
+    },
+    {
+      "source": "/Panel339/population_panel_1992_2024_long.parquet",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel339/population_panel_1992_2024_long.parquet",
+      "permanent": false
+    },
+    {
+      "source": "/Panel339/population_panel_1992_2024_wide.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel339/population_panel_1992_2024_wide.csv",
+      "permanent": false
+    },
+    {
+      "source": "/Panel339/population_panel_geo4bolivia339.geojson",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel339/population_panel_geo4bolivia339.geojson",
+      "permanent": false
+    },
+    {
+      "source": "/Panel339/population_panel_geo4bolivia339.gpkg",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel339/population_panel_geo4bolivia339.gpkg",
+      "permanent": false
+    },
+    {
+      "source": "/Panel339/population_panel_overview.png",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel339/population_panel_overview.png",
+      "permanent": false
+    },
+    {
+      "source": "/Panel339/population_panel_overview_en.png",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel339/population_panel_overview_en.png",
+      "permanent": false
+    },
+    {
+      "source": "/Panel339/README_EN.txt",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel339/README_EN.txt",
+      "permanent": false
+    },
+    {
+      "source": "/Panel339/references.bib",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel339/references.bib",
+      "permanent": false
+    },
+    {
+      "source": "/Panel339/references_catalog.json",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel339/references_catalog.json",
+      "permanent": false
+    },
+    {
+      "source": "/Panel339/references_complete.bib",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel339/references_complete.bib",
+      "permanent": false
+    },
+    {
+      "source": "/Panel339/referencias_2001_congeladas.bib",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel339/referencias_2001_congeladas.bib",
+      "permanent": false
+    },
+    {
+      "source": "/Panel339/validation.json",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel339/validation.json",
+      "permanent": false
+    },
+    {
+      "source": "/Panel343/assets/megapanel_data.js",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel343-assets/megapanel_data.js",
+      "permanent": false
+    },
+    {
+      "source": "/Panel343/assets/sex_female.js",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel343-assets/sex_female.js",
+      "permanent": false
+    },
+    {
+      "source": "/Panel343/assets/sex_male.js",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel343-assets/sex_male.js",
+      "permanent": false
+    },
+    {
+      "source": "/Panel343/assets/sex_total.js",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel343-assets/sex_total.js",
+      "permanent": false
+    },
+    {
+      "source": "/Panel343/megapanel_counts_long.parquet",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel343/megapanel_counts_long.parquet",
+      "permanent": false
+    },
+    {
+      "source": "/Panel343/megapanel_dictionary.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel343/megapanel_dictionary.csv",
+      "permanent": false
+    },
+    {
+      "source": "/Panel343/megapanel_rates_long.parquet",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panel343/megapanel_rates_long.parquet",
+      "permanent": false
+    },
+    {
+      "source": "/PanelAMC/amc_to_geo4bolivia339_bridge.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panelamc/amc_to_geo4bolivia339_bridge.csv",
+      "permanent": false
+    },
+    {
+      "source": "/PanelAMC/assets/megapanel_data.js",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panelamc-assets/megapanel_data.js",
+      "permanent": false
+    },
+    {
+      "source": "/PanelAMC/assets/sex_female.js",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panelamc-assets/sex_female.js",
+      "permanent": false
+    },
+    {
+      "source": "/PanelAMC/assets/sex_male.js",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panelamc-assets/sex_male.js",
+      "permanent": false
+    },
+    {
+      "source": "/PanelAMC/assets/sex_total.js",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panelamc-assets/sex_total.js",
+      "permanent": false
+    },
+    {
+      "source": "/PanelAMC/code_bridge_2024_seven_corrections.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panelamc/code_bridge_2024_seven_corrections.csv",
+      "permanent": false
+    },
+    {
+      "source": "/PanelAMC/diccionario_poblacion2001_mendez339_v1.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panelamc/diccionario_poblacion2001_mendez339_v1.csv",
+      "permanent": false
+    },
+    {
+      "source": "/PanelAMC/dictionary_1976_amc.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panelamc/dictionary_1976_amc.csv",
+      "permanent": false
+    },
+    {
+      "source": "/PanelAMC/intersections_2024_affected10.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panelamc/intersections_2024_affected10.csv",
+      "permanent": false
+    },
+    {
+      "source": "/PanelAMC/LEEME.txt",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panelamc/LEEME.txt",
+      "permanent": false
+    },
+    {
+      "source": "/PanelAMC/megapanel_counts_long.parquet",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panelamc/megapanel_counts_long.parquet",
+      "permanent": false
+    },
+    {
+      "source": "/PanelAMC/megapanel_dictionary.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panelamc/megapanel_dictionary.csv",
+      "permanent": false
+    },
+    {
+      "source": "/PanelAMC/megapanel_rates_long.parquet",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panelamc/megapanel_rates_long.parquet",
+      "permanent": false
+    },
+    {
+      "source": "/PanelAMC/population2024_six_reconstructed.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panelamc/population2024_six_reconstructed.csv",
+      "permanent": false
+    },
+    {
+      "source": "/PanelAMC/population_panel_amc_1976_2024.geojson",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panelamc/population_panel_amc_1976_2024.geojson",
+      "permanent": false
+    },
+    {
+      "source": "/PanelAMC/population_panel_amc_1976_2024.gpkg",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panelamc/population_panel_amc_1976_2024.gpkg",
+      "permanent": false
+    },
+    {
+      "source": "/PanelAMC/population_panel_amc_1976_2024_long.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panelamc/population_panel_amc_1976_2024_long.csv",
+      "permanent": false
+    },
+    {
+      "source": "/PanelAMC/population_panel_amc_1976_2024_long.parquet",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panelamc/population_panel_amc_1976_2024_long.parquet",
+      "permanent": false
+    },
+    {
+      "source": "/PanelAMC/population_panel_amc_1976_2024_shp.zip",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panelamc/population_panel_amc_1976_2024_shp.zip",
+      "permanent": false
+    },
+    {
+      "source": "/PanelAMC/population_panel_amc_1976_2024_wide.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panelamc/population_panel_amc_1976_2024_wide.csv",
+      "permanent": false
+    },
+    {
+      "source": "/PanelAMC/population_panel_overview.png",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panelamc/population_panel_overview.png",
+      "permanent": false
+    },
+    {
+      "source": "/PanelAMC/references.bib",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panelamc/references.bib",
+      "permanent": false
+    },
+    {
+      "source": "/PanelAMC/references_catalog.json",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panelamc/references_catalog.json",
+      "permanent": false
+    },
+    {
+      "source": "/PanelAMC/references_complete.bib",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panelamc/references_complete.bib",
+      "permanent": false
+    },
+    {
+      "source": "/PanelAMC/referencias_2001_congeladas.bib",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panelamc/referencias_2001_congeladas.bib",
+      "permanent": false
+    },
+    {
+      "source": "/PanelAMC/validation.json",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-panelamc/validation.json",
+      "permanent": false
+    },
+    {
+      "source": "/public/catalog_audit.json",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-public/catalog_audit.json",
+      "permanent": false
+    },
+    {
+      "source": "/public/catalog_duplicate_followup.json",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-public/catalog_duplicate_followup.json",
+      "permanent": false
+    },
+    {
+      "source": "/public/duplicate_disposition.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-public/duplicate_disposition.csv",
+      "permanent": false
+    },
+    {
+      "source": "/public/education_1976_qualification_ledger.csv.gz",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-public/education_1976_qualification_ledger.csv.gz",
+      "permanent": false
+    },
+    {
+      "source": "/public/HOUSEHOLD_CARE_PROXY.md",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-public/HOUSEHOLD_CARE_PROXY.md",
+      "permanent": false
+    },
+    {
+      "source": "/public/new_indicator_validation.json",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-public/new_indicator_validation.json",
+      "permanent": false
+    },
+    {
+      "source": "/public/new_indicators.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-public/new_indicators.csv",
+      "permanent": false
+    },
+    {
+      "source": "/public/new_indicators_dictionary.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-public/new_indicators_dictionary.csv",
+      "permanent": false
+    },
+    {
+      "source": "/public/R05_METHODOLOGY.md",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-public/R05_METHODOLOGY.md",
+      "permanent": false
+    },
+    {
+      "source": "/public/schooling_index_mappings.json",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-public/schooling_index_mappings.json",
+      "permanent": false
+    },
+    {
+      "source": "/public/schooling_input_pins.json",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-public/schooling_input_pins.json",
+      "permanent": false
+    },
+    {
+      "source": "/public/SCHOOLING_METHODOLOGY.md",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-public/SCHOOLING_METHODOLOGY.md",
+      "permanent": false
+    },
+    {
+      "source": "/public/schooling_native_controls.json",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-public/schooling_native_controls.json",
+      "permanent": false
+    },
+    {
+      "source": "/public/schooling_source_metadata.json",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-public/schooling_source_metadata.json",
+      "permanent": false
+    },
+    {
+      "source": "/public/temporal_continuity_matrix.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-public/temporal_continuity_matrix.csv",
+      "permanent": false
+    },
+    {
+      "source": "/public/temporal_interruptions.csv.gz",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-public/temporal_interruptions.csv.gz",
+      "permanent": false
+    },
+    {
+      "source": "/public/temporal_policy_rc5.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-public/temporal_policy_rc5.csv",
+      "permanent": false
+    },
+    {
+      "source": "/public/thematic_disposition.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-public/thematic_disposition.csv",
+      "permanent": false
+    },
+    {
+      "source": "/Sources/diccionario_poblacion2001_mendez339_v1.csv",
+      "destination": "https://github.com/Favioleiva/BoliviaQuarcs/releases/download/science-v1.1.0-sources/diccionario_poblacion2001_mendez339_v1.csv",
+      "permanent": false
+    }
+  ],
+  "headers": [
+    {
+      "source": "/runtime/v1/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    }
+  ]
 }

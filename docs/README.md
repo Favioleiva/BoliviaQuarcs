@@ -1,3 +1,31 @@
+# Application candidate v1.1.1 / candidato de aplicación v1.1.1
+
+This technical release uses lossless column transport and on-demand shared columns.
+Scientific values, original identifiers (including 1.1.0-rc.5), accepted definitions,
+geography, qualifications and the ES/EN interface remain unchanged. Original
+scientific files retain their filenames and bytes through compatible download
+routes. This candidate is under Contract 16 validation; it is not a published or
+human-accepted release.
+
+Esta versión técnica usa columnas compactas sin pérdida y carga compartida bajo
+demanda. Se conservan los valores, identificadores originales, definiciones,
+geografía, salvedades e interfaz ES/EN. Las descargas científicas mantienen sus
+nombres y bytes. Candidato del Contrato 16; publicación y aceptación pendientes.
+
+- [Transport specification](SERIALIZATION_SPEC.md)
+- [Versioned scientific download manifest](DOWNLOAD_MANIFEST_v1.1.1.json)
+- [Compatible download routes](DOWNLOAD_ROUTE_MAP.csv)
+- [Distribution, limits and cost assessment](DISTRIBUTION_AND_COST_ASSESSMENT.md)
+
+The static deployment is separate from the complete academic resource. Planned
+GitHub Release links require publication and anonymous verification before this
+application may replace v1.1.0. The preserved v1.1.0 repository remains available
+for rollback. No scientific reconstruction is required to build this application.
+
+The historical README below documents the accepted scientific baseline.
+
+---
+
 ## Estado del proyecto / Project status
 
 **Proyecto / Project: ACTIVE. Contrato / Contract 15: CLOSED — ACCEPTED WITH QUALIFICATIONS.**

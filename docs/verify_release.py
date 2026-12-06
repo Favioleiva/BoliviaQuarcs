@@ -9,4 +9,4 @@ for name,item in manifest.items():
  with p.open('rb') as f:
   for b in iter(lambda:f.read(1048576),b''):h.update(b)
  assert h.hexdigest()==item['sha256'],name
-print('PASS',len(manifest),'files; scientific values, code and local downloads verified')
+print('PASS',len(manifest),'runtime files; external scientific availability requires the separate public HTTP receipt')

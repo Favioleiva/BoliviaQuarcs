@@ -1,6 +1,0 @@
-{
-  "measure_id": "C12_RATE_dependency_ratio",
-  "source_scale": 100,
-  "unit": "dependents per 100 people aged 14–64",
-  "correction": "Initial development sensitivity endpoints used unit ratio; final endpoints use the original source multiplier 100. Original values and ranks unchanged. This ratio is not capped at 100."
-}

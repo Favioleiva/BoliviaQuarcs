@@ -1,8 +1,0 @@
-{
-  "catalog_entries": 643,
-  "C14_distinct_measures": 127,
-  "preserved_inherited_alias_views": 69,
-  "selector_entries": 574,
-  "numeric_alias_groups_checked": 64,
-  "policy": "Aliases and geographic views are not counted as additional statistical definitions. Complete exports retain every original ID."
-}
