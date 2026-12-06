@@ -1,0 +1,19 @@
+{
+  "source_data_version": "1.1.0-rc.5",
+  "release_version": "1.1.0",
+  "accepted_to_release_paths": {
+    "downloads/boundaries_290AMC_shapefile.zip": "downloads/boundaries_290AMC_shapefile_v1.1.0.zip",
+    "downloads/boundaries_339_shapefile.zip": "downloads/boundaries_339_shapefile_v1.1.0.zip",
+    "downloads/boundaries_343_shapefile.zip": "downloads/boundaries_343_shapefile_v1.1.0.zip",
+    "downloads/crosswalks_and_weights_rc3.zip": "downloads/crosswalks_and_weights_v1.1.0.zip",
+    "downloads/dictionary_method_provenance_rc3.zip": "downloads/dictionary_method_provenance_v1.1.0.zip",
+    "downloads/EXTENDED_complete_panels_CSV_rc3.zip": "downloads/extended_research_panels_v1.1.0.zip",
+    "downloads/native_1976_C14_CSV.zip": "downloads/native_1976_C14_CSV_v1.1.0.zip",
+    "downloads/native_all_censuses_components_CSV.zip": "downloads/native_all_censuses_components_CSV_v1.1.0.zip",
+    "downloads/OPERATIONAL_complete_panels_CSV_rc3.zip": "downloads/historical_research_panels_v1.1.0.zip",
+    "downloads/OPERATIONAL_complete_panels_CSV_rc5.zip": "downloads/census_complete_panels_v1.1.0.zip",
+    "downloads/research_package_rc5.zip": "downloads/research_package_v1.1.0.zip",
+    "downloads/STRICT_complete_panels_CSV_rc3.zip": "downloads/exact_only_research_panels_v1.1.0.zip"
+  },
+  "note": "Only distribution filenames and release presentation changed. Embedded scientific versions and source provenance remain unchanged."
+}

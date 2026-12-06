@@ -1,0 +1,162 @@
+[
+  {
+    "path": "public/thematic_disposition.csv",
+    "es": "Clasificación temática: catálogo completo",
+    "en": "Thematic classification: complete catalog"
+  },
+  {
+    "path": "downloads/census_complete_panels_v1.1.0.zip",
+    "es": "Paneles completos CSV v1.1.0: todos los indicadores",
+    "en": "Complete v1.1.0 CSV panels: all indicators"
+  },
+  {
+    "path": "public/temporal_policy_rc5.csv",
+    "es": "Política temporal v1.1.0: motivos específicos",
+    "en": "v1.1.0 temporal policy: specific reasons"
+  },
+  {
+    "path": "public/education_1976_qualification_ledger.csv.gz",
+    "es": "Educación 1976: aclaraciones por observación",
+    "en": "Education 1976: observation-level qualifications"
+  },
+  {
+    "path": "public/R05_METHODOLOGY.md",
+    "es": "Métodos y limitaciones de v1.1.0",
+    "en": "v1.1.0 methods and limitations"
+  },
+  {
+    "path": "public/HOUSEHOLD_CARE_PROXY.md",
+    "es": "Metodología: proxy de cuidado del hogar",
+    "en": "Methodology: household-care proxy"
+  },
+  {
+    "path": "public/SCHOOLING_METHODOLOGY.md",
+    "es": "Metodología: índice educativo aproximado",
+    "en": "Methodology: approximate education index"
+  },
+  {
+    "path": "public/temporal_interruptions.csv.gz",
+    "es": "Interrupciones temporales: detalle por observación",
+    "en": "Temporal interruptions: observation-level ledger"
+  },
+  {
+    "path": "public/temporal_continuity_matrix.csv",
+    "es": "Auditoría de continuidad temporal",
+    "en": "Temporal continuity audit"
+  },
+  {
+    "path": "public/duplicate_disposition.csv",
+    "es": "Catálogo: disposición de duplicados",
+    "en": "Catalog: duplicate dispositions"
+  },
+  {
+    "path": "public/new_indicators_dictionary.csv",
+    "es": "Diccionario bilingüe de nuevos indicadores",
+    "en": "New indicators: bilingual dictionary"
+  },
+  {
+    "path": "public/new_indicators.csv",
+    "es": "Educación y proxy de cuidado: datos y componentes",
+    "en": "Education and care proxy: data and components"
+  },
+  {
+    "path": "downloads/historical_research_panels_v1.1.0.zip",
+    "es": "Archivo de investigación histórico: incluye reconstrucciones municipales 1976",
+    "en": "historical research archive: includes experimental municipal 1976"
+  },
+  {
+    "path": "downloads/exact_only_research_panels_v1.1.0.zip",
+    "es": "Investigación · STRICT · paneles completos CSV · tres geografías y todos los sexos",
+    "en": "Research · STRICT · complete CSV panels · three geographies and all sexes"
+  },
+  {
+    "path": "downloads/extended_research_panels_v1.1.0.zip",
+    "es": "Investigación · EXTENDED · paneles completos CSV · tres geografías y todos los sexos",
+    "en": "Research · EXTENDED · complete CSV panels · three geographies and all sexes"
+  },
+  {
+    "path": "downloads/native_1976_C14_CSV_v1.1.0.zip",
+    "es": "1976 · 127 medidas C14 · valores nativos originales CSV",
+    "en": "1976 · all 127 C14 measures · original native CSV values"
+  },
+  {
+    "path": "downloads/native_all_censuses_components_CSV_v1.1.0.zip",
+    "es": "Todos los censos · componentes nativos originales por sexo · CSV (definiciones C12 conservadas)",
+    "en": "All censuses · original native components by sex · CSV (preserved C12 definitions)"
+  },
+  {
+    "path": "downloads/water2024_native_code3_and_code8.csv",
+    "es": "Agua 2024 · componentes nativos: código 3 lluvia y código 8 carro repartidor",
+    "en": "2024 water · native components: code 3 rainwater and code 8 vehicle distribution"
+  },
+  {
+    "path": "data/Geography/290AMC.geojson",
+    "es": "Límites 290AMC · GeoJSON · EPSG:4326",
+    "en": "290AMC boundaries · GeoJSON · EPSG:4326"
+  },
+  {
+    "path": "downloads/boundaries_290AMC_shapefile_v1.1.0.zip",
+    "es": "Límites 290AMC · Shapefile ZIP (nombres completos en GeoJSON)",
+    "en": "290AMC boundaries · Shapefile ZIP (full names in GeoJSON)"
+  },
+  {
+    "path": "data/Geography/339.geojson",
+    "es": "Límites 339 · GeoJSON · EPSG:4326",
+    "en": "339 boundaries · GeoJSON · EPSG:4326"
+  },
+  {
+    "path": "downloads/boundaries_339_shapefile_v1.1.0.zip",
+    "es": "Límites 339 · Shapefile ZIP (nombres completos en GeoJSON)",
+    "en": "339 boundaries · Shapefile ZIP (full names in GeoJSON)"
+  },
+  {
+    "path": "data/Geography/343.geojson",
+    "es": "Límites 343 · GeoJSON · EPSG:4326",
+    "en": "343 boundaries · GeoJSON · EPSG:4326"
+  },
+  {
+    "path": "downloads/boundaries_343_shapefile_v1.1.0.zip",
+    "es": "Límites 343 · Shapefile ZIP (nombres completos en GeoJSON)",
+    "en": "343 boundaries · Shapefile ZIP (full names in GeoJSON)"
+  },
+  {
+    "path": "downloads/crosswalks_and_weights_v1.1.0.zip",
+    "es": "Concordancias, asignaciones bloqueadas y pesos",
+    "en": "Crosswalks, locked assignments and weights"
+  },
+  {
+    "path": "downloads/dictionary_method_provenance_v1.1.0.zip",
+    "es": "Diccionarios, método, cobertura y procedencia",
+    "en": "Dictionaries, methods, coverage and provenance"
+  },
+  {
+    "path": "downloads/research_package_v1.1.0.zip",
+    "es": "Paquete completo de investigación reproducible v1.1.0",
+    "en": "Complete reproducible research package v1.1.0"
+  },
+  {
+    "path": "temporal_policy.csv",
+    "es": "Comparabilidad temporal: decisiones y evidencia por medida y censo",
+    "en": "Temporal comparability: decisions and evidence by measure and census"
+  },
+  {
+    "path": "TEMPORAL_COMPARABILITY.md",
+    "es": "Método de comparación temporal y excepciones documentadas",
+    "en": "Temporal comparison method and documented exceptions"
+  },
+  {
+    "path": "CARTOGRAPHIC_REFERENCES.md",
+    "es": "Procedencia cartográfica: Geo4Bolivia, Carlos Méndez, QuaRCS Lab y SDSN",
+    "en": "Cartographic provenance: Geo4Bolivia, Carlos Méndez, QuaRCS Lab and SDSN"
+  },
+  {
+    "path": "cartographic_references.bib",
+    "es": "Citas cartográficas oficiales: BibTeX",
+    "en": "Official cartographic citations: BibTeX"
+  },
+  {
+    "path": "SDSN_LICENSE_NOTICE.md",
+    "es": "Licencia SDSN CC BY 4.0: atribución, modificaciones y evidencia",
+    "en": "SDSN CC BY 4.0 license: attribution, modifications and evidence"
+  }
+]

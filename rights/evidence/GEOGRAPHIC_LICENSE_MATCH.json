@@ -1,0 +1,141 @@
+{
+  "recorded_utc": "2026-12-06T10:49:33.145563+00:00",
+  "purpose": "License applicability only; no statistical or territorial reconstruction",
+  "upstream_repository": "quarcs-lab/gdo4bolivia",
+  "upstream_commit": "2381d551bb37ca01987b281d81f6615f09c552db",
+  "documents": [
+    {
+      "path": "LICENSE-DATA.txt",
+      "source_path": "LICENSE-DATA",
+      "git_blob": "0143768bdf1ff83848d69421b249deb52c205227",
+      "sha256": "696f5bfb86684dab83940256191ade682213dd12f35fc80d9282f0c476d39fab",
+      "bytes": 3439
+    },
+    {
+      "path": "gdo_raw_README.md",
+      "source_path": "raw/README.md",
+      "git_blob": "b2907a62c0367febdcfcfe278f7868b18dc3a35b",
+      "sha256": "a4eab1e0d0dd1b54bdb6f611039fd4401464b67b5b1a7048063a93b5763c915d",
+      "bytes": 8171
+    },
+    {
+      "path": "sdg_datapackage.json",
+      "source_path": "data/sdg/datapackage.json",
+      "git_blob": "a651674e7fbb7d18a11d1bbde619a3e8ba7bf495",
+      "sha256": "b8b2c6bb92f6f65fb7bf2bfaf19ea7f0c79d091d68bfcd70f35d68b3f4520ec2",
+      "bytes": 10617
+    }
+  ],
+  "raw_components": [
+    {
+      "local_path": "Outputs/Contract_01/Evidence/Sources/Manual/SDSN2025/info_sheet.pdf",
+      "upstream_path": "raw/boundaries/sdsn2025/info_sheet.pdf",
+      "git_blob": "797e4e3b48fbb78d1b07541239eaef74b7c7f338",
+      "sha256": "e1dcc92383a34fbb02ef84921bd8e85b95d84c3d9fd28f2982bd2f4bf3aac4e8",
+      "bytes": 228324,
+      "exact_match": true
+    },
+    {
+      "local_path": "Outputs/Contract_01/Evidence/Sources/Manual/SDSN2025/sdsn_municipal_boundaries_2025.cpg",
+      "upstream_path": "raw/boundaries/sdsn2025/sdsn_municipal_boundaries_2025.cpg",
+      "git_blob": "3ad133c048f2189041151425a73485649e6c32c0",
+      "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+      "bytes": 5,
+      "exact_match": true
+    },
+    {
+      "local_path": "Outputs/Contract_01/Evidence/Sources/Manual/SDSN2025/sdsn_municipal_boundaries_2025.dbf",
+      "upstream_path": "raw/boundaries/sdsn2025/sdsn_municipal_boundaries_2025.dbf",
+      "git_blob": "a8319c1bdc8a79144ddd137430d11d3fff2d1d41",
+      "sha256": "0b18ee5e4d2686dfe7dba14648cfe59487f75e7f257756d57b785a01b26e079e",
+      "bytes": 173043,
+      "exact_match": true
+    },
+    {
+      "local_path": "Outputs/Contract_01/Evidence/Sources/Manual/SDSN2025/sdsn_municipal_boundaries_2025.prj",
+      "upstream_path": "raw/boundaries/sdsn2025/sdsn_municipal_boundaries_2025.prj",
+      "git_blob": "ec2c5e93d8eb7421173f7aee3952aa0c3ee4befb",
+      "sha256": "4a977806aa75c3f9e491e5003537a0b8d33284f81e2d844cdd55eafc7986bf2f",
+      "bytes": 473,
+      "exact_match": true
+    },
+    {
+      "local_path": "Outputs/Contract_01/Evidence/Sources/Manual/SDSN2025/sdsn_municipal_boundaries_2025.sbn",
+      "upstream_path": "raw/boundaries/sdsn2025/sdsn_municipal_boundaries_2025.sbn",
+      "git_blob": "80d917dce9fbd8dd73c0d84a760be9acf917971d",
+      "sha256": "792edf2c209388a07346c80a40dfe9a3798858e756a0a5b4969e2999e2749ad3",
+      "bytes": 3580,
+      "exact_match": true
+    },
+    {
+      "local_path": "Outputs/Contract_01/Evidence/Sources/Manual/SDSN2025/sdsn_municipal_boundaries_2025.sbx",
+      "upstream_path": "raw/boundaries/sdsn2025/sdsn_municipal_boundaries_2025.sbx",
+      "git_blob": "99b2c0e621dd1e5f57a6a2f2337b33b8448896ab",
+      "sha256": "9266ecaf3515b7f6b5ac3016e4d7818c269668ac00558ece75c7af5c388eb8ac",
+      "bytes": 348,
+      "exact_match": true
+    },
+    {
+      "local_path": "Outputs/Contract_01/Evidence/Sources/Manual/SDSN2025/sdsn_municipal_boundaries_2025.shp",
+      "upstream_path": "raw/boundaries/sdsn2025/sdsn_municipal_boundaries_2025.shp",
+      "git_blob": "08fbbbe8e7e71842c814ed80ad05b7520f6fd2a6",
+      "sha256": "bde22a012436eaf83fe5af4a25016360a617f56384c20aa0cb979f2f62b60618",
+      "bytes": 11894836,
+      "exact_match": true
+    },
+    {
+      "local_path": "Outputs/Contract_01/Evidence/Sources/Manual/SDSN2025/sdsn_municipal_boundaries_2025.shp.xml",
+      "upstream_path": "raw/boundaries/sdsn2025/sdsn_municipal_boundaries_2025.shp.xml",
+      "git_blob": "57f4d71dc4410aea81afbb34b9d5e1dc15f0423b",
+      "sha256": "bf22b96e7619eb5999b6b0af63038688a2c8b58783e7cad6523d06a23b0c2042",
+      "bytes": 19453,
+      "exact_match": true
+    },
+    {
+      "local_path": "Outputs/Contract_01/Evidence/Sources/Manual/SDSN2025/sdsn_municipal_boundaries_2025.shx",
+      "upstream_path": "raw/boundaries/sdsn2025/sdsn_municipal_boundaries_2025.shx",
+      "git_blob": "a0ef8476d3f8b211bfaf2674e9071f394a271a64",
+      "sha256": "96c8e2d0421e96f75b730f71310b650f6ba122fbff73149fc2706e5b7e2cd7c9",
+      "bytes": 2844,
+      "exact_match": true
+    }
+  ],
+  "raw_component_matches": 9,
+  "public_geojson": {
+    "path": "docs/data/Geography/343.geojson",
+    "sha256": "fd7a8d62f953eef339f95dbc17e1a0f3557316bca1de162c3c2ff2d62a0825d7",
+    "features": 343,
+    "accepted_C08_geometry_and_ids_exact": true,
+    "source": "Outputs/Contract_08/Deliverables/Panel343/population_panel_343_1992_2024.geojson",
+    "source_sha256": "f7b0bb4d3c9eb4421b11c66a7c70c299a9c682124b298ead15db8e6c067fe996"
+  },
+  "shapefile": {
+    "path": "docs/downloads/boundaries_343_shapefile_v1.1.0.zip",
+    "features": 343,
+    "geometry_equal_to_public_geojson": true,
+    "tolerance_degrees": 1e-12,
+    "sha256": "7d276223af2a5c082a0ab69ce1744972573d064a29240033c6f75d00da395d67"
+  },
+  "research_package_member": {
+    "path": "Outputs/Contract_08/Deliverables/Panel343/population_panel_343_1992_2024.geojson",
+    "sha256": "f7b0bb4d3c9eb4421b11c66a7c70c299a9c682124b298ead15db8e6c067fe996",
+    "identical_to_accepted_source": true
+  },
+  "protected_area_payloads_in_research_package": [],
+  "modifications_preexisting": [
+    "Projected source coordinates converted to EPSG:4326 and geometry validity repaired in accepted C08 pipeline",
+    "Public GeoJSON properties reduced/renamed to id, name, architecture; geometries unchanged from C08",
+    "Web rendering uses previously accepted simplified boundaries and SVG projection/rounding",
+    "Shapefile download is format conversion of the accepted public geometry",
+    "Territorial crosswalks and allocation derivatives retain their original documented methodology"
+  ],
+  "scientific_values_modified": false,
+  "geographic_assets_modified": false,
+  "raw_to_accepted_C08_comparison": {
+    "matching_geometries": 343,
+    "source_crs": "PROJCS[\"WGS_1984_Bolivia_Lambert_Conformal_Conic\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Lambert_Conformal_Conic_2SP\"],PARAMETER[\"latitude_of_origin\",-24],PARAMETER[\"central_meridian\",-63],PARAMETER[\"standard_parallel_1\",-11.5],PARAMETER[\"standard_parallel_2\",-21.5],PARAMETER[\"false_easting\",1000000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+    "target_crs": "EPSG:4326",
+    "tolerance_degrees": 1e-12,
+    "comparison": "Read-only in-memory source reprojection and make_valid matching preserved C08 code; no generated dataset"
+  }
+}

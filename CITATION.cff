@@ -1,17 +1,12 @@
 cff-version: 1.2.0
-title: "BoliviaQuarcs: Harmonized Municipal Population Panel of Bolivia (1992, 2001, 2012, and 2024) on 339 Geo4Bolivia Reference Polygons"
-message: "If you use this software or harmonized dataset, please cite it as below."
+message: "Please cite this software and the original census/geographic providers."
+title: "Bolivia Census Observatory, 1976–2024"
 type: software
+version: 1.1.0
+date-released: "2026-12-06"
 authors:
   - family-names: Leiva
     given-names: Favio
 repository-code: "https://github.com/Favioleiva/BoliviaQuarcs"
-url: "https://github.com/Favioleiva/BoliviaQuarcs"
 license: MIT
-date-released: "2026-11-19"
-abstract: >-
-  Harmonized municipal population panel for Bolivia across the 1992, 2001, 2012,
-  and 2024 censuses on 339 Geo4Bolivia reference polygons, with a bilingual
-  (Spanish/English) interactive dashboard, geographic crosswalks, and
-  documentation. Underlying INE census data, Geo4Bolivia/SDSN boundaries, and
-  third-party visual assets retain their respective original licenses and terms.
+abstract: "Independent bilingual census observatory: 297 public concepts; 290 AMC (1976–2024), 339 and 343 reference units (1992–2024). Approximate attainment index and indirect household-care proxy retain documented limitations. Third-party data and geography retain their terms; SDSN 2025 municipal geometry is licensed by SDSN Bolivia under CC BY 4.0; documented modifications and attribution accompany the data."

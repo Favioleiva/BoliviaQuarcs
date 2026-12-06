@@ -1,4 +1,4 @@
-﻿asdf_id,population,source_municipality_codes,source_municipality_names,source_units,changed,census_year,method,quality_note,target_code,target_name_census2012,target_department,target_province
+asdf_id,population,source_municipality_codes,source_municipality_names,source_units,changed,census_year,method,quality_note,target_code,target_name_census2012,target_department,target_province
 46,13664,051202;051204,Tomave; TIOC-Jatun Ayllu Yura,2,True,2024,MAX_INTERSECTION_WHOLE_UNIT,"Toda la unidad actual se asigna al mayor solapamiento; aproximación territorial autorizada, no ubicación individual exacta.",051202,Tomave,Potosi,Antonio Quijarro
 47,14654,051203,Porco,1,True,2024,MAX_INTERSECTION_WHOLE_UNIT,"Toda la unidad actual se asigna al mayor solapamiento; aproximación territorial autorizada, no ubicación individual exacta.",051203,Porco,Potosi,Antonio Quijarro
 56,25557,080501;080901,San Ignacio; TIOC-Territorio Indígena Multiétnico,2,True,2024,MAX_INTERSECTION_WHOLE_UNIT,"Toda la unidad actual se asigna al mayor solapamiento; aproximación territorial autorizada, no ubicación individual exacta.",080501,San Ignacio,Beni,Moxos

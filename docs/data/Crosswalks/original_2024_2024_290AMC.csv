@@ -1,0 +1,344 @@
+﻿source_unit_id,source_name,target_code,target_name,classification,source_evidence,justification,confidence_level
+010101,Sucre,010101,Sucre,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (010101) → 339 (010101) → 290 AMC (010101).,HIGH
+010102,Yotala,010102,Yotala,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (010102) → 339 (010102) → 290 AMC (010102).,HIGH
+010103,Poroma,010103,Poroma,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (010103) → 339 (010103) → 290 AMC (010103).,HIGH
+010201,Azurduy,010201,Azurduy,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (010201) → 339 (010201) → 290 AMC (010201).,HIGH
+010202,Tarvita,010202,Tarvita,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (010202) → 339 (010202) → 290 AMC (010202).,HIGH
+010301,Zudáñez,010301,Zudáñez,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (010301) → 339 (010301) → 290 AMC (010301).,HIGH
+010302,Presto,010302,Presto,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (010302) → 339 (010302) → 290 AMC (010302).,HIGH
+010303,Mojocoya,010303,Mojocoya,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (010303) → 339 (010303) → 290 AMC (010303).,HIGH
+010304,Icla,010304,Icla,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (010304) → 339 (010304) → 290 AMC (010304).,HIGH
+010401,Padilla,010401,Padilla,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (010401) → 339 (010401) → 290 AMC (010401).,HIGH
+010402,Tomina,010402,Tomina,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (010402) → 339 (010402) → 290 AMC (010402).,HIGH
+010403,Sopachuy,010403,Sopachuy,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (010403) → 339 (010403) → 290 AMC (010403).,HIGH
+010404,Alcalá,010404,Villa Alcalá,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (010404) → 339 (010404) → 290 AMC (010404).,HIGH
+010405,El Villar,010405,El Villar,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (010405) → 339 (010405) → 290 AMC (010405).,HIGH
+010501,Monteagudo,010501,Monteagudo,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (010501) → 339 (010501) → 290 AMC (010501).,HIGH
+010502,Huacareta,010502,Huacareta,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (010502) → 339 (010502) → 290 AMC (010502).,HIGH
+010601,Tarabuco,010601,Tarabuco,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (010601) → 339 (010601) → 290 AMC (010601).,HIGH
+010602,Yamparáez,010602,Yamparaez,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (010602) → 339 (010602) → 290 AMC (010602).,HIGH
+010701,Camargo,010701,Camargo,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (010701) → 339 (010701) → 290 AMC (010701).,HIGH
+010702,San Lucas,010702,San Lucas,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (010702) → 339 (010702) → 290 AMC (010702).,HIGH
+010703,Incahuasi,010703_AMC,AMC Incahuasi + Villa Charcas,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (010703) → 339 (010703) → 290 AMC (010703_AMC).,HIGH
+010704,Villa Charcas,010703_AMC,AMC Incahuasi + Villa Charcas,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (010704) → 339 (010704) → 290 AMC (010703_AMC).,HIGH
+010801,Villa Serrano,010801,Villa Serrano,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (010801) → 339 (010801) → 290 AMC (010801).,HIGH
+010901,Villa Abecia,010901,Villa Abecia,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (010901) → 339 (010901) → 290 AMC (010901).,HIGH
+010902,Culpina,010902,Culpina,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (010902) → 339 (010902) → 290 AMC (010902).,HIGH
+010903,Las Carreras,010903,Las Carreras,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (010903) → 339 (010903) → 290 AMC (010903).,HIGH
+011001,Villa Vaca Guzmán,011001,Muyupampa,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (011001) → 339 (011001) → 290 AMC (011001).,HIGH
+011002,Huacaya (Autonomía Guarani Chaqueño de Huacaya),011002,Huacaya,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (011002) → 339 (011002) → 290 AMC (011002).,HIGH
+011003,Macharetí,011003,Macharetí,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (011003) → 339 (011003) → 290 AMC (011003).,HIGH
+020101,Nuestra Señora de La Paz,020101_AMC,AMC La Paz + El Alto,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (020101) → 339 (020101) → 290 AMC (020101_AMC).,HIGH
+020102,Palca,020102,Palca,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (020102) → 339 (020102) → 290 AMC (020102).,HIGH
+020103,Mecapaca,020103,Mecapaca,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (020103) → 339 (020103) → 290 AMC (020103).,HIGH
+020104,Achocalla,020104,Achocalla,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (020104) → 339 (020104) → 290 AMC (020104).,HIGH
+020105,El Alto,020101_AMC,AMC La Paz + El Alto,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (020105) → 339 (020105) → 290 AMC (020101_AMC).,HIGH
+020201,Achacachi,020201_AMC,AMC Achacachi + Chua Cocani,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (020201) → 339 (020201) → 290 AMC (020201_AMC).,HIGH
+020202,Villa Ancoraimes,020202,Ancoraimes,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (020202) → 339 (020202) → 290 AMC (020202).,HIGH
+020206,Chua Cocani,020201_AMC,AMC Achacachi + Chua Cocani,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (020206) → 339 (020203) → 290 AMC (020201_AMC).,HIGH
+020203,Huarina,020204,Huarina,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (020203) → 339 (020204) → 290 AMC (020204).,HIGH
+020204,Santiago de Huata,020205,Santiago de Huata,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (020204) → 339 (020205) → 290 AMC (020205).,HIGH
+020205,Huatajata,020206,Huatajata,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (020205) → 339 (020206) → 290 AMC (020206).,HIGH
+020301,Corocoro,020301,Corocoro,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (020301) → 339 (020301) → 290 AMC (020301).,HIGH
+020302,Caquiaviri,020302_AMC,AMC Caquiaviri + Waldo Ballivián,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (020302) → 339 (020302) → 290 AMC (020302_AMC).,HIGH
+020303,Calacoto,020303,Calacoto,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (020303) → 339 (020303) → 290 AMC (020303).,HIGH
+020304,Comanche,020304,Comanche,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (020304) → 339 (020304) → 290 AMC (020304).,HIGH
+020305,Charaña,020305,Charaña,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (020305) → 339 (020305) → 290 AMC (020305).,HIGH
+020306,Waldo Ballivián,020302_AMC,AMC Caquiaviri + Waldo Ballivián,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (020306) → 339 (020306) → 290 AMC (020302_AMC).,HIGH
+020307,Nazacara de Pacajes,020307,Nazacara de Pacajes,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (020307) → 339 (020307) → 290 AMC (020307).,HIGH
+020308,Santiago de Callapa,020308,Callapa,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (020308) → 339 (020308) → 290 AMC (020308).,HIGH
+020401,Puerto Acosta,020401_AMC,AMC Puerto Acosta + Umanata,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (020401) → 339 (020401) → 290 AMC (020401_AMC).,HIGH
+020402,Mocomoco,020402,Mocomoco,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (020402) → 339 (020402) → 290 AMC (020402).,HIGH
+020403,Puerto Mayor de Carabuco,020403,Pto. Carabuco,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (020403) → 339 (020403) → 290 AMC (020403).,HIGH
+020404,Humanata,020401_AMC,AMC Puerto Acosta + Umanata,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (020404) → 339 (020404) → 290 AMC (020401_AMC).,HIGH
+020405,Escoma,020405,Escoma,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (020405) → 339 (020405) → 290 AMC (020405).,HIGH
+020501,Chuma,020501,Chuma,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (020501) → 339 (020501) → 290 AMC (020501).,HIGH
+020502,Ayata,020502,Ayata,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (020502) → 339 (020502) → 290 AMC (020502).,HIGH
+020503,Aucapata,020503,Aucapata,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (020503) → 339 (020503) → 290 AMC (020503).,HIGH
+020601,Sorata,020601,Sorata,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (020601) → 339 (020601) → 290 AMC (020601).,HIGH
+020602,Guanay,020602,Guanay,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (020602) → 339 (020602) → 290 AMC (020602).,HIGH
+020603,Tacacoma,020603,Tacacoma,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (020603) → 339 (020603) → 290 AMC (020603).,HIGH
+020604,Quiabaya,020604,Quiabaya,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (020604) → 339 (020604) → 290 AMC (020604).,HIGH
+020605,Combaya,020605,Combaya,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (020605) → 339 (020605) → 290 AMC (020605).,HIGH
+020606,Tipuani,020606,Tipuani,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (020606) → 339 (020606) → 290 AMC (020606).,HIGH
+020607,Mapiri,020607,Mapiri,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (020607) → 339 (020607) → 290 AMC (020607).,HIGH
+020608,Teoponte,020608,Teoponte,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (020608) → 339 (020608) → 290 AMC (020608).,HIGH
+020701,Apolo,020701,Apolo,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (020701) → 339 (020701) → 290 AMC (020701).,HIGH
+020702,Pelechuco,020702,Pelechuco,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (020702) → 339 (020702) → 290 AMC (020702).,HIGH
+020801,Viacha,020801,Viacha,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (020801) → 339 (020801) → 290 AMC (020801).,HIGH
+020802,Puerto Mayor de Guaqui,020802,Guaqui,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (020802) → 339 (020802) → 290 AMC (020802).,HIGH
+020803,Tiahuanacu,020803,Tiahuanacu,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (020803) → 339 (020803) → 290 AMC (020803).,HIGH
+020804,Desaguadero,020804,Desaguadero,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (020804) → 339 (020804) → 290 AMC (020804).,HIGH
+020805,La (Marka) San Andrés de Machaca,020805,San Andrés de Machaca,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (020805) → 339 (020805) → 290 AMC (020805).,HIGH
+020806,Jesús de Machaca,020806,Jesús de Machaca,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (020806) → 339 (020806) → 290 AMC (020806).,HIGH
+020807,Taraco,020807,Taraco,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (020807) → 339 (020807) → 290 AMC (020807).,HIGH
+020901,Luribay,020901,Luribay,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (020901) → 339 (020901) → 290 AMC (020901).,HIGH
+020902,Sapahaqui,020902,Sapahaqui,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (020902) → 339 (020902) → 290 AMC (020902).,HIGH
+020903,Yaco,020903_AMC,AMC Yaco + Malla,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (020903) → 339 (020903) → 290 AMC (020903_AMC).,HIGH
+020904,Malla,020903_AMC,AMC Yaco + Malla,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (020904) → 339 (020904) → 290 AMC (020903_AMC).,HIGH
+020905,Cairoma,020905,Cairoma,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (020905) → 339 (020905) → 290 AMC (020905).,HIGH
+021001,Inquisivi,021001,Inquisivi,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (021001) → 339 (021001) → 290 AMC (021001).,HIGH
+021002,Quime,021002,Quime,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (021002) → 339 (021002) → 290 AMC (021002).,HIGH
+021003,Cajuata,021003,Cajuata,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (021003) → 339 (021003) → 290 AMC (021003).,HIGH
+021004,Colquiri,021004,Colquiri,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (021004) → 339 (021004) → 290 AMC (021004).,HIGH
+021005,Ichoca,021005,Ichoca,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (021005) → 339 (021005) → 290 AMC (021005).,HIGH
+021006,Villa Libertad Licoma,021006,Villa Libertad Licoma,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (021006) → 339 (021006) → 290 AMC (021006).,HIGH
+021101,Chulumani,021101,Chulumani,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (021101) → 339 (021101) → 290 AMC (021101).,HIGH
+021102,Irupana,021102,Irupana,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (021102) → 339 (021102) → 290 AMC (021102).,HIGH
+021103,Yanacachi,021103,Yanacachi,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (021103) → 339 (021103) → 290 AMC (021103).,HIGH
+021104,Palos Blancos,021104,Palos Blancos,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (021104) → 339 (021104) → 290 AMC (021104).,HIGH
+021105,La Asunta,021105,La Asunta,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (021105) → 339 (021105) → 290 AMC (021105).,HIGH
+021201,Pucarani,021201,Pucarani,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (021201) → 339 (021201) → 290 AMC (021201).,HIGH
+021202,Laja,021202,Laja,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (021202) → 339 (021202) → 290 AMC (021202).,HIGH
+021203,Batallas,021203,Batallas,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (021203) → 339 (021203) → 290 AMC (021203).,HIGH
+021204,Puerto Pérez,021204,Puerto Pérez,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (021204) → 339 (021204) → 290 AMC (021204).,HIGH
+021301,Sicasica,021301,Sica Sica,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (021301) → 339 (021301) → 290 AMC (021301).,HIGH
+021302,Umala,021302,Umala,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (021302) → 339 (021302) → 290 AMC (021302).,HIGH
+021303,Ayo Ayo,021303,Ayo Ayo,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (021303) → 339 (021303) → 290 AMC (021303).,HIGH
+021304,Calamarca,021304,Calamarca,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (021304) → 339 (021304) → 290 AMC (021304).,HIGH
+021305,Patacamaya,021305,Patacamaya,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (021305) → 339 (021305) → 290 AMC (021305).,HIGH
+021306,Colquencha,021306,Colquencha,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (021306) → 339 (021306) → 290 AMC (021306).,HIGH
+021307,Collana,021307,Collana,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (021307) → 339 (021307) → 290 AMC (021307).,HIGH
+021401,Coroico,021401,Coroico,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (021401) → 339 (021401) → 290 AMC (021401).,HIGH
+021402,Coripata,021402,Coripata,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (021402) → 339 (021402) → 290 AMC (021402).,HIGH
+021501,Ixiamas,021501,Ixiamas,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (021501) → 339 (021501) → 290 AMC (021501).,HIGH
+021502,San Buenaventura,021502,San Buenaventura,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (021502) → 339 (021502) → 290 AMC (021502).,HIGH
+021601,Charazani,021601,Charazani,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (021601) → 339 (021601) → 290 AMC (021601).,HIGH
+021602,Curva,021602,Curva,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (021602) → 339 (021602) → 290 AMC (021602).,HIGH
+021701,Copacabana,021701,Copacabana,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (021701) → 339 (021701) → 290 AMC (021701).,HIGH
+021702,San Pedro de Tiquina,021702,San Pedro de Tiquina,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (021702) → 339 (021702) → 290 AMC (021702).,HIGH
+021703,Tito Yupanqui,021703,Tito Yupanqui,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (021703) → 339 (021703) → 290 AMC (021703).,HIGH
+021801,San Pedro de Curahuara,021801,San Pedro Cuarahuara,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (021801) → 339 (021801) → 290 AMC (021801).,HIGH
+021802,Papel Pampa,021802,Papel Pampa,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (021802) → 339 (021802) → 290 AMC (021802).,HIGH
+021803,Chacarilla,021803,Chacarilla,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (021803) → 339 (021803) → 290 AMC (021803).,HIGH
+021901,Santiago de Machaca,021901_AMC,AMC Santiago de Machaca + Catacora,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (021901) → 339 (021901) → 290 AMC (021901_AMC).,HIGH
+021902,Catacora,021901_AMC,AMC Santiago de Machaca + Catacora,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (021902) → 339 (021902) → 290 AMC (021901_AMC).,HIGH
+022001,Caranavi,022001,Caranavi,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (022001) → 339 (022001) → 290 AMC (022001).,HIGH
+022002,Alto Beni,022002,Alto Beni,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (022002) → 339 (022002) → 290 AMC (022002).,HIGH
+030101,Cochabamba,030101,Cochabamba,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (030101) → 339 (030101) → 290 AMC (030101).,HIGH
+030201,Aiquile,030201,Aiquile,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (030201) → 339 (030201) → 290 AMC (030201).,HIGH
+030202,Pasorapa,030202,Pasorapa,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (030202) → 339 (030202) → 290 AMC (030202).,HIGH
+030203,Omereque,030203,Omereque,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (030203) → 339 (030203) → 290 AMC (030203).,HIGH
+030301,Ayopaya,030301,Independencia,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (030301) → 339 (030301) → 290 AMC (030301).,HIGH
+030302,Morochata,030302,Morochata,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (030302) → 339 (030302) → 290 AMC (030302).,HIGH
+030303,Cocapata,030303,Cocapata,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (030303) → 339 (030303) → 290 AMC (030303).,HIGH
+030401,Tarata,030401,Tarata,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (030401) → 339 (030401) → 290 AMC (030401).,HIGH
+030402,Anzaldo,030402_AMC,AMC Anzaldo + Sacabamba,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (030402) → 339 (030402) → 290 AMC (030402_AMC).,HIGH
+030403,Arbieto,030403,Arbieto,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (030403) → 339 (030403) → 290 AMC (030403).,HIGH
+030404,Sacabamba,030402_AMC,AMC Anzaldo + Sacabamba,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (030404) → 339 (030404) → 290 AMC (030402_AMC).,HIGH
+030501,Arani,030501,Arani,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (030501) → 339 (030501) → 290 AMC (030501).,HIGH
+030502,Vacas,030502,Vacas,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (030502) → 339 (030502) → 290 AMC (030502).,HIGH
+030601,Arque,030601,Arque,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (030601) → 339 (030601) → 290 AMC (030601).,HIGH
+030602,Tacopaya,030602,Tacopaya,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (030602) → 339 (030602) → 290 AMC (030602).,HIGH
+030701,Capinota,030701,Capinota,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (030701) → 339 (030701) → 290 AMC (030701).,HIGH
+030702,Santivañez,030702,Santivañez,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (030702) → 339 (030702) → 290 AMC (030702).,HIGH
+030703,Sicaya,030703,Sicaya,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (030703) → 339 (030703) → 290 AMC (030703).,HIGH
+030801,Cliza,030801,Cliza,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (030801) → 339 (030801) → 290 AMC (030801).,HIGH
+030802,Toco,030802,Toco,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (030802) → 339 (030802) → 290 AMC (030802).,HIGH
+030803,Tolata,030803,Tolata,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (030803) → 339 (030803) → 290 AMC (030803).,HIGH
+030901,Quillacollo,030901_AMC,AMC Quillacollo + Colcapirhua,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (030901) → 339 (030901) → 290 AMC (030901_AMC).,HIGH
+030902,Sipesipe,030902,SipeSipe,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (030902) → 339 (030902) → 290 AMC (030902).,HIGH
+030903,Tiquipaya,030903,Tiquipaya,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (030903) → 339 (030903) → 290 AMC (030903).,HIGH
+030904,Vinto,030904,Vinto,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (030904) → 339 (030904) → 290 AMC (030904).,HIGH
+030905,Colcapirhua,030901_AMC,AMC Quillacollo + Colcapirhua,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (030905) → 339 (030905) → 290 AMC (030901_AMC).,HIGH
+031001,Sacaba,031001,Sacaba,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (031001) → 339 (031001) → 290 AMC (031001).,HIGH
+031002,Colomi,031002,Colomi,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (031002) → 339 (031002) → 290 AMC (031002).,HIGH
+031003,Villa Tunari,031003,Villa Tunari,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (031003) → 339 (031003) → 290 AMC (031003).,HIGH
+031101,Tapacarí,031101,Tapacarí,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (031101) → 339 (031101) → 290 AMC (031101).,HIGH
+031201,Totora,031201_AMC,AMC Totora + Chimoré,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (031201) → 339 (031201) → 290 AMC (031201_AMC).,HIGH
+031202,Pojo,031202_AMC,AMC Pojo + Entre Ríos,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (031202) → 339 (031202) → 290 AMC (031202_AMC).,HIGH
+031203,Pocona,031203,Pocona,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (031203) → 339 (031203) → 290 AMC (031203).,HIGH
+031204,Chimoré,031201_AMC,AMC Totora + Chimoré,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (031204) → 339 (031204) → 290 AMC (031201_AMC).,HIGH
+031205,Puerto Villarroel,031205,Puerto Villarroel,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (031205) → 339 (031205) → 290 AMC (031205).,HIGH
+031206,Entre Ríos,031202_AMC,AMC Pojo + Entre Ríos,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (031206) → 339 (031206) → 290 AMC (031202_AMC).,HIGH
+031301,Mizque,031301,Mizque,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (031301) → 339 (031301) → 290 AMC (031301).,HIGH
+031302,Vila Vila,031302,Vila Vila,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (031302) → 339 (031302) → 290 AMC (031302).,HIGH
+031303,Alalay,031303,Alalay,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (031303) → 339 (031303) → 290 AMC (031303).,HIGH
+031304,TIOC-Raqaypampa,031301,Mizque,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (031304) → 339 (031301) → 290 AMC (031301).,HIGH
+031401,Punata,031401,Punata,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (031401) → 339 (031401) → 290 AMC (031401).,HIGH
+031402,Villa Rivero,031402_AMC,AMC Villa Rivero + Tacachi + Cuchumuela,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (031402) → 339 (031402) → 290 AMC (031402_AMC).,HIGH
+031403,San Benito,031403,San Benito,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (031403) → 339 (031403) → 290 AMC (031403).,HIGH
+031404,Tacachi,031402_AMC,AMC Villa Rivero + Tacachi + Cuchumuela,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (031404) → 339 (031404) → 290 AMC (031402_AMC).,HIGH
+031405,Villa Gualberto Villarroel,031402_AMC,AMC Villa Rivero + Tacachi + Cuchumuela,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (031405) → 339 (031405) → 290 AMC (031402_AMC).,HIGH
+031501,Bolívar,031501,Bolívar,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (031501) → 339 (031501) → 290 AMC (031501).,HIGH
+031601,Tiraque,031601_AMC,AMC Tiraque + Shinahota,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (031601) → 339 (031601) → 290 AMC (031601_AMC).,HIGH
+031602,Shinahota,031601_AMC,AMC Tiraque + Shinahota,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (031602) → 339 (031602) → 290 AMC (031601_AMC).,HIGH
+040101,Oruro,040101,Oruro,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (040101) → 339 (040101) → 290 AMC (040101).,HIGH
+040102,Caracollo,040102,Caracollo,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (040102) → 339 (040102) → 290 AMC (040102).,HIGH
+040103,El Choro,040103,El Choro,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (040103) → 339 (040103) → 290 AMC (040103).,HIGH
+040104,Paria,040104,Soracachi,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (040104) → 339 (040104) → 290 AMC (040104).,HIGH
+040201,Challapata,040201,Challapata,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (040201) → 339 (040201) → 290 AMC (040201).,HIGH
+040202,Santuario de Quillacas,040202,Quillacas,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (040202) → 339 (040202) → 290 AMC (040202).,HIGH
+040301,Corque,040301,Corque,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (040301) → 339 (040301) → 290 AMC (040301).,HIGH
+040302,Choquecota,040302,Choque Cota,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (040302) → 339 (040302) → 290 AMC (040302).,HIGH
+040401,Curahuara de Carangas,040401,Curahuara de Carangas,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (040401) → 339 (040401) → 290 AMC (040401).,HIGH
+040402,Turco,040402,Turco,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (040402) → 339 (040402) → 290 AMC (040402).,HIGH
+040501,Huachacalla,040501_AMC,AMC Huachacalla + Escara,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (040501) → 339 (040501) → 290 AMC (040501_AMC).,HIGH
+040502,Escara,040501_AMC,AMC Huachacalla + Escara,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (040502) → 339 (040502) → 290 AMC (040501_AMC).,HIGH
+040503,Cruz de Machacamarca,040503,Cruz de Machacamarca,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (040503) → 339 (040503) → 290 AMC (040503).,HIGH
+040504,Yunguyo del Litoral,040504,Yunguyo de Litoral,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (040504) → 339 (040504) → 290 AMC (040504).,HIGH
+040505,Esmeralda,040505,Esmeralda,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (040505) → 339 (040505) → 290 AMC (040505).,HIGH
+040601,Poopó,040601,Poopó,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (040601) → 339 (040601) → 290 AMC (040601).,HIGH
+040602,Pazña,040602,Pazña,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (040602) → 339 (040602) → 290 AMC (040602).,HIGH
+040603,Antequera,040603,Antequera,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (040603) → 339 (040603) → 290 AMC (040603).,HIGH
+040701,Huanuni,040701,Huanuni,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (040701) → 339 (040701) → 290 AMC (040701).,HIGH
+040702,Machacamarca,040702,Machacamarca,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (040702) → 339 (040702) → 290 AMC (040702).,HIGH
+040801,Salinas de Garci Mendoza (Autonomía Indígena Originario Campesina de Salinas),040801,Salinas de García Mendoza,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (040801) → 339 (040801) → 290 AMC (040801).,HIGH
+040802,Pampa Aullagas,040802,Pampa Aullagas,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (040802) → 339 (040802) → 290 AMC (040802).,HIGH
+040901,Sabaya,040901,Sabaya,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (040901) → 339 (040901) → 290 AMC (040901).,HIGH
+040902,Coipasa,040902,Coipasa,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (040902) → 339 (040902) → 290 AMC (040902).,HIGH
+040903,Uru Chipaya (Nación Originaria Uru Chipaya),040903,Chipaya,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (040903) → 339 (040903) → 290 AMC (040903).,HIGH
+041001,Toledo,041001,Toledo,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (041001) → 339 (041001) → 290 AMC (041001).,HIGH
+041101,Eucaliptus,041101,Eucaliptus,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (041101) → 339 (041101) → 290 AMC (041101).,HIGH
+041201,Andamarca,041201,Santiago de Andamarca,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (041201) → 339 (041201) → 290 AMC (041201).,HIGH
+041202,Belén de Andamarca,041202,Belén de Andamarca,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (041202) → 339 (041202) → 290 AMC (041202).,HIGH
+041301,Totora,041301,San Pedro de Totora,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (041301) → 339 (041301) → 290 AMC (041301).,HIGH
+041401,Santiago de Huari,041401,Huari,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (041401) → 339 (041401) → 290 AMC (041401).,HIGH
+041501,La Rivera,041501,La Rivera,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (041501) → 339 (041501) → 290 AMC (041501).,HIGH
+041502,Todos Santos,041502,Todos Santos,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (041502) → 339 (041502) → 290 AMC (041502).,HIGH
+041503,Carangas,041503,Carangas,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (041503) → 339 (041503) → 290 AMC (041503).,HIGH
+041601,Santiago de Huayllamarca,041601,Huayllamarca,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (041601) → 339 (041601) → 290 AMC (041601).,HIGH
+050101,Potosí,050101,Potosí,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (050101) → 339 (050101) → 290 AMC (050101).,HIGH
+050102,Tinguipaya,050102,Tinguipaya,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (050102) → 339 (050102) → 290 AMC (050102).,HIGH
+050103,Yocalla,050103,Yocalla,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (050103) → 339 (050103) → 290 AMC (050103).,HIGH
+050104,Urmiri,050104,Urmiri,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (050104) → 339 (050104) → 290 AMC (050104).,HIGH
+050201,Uncía,050201,Uncía,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (050201) → 339 (050201) → 290 AMC (050201).,HIGH
+050202,Chayanta,050202,Chayanta,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (050202) → 339 (050202) → 290 AMC (050202).,HIGH
+050203,Llallagua,050203,Llallagua,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (050203) → 339 (050203) → 290 AMC (050203).,HIGH
+050204,Chuquihuta Ayllu Jucumani,050204,Chuquiuta,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (050204) → 339 (050204) → 290 AMC (050204).,HIGH
+050301,Betanzos,050301,Betanzos,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (050301) → 339 (050301) → 290 AMC (050301).,HIGH
+050302,Chaquí,050302,Chaquí,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (050302) → 339 (050302) → 290 AMC (050302).,HIGH
+050303,Tacobamba,050303,Tacobamba,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (050303) → 339 (050303) → 290 AMC (050303).,HIGH
+050401,Colquechaca,050401,Colquechaca,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (050401) → 339 (050401) → 290 AMC (050401).,HIGH
+050402,Ravelo,050402,Ravelo,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (050402) → 339 (050402) → 290 AMC (050402).,HIGH
+050403,Pocoata,050403,Pocoata,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (050403) → 339 (050403) → 290 AMC (050403).,HIGH
+050404,Ocurí,050404,Ocurí,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (050404) → 339 (050404) → 290 AMC (050404).,HIGH
+050405,San Pedro de Macha,050401,Colquechaca,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (050405) → 339 (050401) → 290 AMC (050401).,HIGH
+050501,San Pedro,050501,S.P. De Buena Vista,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (050501) → 339 (050501) → 290 AMC (050501).,HIGH
+050502,Toro Toro,050502,Toro Toro,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (050502) → 339 (050502) → 290 AMC (050502).,HIGH
+050601,Cotagaita,050601,Cotagaita,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (050601) → 339 (050601) → 290 AMC (050601).,HIGH
+050602,Vitiche,050602,Vitichi,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (050602) → 339 (050602) → 290 AMC (050602).,HIGH
+050701,Sacaca,050701,Villa de Sacaca,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (050701) → 339 (050701) → 290 AMC (050701).,HIGH
+050702,Caripuyo,050702,Caripuyo,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (050702) → 339 (050702) → 290 AMC (050702).,HIGH
+050801,Tupiza,050801,Tupiza,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (050801) → 339 (050801) → 290 AMC (050801).,HIGH
+050802,Atocha,050802,Atocha,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (050802) → 339 (050802) → 290 AMC (050802).,HIGH
+050901,"Colcha ""K""",050901_AMC,AMC Nor Lípez + Enrique Baldivieso,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (050901) → 339 (050901) → 290 AMC (050901_AMC).,HIGH
+050902,San Pedro de Quemes,050901_AMC,AMC Nor Lípez + Enrique Baldivieso,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (050902) → 339 (050902) → 290 AMC (050901_AMC).,HIGH
+051001,San Pablo,051001,San Pablo de Lipez,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (051001) → 339 (051001) → 290 AMC (051001).,HIGH
+051002,Mojinete,051002,Mojinete,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (051002) → 339 (051002) → 290 AMC (051002).,HIGH
+051003,San Antonio de Esmoruco,051003,San Antonio de Esmoruco,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (051003) → 339 (051003) → 290 AMC (051003).,HIGH
+051101,Puna,051101,Puna,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (051101) → 339 (051101) → 290 AMC (051101).,HIGH
+051102,"Caiza ""D""",051102,"Caiza ""D""",EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (051102) → 339 (051102) → 290 AMC (051102).,HIGH
+051103,Ckochas,051103,Ckochas,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (051103) → 339 (051103) → 290 AMC (051103).,HIGH
+051201,Uyuni,051201,Uyuni,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (051201) → 339 (051201) → 290 AMC (051201).,HIGH
+051202,Tomave,051202,Tomave,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (051202) → 339 (051202) → 290 AMC (051202).,HIGH
+051203,Porco,051203,Porco,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (051203) → 339 (051203) → 290 AMC (051203).,HIGH
+051204,TIOC-Jatun Ayllu Yura,051202,Tomave,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (051204) → 339 (051202) → 290 AMC (051202).,HIGH
+051301,Arampampa,051301,Arampampa,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (051301) → 339 (051301) → 290 AMC (051301).,HIGH
+051302,Acasio,051302,Acasio,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (051302) → 339 (051302) → 290 AMC (051302).,HIGH
+051401,Llica,051401,Llica,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (051401) → 339 (051401) → 290 AMC (051401).,HIGH
+051402,Tahua,051402,Tahua,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (051402) → 339 (051402) → 290 AMC (051402).,HIGH
+051501,Villazón,051501,Villazón,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (051501) → 339 (051501) → 290 AMC (051501).,HIGH
+051601,San Agustín,050901_AMC,AMC Nor Lípez + Enrique Baldivieso,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (051601) → 339 (051601) → 290 AMC (050901_AMC).,HIGH
+060101,Tarija,060101,Tarija,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (060101) → 339 (060101) → 290 AMC (060101).,HIGH
+060201,Padcaya,060201,Padcaya,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (060201) → 339 (060201) → 290 AMC (060201).,HIGH
+060202,Bermejo,060202,Bermejo,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (060202) → 339 (060202) → 290 AMC (060202).,HIGH
+060301,Yacuiba,060301,Yacuiba,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (060301) → 339 (060301) → 290 AMC (060301).,HIGH
+060302,Caraparí,060302,Caraparí,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (060302) → 339 (060302) → 290 AMC (060302).,HIGH
+060303,Villa Montes,060303,Villamontes,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (060303) → 339 (060303) → 290 AMC (060303).,HIGH
+060401,Uriondo,060401,Uriondo,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (060401) → 339 (060401) → 290 AMC (060401).,HIGH
+060402,Yunchará,060402,Yunchará,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (060402) → 339 (060402) → 290 AMC (060402).,HIGH
+060501,San Lorenzo,060501,Villa San Lorenzo,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (060501) → 339 (060501) → 290 AMC (060501).,HIGH
+060502,El Puente,060502,El Puente,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (060502) → 339 (060502) → 290 AMC (060502).,HIGH
+060601,Entre Ríos,060601,Entre Ríos,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (060601) → 339 (060601) → 290 AMC (060601).,HIGH
+070101,Santa Cruz de la Sierra,070101,Santa Cruz de la Sierra,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (070101) → 339 (070101) → 290 AMC (070101).,HIGH
+070102,Cotoca,070102,Cotoca,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (070102) → 339 (070102) → 290 AMC (070102).,HIGH
+070103,Porongo,070103,Porongo,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (070103) → 339 (070103) → 290 AMC (070103).,HIGH
+070104,La Guardia,070104_AMC,AMC La Guardia + El Torno,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (070104) → 339 (070104) → 290 AMC (070104_AMC).,HIGH
+070105,El Torno,070104_AMC,AMC La Guardia + El Torno,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (070105) → 339 (070105) → 290 AMC (070104_AMC).,HIGH
+070201,Warnes,070201_AMC,AMC Warnes + Okinawa Uno,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (070201) → 339 (070201) → 290 AMC (070201_AMC).,HIGH
+070202,Okinawa Uno,070201_AMC,AMC Warnes + Okinawa Uno,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (070202) → 339 (070202) → 290 AMC (070201_AMC).,HIGH
+070301,San Ignacio de Velasco,070301,San Ignacio de Velasco,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (070301) → 339 (070301) → 290 AMC (070301).,HIGH
+070302,San Miguel de Velasco,070302,San Miguel de Velasco,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (070302) → 339 (070302) → 290 AMC (070302).,HIGH
+070303,San Rafael,070303,San Rafael,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (070303) → 339 (070303) → 290 AMC (070303).,HIGH
+070401,Buena Vista,070401,Buena Vista,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (070401) → 339 (070401) → 290 AMC (070401).,HIGH
+070402,San Carlos,070402_AMC,AMC San Carlos + Yapacaní + San Juan,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (070402) → 339 (070402) → 290 AMC (070402_AMC).,HIGH
+070403,Yapacaní,070402_AMC,AMC San Carlos + Yapacaní + San Juan,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (070403) → 339 (070403) → 290 AMC (070402_AMC).,HIGH
+070404,San Juan,070402_AMC,AMC San Carlos + Yapacaní + San Juan,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (070404) → 339 (070404) → 290 AMC (070402_AMC).,HIGH
+070501,San José de Chiquitos,070501,San José de Chiquitos,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (070501) → 339 (070501) → 290 AMC (070501).,HIGH
+070502,Pailón,070502,Pailón,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (070502) → 339 (070502) → 290 AMC (070502).,HIGH
+070503,Roboré,070503,Roboré,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (070503) → 339 (070503) → 290 AMC (070503).,HIGH
+070601,Portachuelo,070601_AMC,AMC Portachuelo + Colpa Bélgica,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (070601) → 339 (070601) → 290 AMC (070601_AMC).,HIGH
+070602,Santa Rosa del Sara,070602,Santa Rosa del Sara,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (070602) → 339 (070602) → 290 AMC (070602).,HIGH
+070603,Colpa Bélgica,070601_AMC,AMC Portachuelo + Colpa Bélgica,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (070603) → 339 (070603) → 290 AMC (070601_AMC).,HIGH
+070701,Lagunillas,070701,Lagunillas,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (070701) → 339 (070701) → 290 AMC (070701).,HIGH
+070702,Charagua (Autonomía Guarani Charagua Iyambae),070702,Charagua,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (070702) → 339 (070702) → 290 AMC (070702).,HIGH
+070703,Cabezas,070703,Cabezas,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (070703) → 339 (070703) → 290 AMC (070703).,HIGH
+070704,Cuevo,070704,Cuevo,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (070704) → 339 (070704) → 290 AMC (070704).,HIGH
+070705,Gutierrez (Autonomía Indígena Kereimba Iyaambae),070705,Gutiérrez,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (070705) → 339 (070705) → 290 AMC (070705).,HIGH
+070706,Camiri,070706,Camiri,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (070706) → 339 (070706) → 290 AMC (070706).,HIGH
+070707,Boyuibe,070707,Boyuibe,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (070707) → 339 (070707) → 290 AMC (070707).,HIGH
+070801,Vallegrande,070801,Vallegrande,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (070801) → 339 (070801) → 290 AMC (070801).,HIGH
+070802,Trigal,070802,Trigal,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (070802) → 339 (070802) → 290 AMC (070802).,HIGH
+070803,Moromoro,070803,Moro Moro,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (070803) → 339 (070803) → 290 AMC (070803).,HIGH
+070804,Postrervalle,070804,Postrer Valle,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (070804) → 339 (070804) → 290 AMC (070804).,HIGH
+070805,Pucará,070805,Pucara,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (070805) → 339 (070805) → 290 AMC (070805).,HIGH
+070901,Samaipata,070901,Samaipata,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (070901) → 339 (070901) → 290 AMC (070901).,HIGH
+070902,Pampagrande,070902,Pampa Grande,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (070902) → 339 (070902) → 290 AMC (070902).,HIGH
+070903,Mairana,070903,Mairana,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (070903) → 339 (070903) → 290 AMC (070903).,HIGH
+070904,Quirusillas,070904,Quirusillas,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (070904) → 339 (070904) → 290 AMC (070904).,HIGH
+071001,Montero,071001,Montero,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (071001) → 339 (071001) → 290 AMC (071001).,HIGH
+071002,General Saavedra,071002_AMC,AMC Gral. Saavedra + Mineros + F. Alonso + San Pedro,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (071002) → 339 (071002) → 290 AMC (071002_AMC).,HIGH
+071003,Mineros,071002_AMC,AMC Gral. Saavedra + Mineros + F. Alonso + San Pedro,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (071003) → 339 (071003) → 290 AMC (071002_AMC).,HIGH
+071004,Fernández Alonso,071002_AMC,AMC Gral. Saavedra + Mineros + F. Alonso + San Pedro,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (071004) → 339 (071004) → 290 AMC (071002_AMC).,HIGH
+071005,San Pedro,071002_AMC,AMC Gral. Saavedra + Mineros + F. Alonso + San Pedro,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (071005) → 339 (071005) → 290 AMC (071002_AMC).,HIGH
+071101,Concepción,071101_AMC,AMC Concepción + San Julián + Cuatro Cañadas,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (071101) → 339 (071101) → 290 AMC (071101_AMC).,HIGH
+071102,San Javier,071102,San Javier,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (071102) → 339 (071102) → 290 AMC (071102).,HIGH
+071105,San Ramón,071103,San Ramón,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (071105) → 339 (071103) → 290 AMC (071103).,HIGH
+071103,San Julián,071101_AMC,AMC Concepción + San Julián + Cuatro Cañadas,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (071103) → 339 (071104) → 290 AMC (071101_AMC).,HIGH
+071104,San Antonio de Lomerío,071105,San Antonio de Lomerío,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (071104) → 339 (071105) → 290 AMC (071105).,HIGH
+071106,Cuatro Cañadas,071101_AMC,AMC Concepción + San Julián + Cuatro Cañadas,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (071106) → 339 (071106) → 290 AMC (071101_AMC).,HIGH
+071201,San Matías,071201,San Matías,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (071201) → 339 (071201) → 290 AMC (071201).,HIGH
+071301,Comarapa,071301,Comarapa,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (071301) → 339 (071301) → 290 AMC (071301).,HIGH
+071302,Saipina,071302,Saipina,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (071302) → 339 (071302) → 290 AMC (071302).,HIGH
+071401,Puerto Suárez,071401_AMC,AMC Puerto Suárez + Puerto Quijarro,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (071401) → 339 (071401) → 290 AMC (071401_AMC).,HIGH
+071402,Puerto Quijarro,071401_AMC,AMC Puerto Suárez + Puerto Quijarro,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (071402) → 339 (071402) → 290 AMC (071401_AMC).,HIGH
+071403,El Carmen Rivero Tórrez,071403,Carmen Rivero Torrez,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (071403) → 339 (071403) → 290 AMC (071403).,HIGH
+071501,Ascensión de Guarayos,071501,Ascensión de Guarayos,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (071501) → 339 (071501) → 290 AMC (071501).,HIGH
+071502,Urubichá,071502,Urubichá,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (071502) → 339 (071502) → 290 AMC (071502).,HIGH
+071503,El Puente,071503,El Puente,EXACT_CODE,C06 + PanelAMC bridge,Agregación exacta 2024 (071503) → 339 (071503) → 290 AMC (071503).,HIGH
+080101,Trinidad,080101_AMC,AMC Beni Cercado (Trinidad + San Javier),VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (080101) → 339 (080101) → 290 AMC (080101_AMC).,HIGH
+080102,San Javier,080101_AMC,AMC Beni Cercado (Trinidad + San Javier),VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (080102) → 339 (080102) → 290 AMC (080101_AMC).,HIGH
+080201,Riberalta,080201_AMC,AMC Vaca Díez (Riberalta + Guayaramerín),VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (080201) → 339 (080201) → 290 AMC (080201_AMC).,HIGH
+080202,Guayaramerín,080201_AMC,AMC Vaca Díez (Riberalta + Guayaramerín),VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (080202) → 339 (080202) → 290 AMC (080201_AMC).,HIGH
+080301,Reyes,080301_AMC,AMC Gral. José Ballivián (Reyes + San Borja + Santa Rosa + Rurrenabaque),VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (080301) → 339 (080301) → 290 AMC (080301_AMC).,HIGH
+080302,San Borja,080301_AMC,AMC Gral. José Ballivián (Reyes + San Borja + Santa Rosa + Rurrenabaque),VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (080302) → 339 (080302) → 290 AMC (080301_AMC).,HIGH
+080303,Santa Rosa,080301_AMC,AMC Gral. José Ballivián (Reyes + San Borja + Santa Rosa + Rurrenabaque),VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (080303) → 339 (080303) → 290 AMC (080301_AMC).,HIGH
+080304,Puerto Menor de Rurrenabaque,080301_AMC,AMC Gral. José Ballivián (Reyes + San Borja + Santa Rosa + Rurrenabaque),VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (080304) → 339 (080304) → 290 AMC (080301_AMC).,HIGH
+080401,Santa Ana,080401_AMC,AMC Yacuma (Santa Ana + Exaltación),VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (080401) → 339 (080401) → 290 AMC (080401_AMC).,HIGH
+080402,Exaltación,080401_AMC,AMC Yacuma (Santa Ana + Exaltación),VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (080402) → 339 (080402) → 290 AMC (080401_AMC).,HIGH
+080501,San Ignacio,080501,San Ignacio,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (080501) → 339 (080501) → 290 AMC (080501).,HIGH
+080601,Loreto,080601_AMC,AMC Marbán (Loreto + San Andrés),VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (080601) → 339 (080601) → 290 AMC (080601_AMC).,HIGH
+080602,San Andrés,080601_AMC,AMC Marbán (Loreto + San Andrés),VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (080602) → 339 (080602) → 290 AMC (080601_AMC).,HIGH
+080701,San Joaquín,080701_AMC,AMC Mamoré (San Joaquín + San Ramón + Puerto Siles),VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (080701) → 339 (080701) → 290 AMC (080701_AMC).,HIGH
+080702,San Ramón,080701_AMC,AMC Mamoré (San Joaquín + San Ramón + Puerto Siles),VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (080702) → 339 (080702) → 290 AMC (080701_AMC).,HIGH
+080703,Puerto Siles,080701_AMC,AMC Mamoré (San Joaquín + San Ramón + Puerto Siles),VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (080703) → 339 (080703) → 290 AMC (080701_AMC).,HIGH
+080801,Magdalena,080801_AMC,AMC Iténez (Magdalena + Baures + Huacaraje),VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (080801) → 339 (080801) → 290 AMC (080801_AMC).,HIGH
+080802,Baures,080801_AMC,AMC Iténez (Magdalena + Baures + Huacaraje),VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (080802) → 339 (080802) → 290 AMC (080801_AMC).,HIGH
+080803,Huacaraje,080801_AMC,AMC Iténez (Magdalena + Baures + Huacaraje),VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (080803) → 339 (080803) → 290 AMC (080801_AMC).,HIGH
+080901,TIOC-Territorio Indígena Multiétnico,080501,San Ignacio,VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (080901) → 339 (080501) → 290 AMC (080501).,HIGH
+090101,Cobija,090101_AMC,AMC Nicolás Suárez (Cobija + Porvenir + Bolpebra + Bella Flor),VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (090101) → 339 (090101) → 290 AMC (090101_AMC).,HIGH
+090102,Porvenir,090101_AMC,AMC Nicolás Suárez (Cobija + Porvenir + Bolpebra + Bella Flor),VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (090102) → 339 (090102) → 290 AMC (090101_AMC).,HIGH
+090103,Bolpebra,090101_AMC,AMC Nicolás Suárez (Cobija + Porvenir + Bolpebra + Bella Flor),VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (090103) → 339 (090103) → 290 AMC (090101_AMC).,HIGH
+090104,Bella Flor,090101_AMC,AMC Nicolás Suárez (Cobija + Porvenir + Bolpebra + Bella Flor),VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (090104) → 339 (090104) → 290 AMC (090101_AMC).,HIGH
+090201,Puerto Rico,090201_AMC,AMC Manuripi (Puerto Rico + San Pedro + Filadelfia),VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (090201) → 339 (090201) → 290 AMC (090201_AMC).,HIGH
+090202,San Pedro,090201_AMC,AMC Manuripi (Puerto Rico + San Pedro + Filadelfia),VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (090202) → 339 (090202) → 290 AMC (090201_AMC).,HIGH
+090203,Filadelfia,090201_AMC,AMC Manuripi (Puerto Rico + San Pedro + Filadelfia),VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (090203) → 339 (090203) → 290 AMC (090201_AMC).,HIGH
+090301,Puerto Gonzalo Moreno,090301_AMC,AMC Madre de Dios (Puerto Gonzalo Moreno + San Lorenzo + Sena),VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (090301) → 339 (090301) → 290 AMC (090301_AMC).,HIGH
+090302,San Lorenzo,090301_AMC,AMC Madre de Dios (Puerto Gonzalo Moreno + San Lorenzo + Sena),VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (090302) → 339 (090302) → 290 AMC (090301_AMC).,HIGH
+090303,Sena,090301_AMC,AMC Madre de Dios (Puerto Gonzalo Moreno + San Lorenzo + Sena),VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (090303) → 339 (090303) → 290 AMC (090301_AMC).,HIGH
+090401,Santa Rosa,090401_AMC,AMC Abuná (Santa Rosa + Ingavi),VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (090401) → 339 (090401) → 290 AMC (090401_AMC).,HIGH
+090402,Ingavi,090401_AMC,AMC Abuná (Santa Rosa + Ingavi),VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (090402) → 339 (090402) → 290 AMC (090401_AMC).,HIGH
+090501,Nueva Esperanza,090501_AMC,AMC Gral. Federico Román (Nueva Esperanza + Villa Nueva + Santos Mercado),VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (090501) → 339 (090501) → 290 AMC (090501_AMC).,HIGH
+090502,Villa Nueva,090501_AMC,AMC Gral. Federico Román (Nueva Esperanza + Villa Nueva + Santos Mercado),VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (090502) → 339 (090502) → 290 AMC (090501_AMC).,HIGH
+090503,Santos Mercado,090501_AMC,AMC Gral. Federico Román (Nueva Esperanza + Villa Nueva + Santos Mercado),VERIFIED_HISTORICAL,C06 + PanelAMC bridge,Agregación exacta 2024 (090503) → 339 (090503) → 290 AMC (090501_AMC).,HIGH

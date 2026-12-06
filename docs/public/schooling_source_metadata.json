@@ -1,0 +1,462 @@
+{
+  "1992": {
+    "source": "Inputs/Censo 1992/Censo 1992/Base Redatam/cpv1992com.dicx",
+    "sha256": "c8a51a02ac8e1ffe57cefdaacf4818438bf46bc058d2e1ab251495c6eac38dc8",
+    "variables": [
+      {
+        "name": "P11",
+        "label": "Asiste o asistió a algún centro de enseñanza regular",
+        "values": {
+          "1": "Asiste",
+          "2": "No asiste pero asistió",
+          "3": "Nunca asistió"
+        }
+      },
+      {
+        "name": "P12",
+        "label": "Ciclo o Nivel más alto que asiste o asistió en la enseñanza regular",
+        "values": {
+          "0": "Primaria",
+          "1": "Secundaria",
+          "2": "Basico",
+          "3": "Intermedio",
+          "4": "Medio",
+          "5": "Ensenanza tecnica",
+          "6": "Normal",
+          "7": "Universidad",
+          "8": "Otro"
+        }
+      },
+      {
+        "name": "P13",
+        "label": "Finalizo ese ciclo o nivel",
+        "values": {
+          "1": "Si",
+          "2": "No"
+        }
+      },
+      {
+        "name": "P14",
+        "label": "Ultimo Año o curso aprobado en ese nivel",
+        "values": {}
+      }
+    ]
+  },
+  "2001_343m": {
+    "source": "Inputs/Censo 2001/Base_Redatam_343_INE/extracted/CPV2001 343M/baser/cen2001_mun.dicX",
+    "sha256": "0ad39cd811f25ad5b8672d290d1852f6214229ba1181542d46f25d2319f94d99",
+    "variables": [
+      {
+        "name": "P37",
+        "label": "Asiste a una escuela o colegio",
+        "values": {
+          "1": "NO ASISTE",
+          "2": "SI A UNA PUBLICA",
+          "3": "SI A UNA PRIVADA",
+          "9": "Sin especificar"
+        }
+      },
+      {
+        "name": "P38",
+        "label": "Nivel de Asistencia",
+        "values": {
+          "12": "EDUCACION PREESCOLAR",
+          "16": "PRIMARIA",
+          "17": "SECUNDARIA",
+          "99": "Sin especificar"
+        }
+      },
+      {
+        "name": "P39NIV",
+        "label": "Nivel más alto de instrucción que aprobó",
+        "values": {
+          "11": "NINGUNO",
+          "12": "EDUCACION PREESCOLAR",
+          "13": "BASICO",
+          "14": "INTERMEDIO",
+          "15": "MEDIO",
+          "16": "PRIMARIA ACTUAL",
+          "17": "SECUNDARIA ACTUAL",
+          "18": "LICENCIATURA",
+          "19": "TECNICO",
+          "20": "NORMAL",
+          "21": "MILITAR O POLICIAL",
+          "22": "TECNICO DE INSTITUTO",
+          "23": "OTRO",
+          "99": "Sin especificar"
+        }
+      },
+      {
+        "name": "P39CUR",
+        "label": "Curso más alto de instrucción que aprobó",
+        "values": {
+          "1": "1",
+          "2": "2",
+          "3": "3",
+          "4": "4",
+          "5": "5",
+          "6": "6",
+          "7": "7",
+          "8": "8",
+          "9": "Sin especificar"
+        }
+      },
+      {
+        "name": "P40NIV",
+        "label": "Para ingresar al nivel no universitario, que nivel aprobó",
+        "values": {
+          "11": "NINGUNO",
+          "13": "BASICO",
+          "14": "INTERMEDIO",
+          "15": "MEDIO",
+          "16": "PRIMARIA ACTUAL",
+          "17": "SECUNDARIA ACTUAL",
+          "99": "Sin especificar"
+        }
+      },
+      {
+        "name": "P40CUR",
+        "label": "Para ingresar al curso no universitario, que nivel aprobó",
+        "values": {
+          "1": "1",
+          "2": "2",
+          "3": "3",
+          "4": "4",
+          "5": "5",
+          "6": "6",
+          "7": "7",
+          "8": "8",
+          "9": "Sin especificar"
+        }
+      }
+    ]
+  },
+  "2012_343m": {
+    "source": "Inputs/Censo 2012/Base_Redatam_343_INE/extracted/CPV2012 343M/baser/cen2012_343.dicX",
+    "sha256": "adcf0547bae851c35cedef3d3c1f0d104a9fbb748ae0375a1f62d7d3a7ac3685",
+    "variables": [
+      {
+        "name": "P36",
+        "label": "Asiste a una escuela o colegio",
+        "values": {
+          "1": "Sí, a una pública",
+          "2": "Sí, a una privada",
+          "3": "Sí, a una de convenio",
+          "4": "No asiste",
+          "9": "Sin especificar"
+        }
+      },
+      {
+        "name": "P37A",
+        "label": "Nivel más alto de instrucción que aprobó",
+        "values": {
+          "0": "No Aplica",
+          "1": "Ninguno",
+          "2": "Curso de alfabetización",
+          "3": "Inicial (Pre-kinder, kinder)",
+          "4": "Sistema Antiguo: Básico (1 a 5 años)",
+          "5": "Sistema Antiguo: Intermedio (1 a 3 años)",
+          "6": "Sistema Antiguo: Medio (1 a 4 años)",
+          "7": "Sistema Anterior: Primaria (1 a 8 años)",
+          "8": "Sistema Anterior: Secundario 1 a 4 años)",
+          "9": "Sistema Actual: Primaria (1 a 6 años)",
+          "10": "Sistema Actual: Secundaria (1 a 6 años)",
+          "11": "Técnico universitario",
+          "12": "Licenciatura",
+          "13": "Maestría",
+          "14": "Doctorado",
+          "15": "Normal Superior",
+          "16": "Militar o Policial",
+          "17": "Técnico de Instituto",
+          "18": "Otro",
+          "99": "No Respondieron"
+        }
+      },
+      {
+        "name": "P37B",
+        "label": "Curso más alto de instrucción que aprobó",
+        "values": {}
+      },
+      {
+        "name": "P38A",
+        "label": "Para ingresar a este nivel, cual fue el nivel de educacion escolar que aprobó",
+        "values": {
+          "1": "Sistema Antiguo: Básico (1 a 5 años)",
+          "2": "Sistema Antiguo: Intermedio (1 a 3 años)",
+          "3": "Sistema Antiguo: Medio (1 a 4 años)",
+          "4": "Sistema Anterior: Primaria (1 a 8 años)",
+          "5": "Sistema Anterior: Secundario 1 a 4 años)",
+          "6": "Sistema Actual: Primaria (1 a 6 años)",
+          "7": "Sistema Actual: Secundaria (1 a 6 años)",
+          "9": "No respondieron"
+        }
+      },
+      {
+        "name": "P38B",
+        "label": "Para ingresar a este nivel, cual fue el curso de educacion escolar que aprobó",
+        "values": {}
+      },
+      {
+        "name": "P37A_NIVELNUE",
+        "label": "Nivel más alto de instrucción que aprobó",
+        "values": {
+          "0": "No Aplica",
+          "1": "Ninguno",
+          "2": "Curso de alfabetización",
+          "3": "Inicial (Pre-kinder, kinder)",
+          "4": "Sistema Antiguo: Básico (1 a 5 años)",
+          "5": "Sistema Antiguo: Intermedio (1 a 3 años)",
+          "6": "Sistema Antiguo: Medio (1 a 4 años)",
+          "7": "Sistema Anterior: Primaria (1 a 8 años)",
+          "8": "Sistema Anterior: Secundario 1 a 4 años)",
+          "9": "Sistema Actual: Primaria (1 a 6 años)",
+          "10": "Sistema Actual: Secundaria (1 a 6 años)",
+          "11": "Técnico universitario",
+          "12": "Licenciatura",
+          "13": "Maestría",
+          "14": "Doctorado",
+          "15": "Normal Superior",
+          "16": "Militar o Policial",
+          "17": "Técnico de Instituto",
+          "18": "Otro",
+          "99": "No Respondieron"
+        }
+      },
+      {
+        "name": "P37B_CURSONUE",
+        "label": "Curso más alto de instrucción que aprobó",
+        "values": {}
+      },
+      {
+        "name": "P38A_NIVELNUE",
+        "label": "Nivel de educación escolar aprobado",
+        "values": {}
+      },
+      {
+        "name": "P38B_CURSONUE",
+        "label": "Nivel de educación escolar aprobado",
+        "values": {}
+      }
+    ]
+  },
+  "2012_com": {
+    "source": "Inputs/Censo 2012/Censo 2012/Base Redatam/CPV2012Comunidad.dicx",
+    "sha256": "831ad9df076f62659933a6204b2d689e60ea280c4fdea18b1364b5a7f9714735",
+    "variables": [
+      {
+        "name": "P36",
+        "label": "Asiste a una escuela o colegio",
+        "values": {
+          "1": "Sí, a una pública",
+          "2": "Sí, a una privada",
+          "3": "Sí, a una de convenio",
+          "4": "No asiste",
+          "9": "Sin especificar"
+        }
+      },
+      {
+        "name": "P37A_NIVELNUE",
+        "label": "Nivel más alto de instrucción que aprobó",
+        "values": {
+          "1": "Ninguno",
+          "10": "Sistema Actual: Secundaria (1 a 6 años)",
+          "11": "Técnico universitario",
+          "12": "Licenciatura",
+          "13": "Maestría",
+          "14": "Doctorado",
+          "15": "Normal Superior",
+          "16": "Militar o Policial",
+          "17": "Técnico de Instituto",
+          "18": "Otro",
+          "2": "Curso de alfabetización",
+          "3": "Inicial (Pre-kinder, kinder)",
+          "9": "Sistema Actual: Primaria (1 a 6 años)",
+          "99": "Sin especificar"
+        }
+      }
+    ]
+  },
+  "2024": {
+    "source": "Inputs/CPV2024/Base de datos Redatam 7/Base de datos Redatam 7/base/CEN24.dicX",
+    "sha256": "a0b2eaaf6c96d954f6c081cee704f217ac217fab355448eb8bf8cd4b80dc1f87",
+    "variables": [
+      {
+        "name": "P38_ASISTE",
+        "label": "38. Actualmente, asiste como estudiante a:",
+        "values": {
+          "1": "Curso de alfabetización o post alfabetización",
+          "2": "Centro de Educación Alternativa (CEA)",
+          "3": "Centro de Educación Especial",
+          "4": "Guardería o centro infantil",
+          "5": "Pre kínder, kínder, escuela o colegio",
+          "6": "Instituto de Formación Técnica Profesional",
+          "7": "Universidades, UNIPOL, UNIMIL, Escuela Superior de Formación de Maestros",
+          "8": "No asiste",
+          "9": "Sin especificar"
+        }
+      },
+      {
+        "name": "P39_TIPOEST",
+        "label": "39. El centro o establecimiento educativo al que asiste es:",
+        "values": {
+          "1": "Público o de convenio",
+          "2": "Privado",
+          "9": "Sin especificar"
+        }
+      },
+      {
+        "name": "P41A_NIVEL",
+        "label": "41.A. Cuál es el último curso o año  que aprobó y en que nivel educativo (Nivel)",
+        "values": {
+          "1": "Ninguno",
+          "2": "Curso de alfabetización",
+          "3": "Inicial (Pre kínder, kínder)",
+          "4": "Básico",
+          "5": "Intermedio",
+          "6": "Medio",
+          "7": "Primaria",
+          "8": "Secundaria",
+          "9": "Técnico Medio",
+          "10": "Técnico Superior",
+          "11": "Licenciatura",
+          "12": "Maestría",
+          "13": "Doctorado",
+          "99": "Sin especificar"
+        }
+      },
+      {
+        "name": "P41B_CURSO",
+        "label": "41.B. Cuál es el último curso o año  que aprobó y en que nivel educativo (Curso o Año)",
+        "values": {
+          "9": "Sin especificar"
+        }
+      },
+      {
+        "name": "P41A_NIVEL_ACT",
+        "label": "Nivel educativo alcanzado: sistema actual (5 o más años de edad)",
+        "values": {
+          "1": "Ninguno",
+          "2": "Curso de Alfabetización",
+          "3": "Inicial (Pre kínder, kínder)",
+          "7": "Primaria",
+          "8": "Secundaria",
+          "9": "Técnico Medio",
+          "10": "Técnico Superior",
+          "11": "Licenciatura",
+          "12": "Maestría",
+          "13": "Doctorado",
+          "99": "Sin especificar"
+        }
+      },
+      {
+        "name": "P41B_CURSO_ACT",
+        "label": "Curso o año aprobado: sistema actual (5 o más años de edad)",
+        "values": {
+          "9": "Sin especificar"
+        }
+      },
+      {
+        "name": "NIVEL_EDU",
+        "label": "Nivel educativo alcanzado agrupado (19 o más años de edad, residentes en el país y que respondieron a la pregunta)",
+        "values": {
+          "1": "Ninguno",
+          "2": "Primaria",
+          "3": "Secundaria",
+          "4": "Superior"
+        }
+      },
+      {
+        "name": "ASISTE",
+        "label": "Asistencia educativa (residentes en el país y que respondieron a la pregunta)",
+        "values": {
+          "1": "Sí",
+          "2": "No"
+        }
+      },
+      {
+        "name": "GEDADEDU",
+        "label": "Grupo de edad según asistencia educativa (residentes en el país y que respondieron a la pregunta)",
+        "values": {
+          "1": "0 - 3",
+          "2": "4 - 5",
+          "3": "6 - 11",
+          "4": "12 - 17",
+          "5": "18 - 24",
+          "6": "25 - 59",
+          "7": "60 o más"
+        }
+      }
+    ]
+  },
+  "1976": {
+    "source": "Inputs/Censo 1976/Censo 1976/BOL_POB_ 1976_.sav",
+    "variables": [
+      {
+        "name": "p03",
+        "label": "SEXO",
+        "values": {
+          "1.0": "HOMBRE",
+          "2.0": "MUJER"
+        }
+      },
+      {
+        "name": "p04",
+        "label": "EDAD",
+        "values": {}
+      },
+      {
+        "name": "p11",
+        "label": "ASISTE A ESCUELA U OTRO CENTRO EDUCATIVO",
+        "values": {
+          "1.0": "SI ASISTE",
+          "2.0": "NO ASISTE"
+        }
+      },
+      {
+        "name": "p14",
+        "label": "NIVEL Y CURSO APROBADO",
+        "values": {
+          "0.0": "NINGUNO",
+          "1.0": "SOLO ALFABETIZADO",
+          "11.0": "BASICO 1",
+          "12.0": "BASICO 2",
+          "13.0": "BASICO 3",
+          "14.0": "BASICO 4",
+          "15.0": "BASICO 5",
+          "21.0": "INTERMEDIO 1",
+          "22.0": "INTERMEDIO 2",
+          "23.0": "INTERMEDIO 3",
+          "31.0": "MEDIO 1",
+          "32.0": "MEDIO 2",
+          "33.0": "MEDIO 3",
+          "34.0": "MEDIO 4",
+          "41.0": "PRIMARIA 1",
+          "42.0": "PRIMARIA 2",
+          "43.0": "PRIMARIA 3",
+          "44.0": "PRIMARIA 4",
+          "45.0": "PRIMARIA 5",
+          "46.0": "PRIMARIA 6",
+          "51.0": "SECUNDARIA 1",
+          "52.0": "SECUNDARIA 2",
+          "53.0": "SECUNDARIA 3",
+          "54.0": "SECUNDARIA 4",
+          "55.0": "SECUNDARIA 5",
+          "56.0": "SECUNDARIA 6",
+          "61.0": "NORMAL 1",
+          "62.0": "NORMAL 2",
+          "63.0": "NORMAL 3",
+          "64.0": "NORMAL 4",
+          "71.0": "UNIVERSIDAD 1",
+          "72.0": "UNIVERSIDAD 2",
+          "73.0": "UNIVERSIDAD 3",
+          "74.0": "UNIVERSIDAD 4",
+          "75.0": "UNIVERSIDAD 5",
+          "81.0": "OTRO 1",
+          "82.0": "OTRO 2",
+          "83.0": "OTRO 3",
+          "84.0": "OTRO 4"
+        }
+      }
+    ]
+  }
+}

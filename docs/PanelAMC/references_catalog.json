@@ -2230,12 +2230,31 @@
         "version": "0.5.0",
         "url": "https://quarcs-lab.github.io/geo4bolivia/",
         "urldate": "2026-11-18",
-        "note": "Metadata from CITATION.cff; release date 2026-11-17. Inspected repository commit 5fd1dbe9b508cc6996daa62ae15b9d224094f1c4. Code, data and boundary terms differ; see LICENSE-DATA."
+        "note": "Metadata from CITATION.cff; release date 2026-11-17. Inspected repository commit 5fd1dbe9b508cc6996daa62ae15b9d224094f1c4. Code, data and boundary terms differ; see LICENSE-DATA. Official citation confirmed in archived Geo4Bolivia README. Primary cartographic research infrastructure reference; acknowledge Professor Carlos Méndez and QuaRCS Lab. SDSN municipal geometry is CC BY 4.0, explicitly licensed by SDSN Bolivia; see SDSN_LICENSE_NOTICE.md."
       },
       "group": "background",
       "sources": [
         "References/census_sources.bib"
-      ]
+      ],
+      "primary_cartographic_reference": true,
+      "official_citation": "Mendez, C. (2026). GeoDevelopment Observatory of Bolivia. https://quarcs-lab.github.io/geo4bolivia/",
+      "acknowledgment": "Professor Carlos Méndez and QuaRCS Lab",
+      "citation_evidence": {
+        "path": "Outputs/Contract_01/Evidence/Sources/Mendez2024Conversion/README.md",
+        "sha256": "e16cae9f58310b9833fbb2fae322ac4898bd126cc1bea5c0022ecb3832a4c19e",
+        "role": "Official project citation and geographic research infrastructure"
+      },
+      "source_license": {
+        "T20": "PASS",
+        "license": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source_specific_license": "https://github.com/quarcs-lab/gdo4bolivia/blob/2381d551bb37ca01987b281d81f6615f09c552db/LICENSE-DATA",
+        "original_private_grant_located": false,
+        "public_license_evidence_located": true,
+        "grant_scope_for_this_release": "SDSN Bolivia 2025 municipal geometry and its identified derivatives; other source terms preserved",
+        "citation_is_redistribution_permission": false,
+        "evidence": "rights/evidence/GEOGRAPHIC_LICENSE_MATCH.json"
+      }
     },
     {
       "key": "sdsn_municipal_boundaries_2025",

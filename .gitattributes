@@ -1,2 +1,8 @@
-# Preserve published data, figures and manifest checksums byte-for-byte.
 * -text
+"docs/data/Geography/343.geojson" filter=lfs diff=lfs merge=lfs -text
+"docs/data/Metadata/estimation_destination_bounds.csv" filter=lfs diff=lfs merge=lfs -text
+"docs/downloads/census_complete_panels_v1.1.0.zip" filter=lfs diff=lfs merge=lfs -text
+"docs/downloads/exact_only_research_panels_v1.1.0.zip" filter=lfs diff=lfs merge=lfs -text
+"docs/downloads/extended_research_panels_v1.1.0.zip" filter=lfs diff=lfs merge=lfs -text
+"docs/downloads/historical_research_panels_v1.1.0.zip" filter=lfs diff=lfs merge=lfs -text
+"docs/downloads/research_package_v1.1.0.zip" filter=lfs diff=lfs merge=lfs -text

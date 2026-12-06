@@ -1,0 +1,84 @@
+{
+  "version": "1.0.0-rc.3",
+  "status": "candidate",
+  "schema": "c12-sex-long-v1",
+  "files": [
+    {
+      "file": "PanelAMC_counts_by_sex.parquet",
+      "bytes": 3473317,
+      "sha256": "2b633a932281f5153d290036c121f20fb18a7dd893090d74b17a896ab42a88d5",
+      "architecture": "PanelAMC",
+      "sexes": [
+        "total",
+        "male",
+        "female"
+      ]
+    },
+    {
+      "file": "PanelAMC_rates_by_sex.parquet",
+      "bytes": 10770734,
+      "sha256": "7529711947832a9a3718e4203ebc401551557e30760537c98cfb2d752d0bd3b4",
+      "architecture": "PanelAMC",
+      "sexes": [
+        "total",
+        "male",
+        "female"
+      ]
+    },
+    {
+      "file": "Panel339_counts_by_sex.parquet",
+      "bytes": 3544717,
+      "sha256": "c36cab974148b1f034880fb6ac081c90bd4878d7fe32e27347d3362164309abe",
+      "architecture": "Panel339",
+      "sexes": [
+        "total",
+        "male",
+        "female"
+      ]
+    },
+    {
+      "file": "Panel339_rates_by_sex.parquet",
+      "bytes": 10214929,
+      "sha256": "72e3674ed94955ff68f9f93c3525fab11d9877b8399295c49e8ead31b4d27e31",
+      "architecture": "Panel339",
+      "sexes": [
+        "total",
+        "male",
+        "female"
+      ]
+    },
+    {
+      "file": "Panel343_counts_by_sex.parquet",
+      "bytes": 3974238,
+      "sha256": "43774740dd9b540b30f7d47c2f984fda75f0ad3859725beb2d5500ccb2ec5b79",
+      "architecture": "Panel343",
+      "sexes": [
+        "total",
+        "male",
+        "female"
+      ]
+    },
+    {
+      "file": "Panel343_rates_by_sex.parquet",
+      "bytes": 10830817,
+      "sha256": "30b10ad01dd4ec15c4b26209b3fc99ab334a00910c6b4eb64e9abd8d10284cc8",
+      "architecture": "Panel343",
+      "sexes": [
+        "total",
+        "male",
+        "female"
+      ]
+    }
+  ],
+  "geographic_codes": "text",
+  "sexes": [
+    "total",
+    "male",
+    "female"
+  ],
+  "missing_values": "null with availability_status; never zero-filled",
+  "counts": "Reported original counts retained except authorized occupied-residential-universe corrections (1992–2024) and public-school attendance intersection (2024). Differences are audited in C12.",
+  "1976": "Original dwelling resident counts retained; unverifiable residential cross-tabulations and rates are NA. Full national totals include unresolved geography.",
+  "privacy": "Aggregates only; no individual records.",
+  "rounding": "Full numerator/denominator precision; display rounding only."
+}

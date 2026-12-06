@@ -1,0 +1,41 @@
+{
+  "application": "Bolivia Census Observatory",
+  "release_version": "1.1.0",
+  "scientific_data_version": "1.1.0-rc.5",
+  "operational_geographies": [
+    "290AMC",
+    "339",
+    "343"
+  ],
+  "main_product": "OPERATIONAL",
+  "research_products": [
+    "STRICT",
+    "EXTENDED"
+  ],
+  "other_observatories_included": false,
+  "raw_extractions": "targeted education-only, five census sources; no unrelated extraction",
+  "territorial_reconstructions": 0,
+  "human_acceptance": "2026-12-06",
+  "publication_date": null,
+  "public_product_labels": {
+    "es": "Armonizado",
+    "en": "Harmonized"
+  },
+  "public_periods": {
+    "290AMC": [
+      1976,
+      2024
+    ],
+    "339": [
+      1992,
+      2024
+    ],
+    "343": [
+      1992,
+      2024
+    ]
+  },
+  "original_scientific_blocks_preserved": true,
+  "schooling_estimand": "attainment-weighted approximate-years index, not observed completed years",
+  "SDSN_public_redistribution": "UNCONFIRMED"
+}

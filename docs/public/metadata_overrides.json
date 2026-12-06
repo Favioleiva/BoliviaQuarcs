@@ -1,0 +1,72 @@
+{
+  "C12_COUNT_educ_attain_sup_univ_15plus": {
+    "year_labels": {
+      "1976": {
+        "es": "Otra formación declarada (15+, 1976)",
+        "en": "Other reported education (15+, 1976)"
+      }
+    },
+    "r05_warning": {
+      "1976": {
+        "es": "1976: clasificación heredada distinta; valores originales preservados.",
+        "en": "1976: different inherited classification; original values preserved."
+      }
+    }
+  },
+  "C12_RATE_educ_attain_sup_univ_15plus": {
+    "year_labels": {
+      "1976": {
+        "es": "Otra formación declarada (15+, 1976)",
+        "en": "Other reported education (15+, 1976)"
+      }
+    },
+    "r05_warning": {
+      "1976": {
+        "es": "1976: clasificación heredada distinta; valores originales preservados.",
+        "en": "1976: different inherited classification; original values preserved."
+      }
+    }
+  },
+  "C12_COUNT_educ_attain_sup_non_univ_15plus": {
+    "year_labels": {
+      "1976": {
+        "es": "Normal y universidad (15+, 1976)",
+        "en": "Teacher training and university (15+, 1976)"
+      }
+    },
+    "r05_warning": {
+      "1976": {
+        "es": "1976: clasificación heredada distinta; valores originales preservados.",
+        "en": "1976: different inherited classification; original values preserved."
+      }
+    }
+  },
+  "C12_RATE_educ_attain_sup_non_univ_15plus": {
+    "year_labels": {
+      "1976": {
+        "es": "Normal y universidad (15+, 1976)",
+        "en": "Teacher training and university (15+, 1976)"
+      }
+    },
+    "r05_warning": {
+      "1976": {
+        "es": "1976: clasificación heredada distinta; valores originales preservados.",
+        "en": "1976: different inherited classification; original values preserved."
+      }
+    }
+  },
+  "C12_RATE_pct_educ_higher_15plus": {
+    "year_labels": {
+      "1976": {
+        "es": "Normal, universidad y otra formación (15+, 1976)",
+        "en": "Teacher training, university and other education (15+, 1976)"
+      }
+    },
+    "r05_warning": {
+      "1976": {
+        "es": "1976: clasificación heredada distinta; valores originales preservados.",
+        "en": "1976: different inherited classification; original values preserved."
+      }
+    }
+  }
+}

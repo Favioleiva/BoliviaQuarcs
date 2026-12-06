@@ -1,0 +1,237 @@
+{
+  "measures": 646,
+  "original_C14": 127,
+  "variables": 306,
+  "exact_duplicate_proofs": [
+    {
+      "alias": "C14_ALT_S42",
+      "canonical": "C12_COUNT_elec_has_electricity_viv",
+      "cells": 1944,
+      "source_rule": "v02=1 and v09=1",
+      "canonical_source": "elec_has_electricity_viv"
+    },
+    {
+      "alias": "C14_ALT_S44",
+      "canonical": "C12_COUNT_elec_no_electricity_viv",
+      "cells": 1944,
+      "source_rule": "v02=1 and v09=2",
+      "canonical_source": "elec_no_electricity_viv"
+    },
+    {
+      "alias": "C14_ALT_S72",
+      "canonical": "C12_COUNT_floor_brick_viv",
+      "cells": 1944,
+      "source_rule": "v02=1 and v05=3",
+      "canonical_source": "floor_brick_viv"
+    },
+    {
+      "alias": "C14_ALT_S66",
+      "canonical": "C12_COUNT_floor_cement_viv",
+      "cells": 1944,
+      "source_rule": "v02=1 and v05=4",
+      "canonical_source": "floor_cement_viv"
+    },
+    {
+      "alias": "C14_ALT_S64",
+      "canonical": "C12_COUNT_floor_dirt_viv",
+      "cells": 1944,
+      "source_rule": "v02=1 and v05=5",
+      "canonical_source": "floor_dirt_viv"
+    },
+    {
+      "alias": "C14_ALT_S70",
+      "canonical": "C12_COUNT_floor_tile_ceramic_viv",
+      "cells": 1944,
+      "source_rule": "v02=1 and v05=2",
+      "canonical_source": "floor_tile_ceramic_viv"
+    },
+    {
+      "alias": "C14_ALT_S68",
+      "canonical": "C12_COUNT_floor_wood_parquet_viv",
+      "cells": 1944,
+      "source_rule": "v02=1 and v05=1",
+      "canonical_source": "floor_wood_parquet_viv"
+    },
+    {
+      "alias": "C14_ALT_S74",
+      "canonical": "C12_COUNT_has_dedicated_kitchen_viv",
+      "cells": 1944,
+      "source_rule": "v02=1 and v12=1",
+      "canonical_source": "has_dedicated_kitchen_viv"
+    },
+    {
+      "alias": "C14_ALT_S60",
+      "canonical": "C12_COUNT_roof_concrete_viv",
+      "cells": 1944,
+      "source_rule": "v02=1 and v04=3",
+      "canonical_source": "roof_concrete_viv"
+    },
+    {
+      "alias": "C14_ALT_S56",
+      "canonical": "C12_COUNT_roof_metal_calamina_viv",
+      "cells": 1944,
+      "source_rule": "v02=1 and v04=1",
+      "canonical_source": "roof_metal_calamina_viv"
+    },
+    {
+      "alias": "C14_ALT_S62",
+      "canonical": "C12_COUNT_roof_straw_palm_viv",
+      "cells": 1944,
+      "source_rule": "v02=1 and v04=4",
+      "canonical_source": "roof_straw_palm_viv"
+    },
+    {
+      "alias": "C14_ALT_S58",
+      "canonical": "C12_COUNT_roof_tiles_viv",
+      "cells": 1944,
+      "source_rule": "v02=1 and v04=2",
+      "canonical_source": "roof_tiles_viv"
+    },
+    {
+      "alias": "C14_ALT_S32",
+      "canonical": "C12_COUNT_sanit_has_bathroom_viv",
+      "cells": 1944,
+      "source_rule": "v02=1 and v081 in {1,2}",
+      "canonical_source": "sanit_has_bathroom_viv"
+    },
+    {
+      "alias": "C14_ALT_S40",
+      "canonical": "C12_COUNT_sanit_none_viv",
+      "cells": 1944,
+      "source_rule": "v02=1 and v081=3",
+      "canonical_source": "sanit_none_viv"
+    },
+    {
+      "alias": "C14_ALT_S38",
+      "canonical": "C12_COUNT_sanit_pit_latrine_viv",
+      "cells": 1944,
+      "source_rule": "v02=1 and v082=3",
+      "canonical_source": "sanit_pit_latrine_viv"
+    },
+    {
+      "alias": "C14_ALT_S36",
+      "canonical": "C12_COUNT_sanit_septic_viv",
+      "cells": 1944,
+      "source_rule": "v02=1 and v082=2",
+      "canonical_source": "sanit_septic_viv"
+    },
+    {
+      "alias": "C14_ALT_S34",
+      "canonical": "C12_COUNT_sanit_sewer_viv",
+      "cells": 1944,
+      "source_rule": "v02=1 and v082=1",
+      "canonical_source": "sanit_sewer_viv"
+    },
+    {
+      "alias": "C14_ALT_S80",
+      "canonical": "C12_COUNT_tenure_anticretico_viv",
+      "cells": 1944,
+      "source_rule": "v02=1 and v14=3",
+      "canonical_source": "tenure_anticretico_viv"
+    },
+    {
+      "alias": "C14_ALT_S82",
+      "canonical": "C12_COUNT_tenure_ceded_other_viv",
+      "cells": 1944,
+      "source_rule": "v02=1 and 4<=v14<=7; reconcile remote advertised maximum 6",
+      "canonical_source": "tenure_ceded_other_viv"
+    },
+    {
+      "alias": "C14_ALT_S76",
+      "canonical": "C12_COUNT_tenure_owned_viv",
+      "cells": 1944,
+      "source_rule": "v02=1 and v14=1",
+      "canonical_source": "tenure_owned_viv"
+    },
+    {
+      "alias": "C14_ALT_S78",
+      "canonical": "C12_COUNT_tenure_rented_viv",
+      "cells": 1944,
+      "source_rule": "v02=1 and v14=2",
+      "canonical_source": "tenure_rented_viv"
+    },
+    {
+      "alias": "C14_ALT_S48",
+      "canonical": "C12_COUNT_wall_adobe_tapial_viv",
+      "cells": 1944,
+      "source_rule": "v02=1 and v03 in {1,2}",
+      "canonical_source": "wall_adobe_tapial_viv"
+    },
+    {
+      "alias": "C14_ALT_S46",
+      "canonical": "C12_COUNT_wall_brick_concrete_viv",
+      "cells": 1944,
+      "source_rule": "v02=1 and v03=3",
+      "canonical_source": "wall_brick_concrete_viv"
+    },
+    {
+      "alias": "C14_ALT_S54",
+      "canonical": "C12_COUNT_wall_cane_quinche_viv",
+      "cells": 1944,
+      "source_rule": "v02=1 and v03=6",
+      "canonical_source": "wall_cane_quinche_viv"
+    },
+    {
+      "alias": "C14_ALT_S52",
+      "canonical": "C12_COUNT_wall_stone_viv",
+      "cells": 1944,
+      "source_rule": "v02=1 and v03=4",
+      "canonical_source": "wall_stone_viv"
+    },
+    {
+      "alias": "C14_ALT_S50",
+      "canonical": "C12_COUNT_wall_wood_viv",
+      "cells": 1944,
+      "source_rule": "v02=1 and v03=5",
+      "canonical_source": "wall_wood_viv"
+    },
+    {
+      "alias": "C14_ALT_S20",
+      "canonical": "C12_COUNT_water_piped_grid_viv",
+      "cells": 1944,
+      "source_rule": "v02=1 and v07 in {1,2}",
+      "canonical_source": "water_piped_grid_viv"
+    },
+    {
+      "alias": "C14_ALT_S22",
+      "canonical": "C12_COUNT_water_piped_inside_viv",
+      "cells": 1944,
+      "source_rule": "v02=1 and v06=1",
+      "canonical_source": "water_piped_inside_viv"
+    },
+    {
+      "alias": "C14_ALT_S24",
+      "canonical": "C12_COUNT_water_public_pylon_viv",
+      "cells": 1944,
+      "source_rule": "v02=1 and v06=3",
+      "canonical_source": "water_public_pylon_viv"
+    },
+    {
+      "alias": "C14_ALT_S30",
+      "canonical": "C12_COUNT_water_surface_river_viv",
+      "cells": 1944,
+      "source_rule": "v02=1 and v07=5",
+      "canonical_source": "water_surface_river_viv"
+    },
+    {
+      "alias": "C14_ALT_S26",
+      "canonical": "C12_COUNT_water_well_viv",
+      "cells": 1944,
+      "source_rule": "v02=1 and v07=3",
+      "canonical_source": "water_well_viv"
+    }
+  ],
+  "dispositions": {
+    "paired_count_percentage": 386,
+    "distinct_concept_retained": 76,
+    "preserved_research_predecessor": 2,
+    "verified_predecessor_alias": 77,
+    "distinct_statistical_universe": 64,
+    "equivalent_1976_V_record_count": 31,
+    "modality_of_same_variable": 10
+  },
+  "source_universes_not_forced_equivalent": true,
+  "metadata_original_term": {
+    "wall_interior_plaster": "Revoque interior"
+  }
+}

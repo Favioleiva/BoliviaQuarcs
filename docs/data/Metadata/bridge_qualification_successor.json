@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "source_units": [
+    "56403"
+  ],
+  "affected_target_codes": [
+    "051203"
+  ],
+  "population_reclassified_exact_to_estimated": 4205,
+  "accepted_destinations_and_weights_unchanged": true,
+  "native_and_EXTENDED_values_unchanged": true,
+  "changed_STRICT_values": 938,
+  "source_evidence": "C08 dict_2024_to_339 MAX_INTERSECTION_WHOLE_UNIT justification",
+  "source_code_sha256": "09f94db1353f21a057035abf2279033b3166fd197768fd9383df8c4fc1d26a9e"
+}

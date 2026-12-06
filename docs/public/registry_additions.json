@@ -1,0 +1,102 @@
+[
+  {
+    "id": "C15_R05_schooling_index_15plus",
+    "source_id": "C15_R05_schooling_index_15plus",
+    "kind": "ratio",
+    "label_es": "Índice educativo (años aproximados, 15+)",
+    "label_en": "Educational attainment index (approximate years, 15+)",
+    "unit": "approximate_years",
+    "years": [
+      1976,
+      1992,
+      2001,
+      2012,
+      2024
+    ],
+    "definition_blocks": {
+      "1976": "C15_R05_schooling_index_15plus",
+      "1992": "C15_R05_schooling_index_15plus",
+      "2001": "C15_R05_schooling_index_15plus",
+      "2012": "C15_R05_schooling_index_15plus",
+      "2024": "C15_R05_schooling_index_15plus"
+    },
+    "universe": "Classified population aged 15+; age 15–98 through 2012, 15–115 in 2024",
+    "universe_es": "Población clasificada de 15 años o más; 15–98 hasta 2012 y 15–115 en 2024",
+    "universe_en": "Classified population aged 15+; age 15–98 through 2012, 15–115 in 2024",
+    "denominator": "classified_15plus",
+    "formula": "sum(attainment_index_weight) / classified_15plus",
+    "scale_factor": 1,
+    "qualifications_es": "Índice estimado por nivel alcanzado; NO es el promedio de años efectivamente aprobados. Pesos adaptados al sistema boliviano. Básico 5; intermedio 8; primaria 6 u 8 según sistema; secundaria 12; anclas analíticas de educación superior 15/17. Inicial 2, ninguno/alfabetización 0. Excluye categorías sin equivalencia respaldada. Ver SCHOOLING_METHODOLOGY.md.",
+    "qualifications_en": "Estimated attainment-weighted index; NOT mean observed completed schooling years. Bolivia-specific basic/intermediate/primary cycles and analytic higher-education anchors 15/17. Initial 2, none/literacy 0. Unsupported categories excluded. See SCHOOLING_METHODOLOGY.md.",
+    "source": "C15 R05 derived components; original C12 aggregates / targeted education-only local extraction",
+    "source_es": "INE Bolivia; cálculos C15 R05 y componentes preservados.",
+    "source_en": "INE Bolivia; C15 R05 calculations and preserved components.",
+    "class": "EXPERIMENTAL_STATISTIC",
+    "denominator_es": "Población elegible de 15+ con nivel educativo clasificado",
+    "denominator_en": "Eligible classified population aged 15+"
+  },
+  {
+    "id": "C15_R05_care_proxy_14plus_count",
+    "source_id": "C15_R05_care_proxy_14plus_count",
+    "kind": "count",
+    "label_es": "Inactivos no estudiantes: proxy de cuidado del hogar",
+    "label_en": "Economically inactive non-students: proxy for household care",
+    "unit": "persons",
+    "years": [
+      2001,
+      2012,
+      2024
+    ],
+    "definition_blocks": {
+      "2001": "C15_R05_care_proxy_14plus_count",
+      "2012": "C15_R05_care_proxy_14plus_count",
+      "2024": "C15_R05_care_proxy_14plus:broader_attendance_resident_response_2024"
+    },
+    "universe": "Population aged 14+ of the selected sex; Total includes unidentified sex",
+    "universe_es": "Población de 14 años o más del sexo seleccionado; Total incluye sexo no identificado",
+    "universe_en": "Population aged 14+ of the selected sex; Total includes unidentified sex",
+    "denominator": "",
+    "formula": "inactive_14plus - inactive_students_14plus",
+    "scale_factor": 1,
+    "qualifications_es": "Proxy indirecto: inactividad sin asistencia educativa declarada; no mide trabajo doméstico o de cuidado. El complemento puede incluir asistencia no especificada. 2001/2012 preguntan escuela/colegio; 2024 incluye otros centros y su variable de asistencia se restringe a residentes con respuesta. No se certifica continuidad conceptual con 2024. 1976/1992 carecen del agregado conjunto equivalente por sexo.",
+    "qualifications_en": "Indirect proxy: inactivity without reported educational attendance, not measured household/care work. The complement may include unspecified attendance. 2001/2012 ask school attendance; 2024 includes other centers and its attendance variable is restricted to residents with responses. No certified conceptual continuity with 2024. Equivalent historical joint sex aggregates unavailable in 1976/1992.",
+    "source": "C15 R05 derived components; original C12 aggregates / targeted education-only local extraction",
+    "source_es": "INE Bolivia; cálculos C15 R05 y componentes preservados.",
+    "source_en": "INE Bolivia; C15 R05 calculations and preserved components.",
+    "class": "CENSUS_SPECIFIC_INDICATOR",
+    "denominator_es": "Sin denominador: conteo",
+    "denominator_en": "No denominator: count"
+  },
+  {
+    "id": "C15_R05_care_proxy_14plus_rate",
+    "source_id": "C15_R05_care_proxy_14plus_rate",
+    "kind": "rate",
+    "label_es": "Inactivos no estudiantes: proxy de cuidado del hogar",
+    "label_en": "Economically inactive non-students: proxy for household care",
+    "unit": "percent",
+    "years": [
+      2001,
+      2012,
+      2024
+    ],
+    "definition_blocks": {
+      "2001": "C15_R05_care_proxy_14plus_rate",
+      "2012": "C15_R05_care_proxy_14plus_rate",
+      "2024": "C15_R05_care_proxy_14plus:broader_attendance_resident_response_2024"
+    },
+    "universe": "Population aged 14+ of the selected sex; Total includes unidentified sex",
+    "universe_es": "Población de 14 años o más del sexo seleccionado; Total incluye sexo no identificado",
+    "universe_en": "Population aged 14+ of the selected sex; Total includes unidentified sex",
+    "denominator": "pop_14plus",
+    "formula": "100 * (inactive_14plus - inactive_students_14plus) / pop_14plus",
+    "scale_factor": 100,
+    "qualifications_es": "Proxy indirecto: inactividad sin asistencia educativa declarada; no mide trabajo doméstico o de cuidado. El complemento puede incluir asistencia no especificada. 2001/2012 preguntan escuela/colegio; 2024 incluye otros centros y su variable de asistencia se restringe a residentes con respuesta. No se certifica continuidad conceptual con 2024. 1976/1992 carecen del agregado conjunto equivalente por sexo.",
+    "qualifications_en": "Indirect proxy: inactivity without reported educational attendance, not measured household/care work. The complement may include unspecified attendance. 2001/2012 ask school attendance; 2024 includes other centers and its attendance variable is restricted to residents with responses. No certified conceptual continuity with 2024. Equivalent historical joint sex aggregates unavailable in 1976/1992.",
+    "source": "C15 R05 derived components; original C12 aggregates / targeted education-only local extraction",
+    "source_es": "INE Bolivia; cálculos C15 R05 y componentes preservados.",
+    "source_en": "INE Bolivia; C15 R05 calculations and preserved components.",
+    "class": "CENSUS_SPECIFIC_INDICATOR",
+    "denominator_es": "Población de 14+ del mismo sexo",
+    "denominator_en": "Population aged 14+ of the same sex"
+  }
+]

@@ -1,4 +1,4 @@
-﻿source_municipality_code,source_name,target_asdf_id,target_code,target_name,intersection_km2,source_area_share,chosen
+source_municipality_code,source_name,target_asdf_id,target_code,target_name,intersection_km2,source_area_share,chosen
 050405,San Pedro de Macha,39,050102,Tinguipaya,3.34112046105502,0.0031187968720007985,False
 050405,San Pedro de Macha,76,050401,Colquechaca,1056.8310110575646,0.9865077568855415,True
 050405,San Pedro de Macha,77,050403,Pocoata,3.4879260115857353,0.0032558337424532257,False

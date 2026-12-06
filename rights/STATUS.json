@@ -1,0 +1,25 @@
+{
+  "T20": "PASS",
+  "source_license": {
+    "T20": "PASS",
+    "license": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_specific_license": "https://github.com/quarcs-lab/gdo4bolivia/blob/2381d551bb37ca01987b281d81f6615f09c552db/LICENSE-DATA",
+    "original_private_grant_located": false,
+    "public_license_evidence_located": true,
+    "grant_scope_for_this_release": "SDSN Bolivia 2025 municipal geometry and its identified derivatives; other source terms preserved",
+    "citation_is_redistribution_permission": false,
+    "evidence": "rights/evidence/GEOGRAPHIC_LICENSE_MATCH.json"
+  },
+  "authorization_for_complete_public_redistribution": true,
+  "authorization_scope": "Supervisor manual release authorized; SDSN municipal license documented; other source-specific conditions remain",
+  "hosting_prerequisites": "ROOT_DIRECTORY_PRODUCTION_BRANCH_AND_GITHUB_LFS_CAPACITY_PENDING",
+  "previous_publication_is_permission": false,
+  "inventory_sha256": "d01939cd4c337638f1b4051a6ae4a5da395b475fb94f996d956f6896f09d3e10",
+  "case_counts": {
+    "NO_SDSN_RESTRICTION_ESTABLISHED": 1610,
+    "SDSN_MUNICIPAL_CC_BY_4_0_OTHER_SOURCE_TERMS_RETAINED": 704
+  },
+  "archive_member_scope": "Named municipal geometry and derivative source scope; other source terms retained",
+  "resolution_date": "2026-12-06"
+}

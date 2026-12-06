@@ -1,0 +1,457 @@
+﻿source_unit_id,municipality_code,urbrur,source_name,target_code,target_name,classification,source_evidence,justification,confidence_level
+010101_1,010101,1,Sucre (Urbano),010101,Sucre,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+010101_2,010101,2,Sucre (Rural),010101,Sucre,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+010102_2,010102,2,Yotala (Rural),010102,Yotala,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+010103_2,010103,2,Poroma (Rural),010103,Poroma,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+010201_2,010201,2,Azurduy (Rural),010201,Azurduy,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+010202_2,010202,2,Tarvita (Rural),010202,Tarvita,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+010301_2,010301,2,Zudáñez (Rural),010301,Zudáñez,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+010302_2,010302,2,Presto (Rural),010302,Presto,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+010303_2,010303,2,Mojocoya (Rural),010303,Mojocoya,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+010304_2,010304,2,Icla (Rural),010304,Icla,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+010401_1,010401,1,Padilla (Urbano),010401,Padilla,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+010401_2,010401,2,Padilla (Rural),010401,Padilla,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+010402_2,010402,2,Tomina (Rural),010402,Tomina,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+010403_2,010403,2,Sopachuy (Rural),010403,Sopachuy,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+010404_2,010404,2,Villa Alcalá (Rural),010404,Alcalá,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+010405_2,010405,2,El Villar (Rural),010405,El Villar,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+010501_1,010501,1,Monteagudo (Urbano),010501,Monteagudo,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+010501_2,010501,2,Monteagudo (Rural),010501,Monteagudo,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+010502_2,010502,2,Huacareta (Rural),010502,Huacareta,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+010601_1,010601,1,Tarabuco (Urbano),010601,Tarabuco,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+010601_2,010601,2,Tarabuco (Rural),010601,Tarabuco,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+010602_2,010602,2,Yamparáez (Rural),010602,Yamparáez,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+010701_1,010701,1,Camargo (Urbano),010701,Camargo,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+010701_2,010701,2,Camargo (Rural),010701,Camargo,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+010702_2,010702,2,San Lucas (Rural),010702,San Lucas,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+010703_2,010703,2,Incahuasi (Rural),010703,Incahuasi,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+010704_2,010704,2,Villa Charcas (Rural),010704,Villa Charcas,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+010801_2,010801,2,Villa Serrano (Rural),010801,Villa Serrano,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+010901_2,010901,2,Villa Abecia (Rural),010901,Villa Abecia,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+010902_2,010902,2,Culpina (Rural),010902,Culpina,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+010903_2,010903,2,Las Carreras (Rural),010903,Las Carreras,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+011001_1,011001,1,Muyupampa (Urbano),011001,Villa Vaca Guzmán,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+011001_2,011001,2,Muyupampa (Rural),011001,Villa Vaca Guzmán,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+011002_2,011002,2,Huacaya (Rural),011002,Huacaya (Autonomía Guarani Chaqueño de Huacaya),EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+011003_2,011003,2,Macharetí (Rural),011003,Macharetí,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020101_1,020101,1,La Paz (Urbano),020101,Nuestra Señora de La Paz,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020101_2,020101,2,La Paz (Rural),020101,Nuestra Señora de La Paz,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020102_2,020102,2,Palca (Rural),020102,Palca,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020103_2,020103,2,Mecapaca (Rural),020103,Mecapaca,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020104_2,020104,2,Achocalla (Rural),020104,Achocalla,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020105_1,020105,1,El Alto (Urbano),020105,El Alto,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020201_1,020201,1,Achacachi (Urbano),020201,Achacachi,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020201_2,020201,2,Achacachi (Rural),020201,Achacachi,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020202_2,020202,2,Ancoraimes (Rural),020202,Villa Ancoraimes,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020203_2,020203,2,Chua Cocani (Rural),020203,Chua Cocani,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020204_2,020204,2,Huarina (Rural),020204,Huarina,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020205_2,020205,2,Santiago de Huata (Rural),020205,Santiago de Huata,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020206_2,020206,2,Huatajata (Rural),020206,Huatajata,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020301_2,020301,2,Corocoro (Rural),020301,Corocoro,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020302_2,020302,2,Caquiaviri (Rural),020302,Caquiaviri,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020303_2,020303,2,Calacoto (Rural),020303,Calacoto,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020304_2,020304,2,Comanche (Rural),020304,Comanche,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020305_2,020305,2,Charaña (Rural),020305,Charaña,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020306_2,020306,2,Waldo Ballivián (Rural),020306,Waldo Ballivián,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020307_2,020307,2,Nazacara de Pacajes (Rural),020307,Nazacara de Pacajes,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020308_2,020308,2,Callapa (Rural),020308,Santiago de Callapa,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020401_2,020401,2,Puerto Acosta (Rural),020401,Puerto Acosta,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020402_2,020402,2,Mocomoco (Rural),020402,Mocomoco,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020403_2,020403,2,Puerto Carabuco (Rural),020403,Puerto Mayor de Carabuco,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020404_2,020404,2,Humanata (Rural),020404,Humanata,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020405_2,020405,2,Escoma (Rural),020405,Escoma,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020501_2,020501,2,Chuma (Rural),020501,Chuma,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020502_2,020502,2,Ayata (Rural),020502,Ayata,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020503_2,020503,2,Aucapata (Rural),020503,Aucapata,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020601_1,020601,1,Sorata (Urbano),020601,Sorata,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020601_2,020601,2,Sorata (Rural),020601,Sorata,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020602_1,020602,1,Guanay (Urbano),020602,Guanay,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020602_2,020602,2,Guanay (Rural),020602,Guanay,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020603_2,020603,2,Tacacoma (Rural),020603,Tacacoma,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020604_2,020604,2,Quiabaya (Rural),020604,Quiabaya,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020605_2,020605,2,Combaya (Rural),020605,Combaya,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020606_1,020606,1,Tipuani (Urbano),020606,Tipuani,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020606_2,020606,2,Tipuani (Rural),020606,Tipuani,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020607_1,020607,1,Mapiri (Urbano),020607,Mapiri,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020607_2,020607,2,Mapiri (Rural),020607,Mapiri,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020608_2,020608,2,Teoponte (Rural),020608,Teoponte,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020701_2,020701,2,Apolo (Rural),020701,Apolo,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020702_2,020702,2,Pelechuco (Rural),020702,Pelechuco,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020801_1,020801,1,Viacha (Urbano),020801,Viacha,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020801_2,020801,2,Viacha (Rural),020801,Viacha,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020802_2,020802,2,Guaqui (Rural),020802,Puerto Mayor de Guaqui,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020803_2,020803,2,Tiahuanacu (Rural),020803,Tiahuanacu,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020804_2,020804,2,Desaguadero (Rural),020804,Desaguadero,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020805_2,020805,2,San Andrés de Machaca (Rural),020805,La (Marka) San Andrés de Machaca,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020806_2,020806,2,Jesús de Machaca (Rural),020806,Jesús de Machaca,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020807_2,020807,2,Taraco (Rural),020807,Taraco,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020901_2,020901,2,Luribay (Rural),020901,Luribay,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020902_2,020902,2,Sapahaqui (Rural),020902,Sapahaqui,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020903_2,020903,2,Yaco (Rural),020903,Yaco,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020904_2,020904,2,Malla (Rural),020904,Malla,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020905_1,020905,1,Cairoma (Urbano),020905,Cairoma,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+020905_2,020905,2,Cairoma (Rural),020905,Cairoma,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+021001_2,021001,2,Inquisivi (Rural),021001,Inquisivi,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+021002_1,021002,1,Quime (Urbano),021002,Quime,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+021002_2,021002,2,Quime (Rural),021002,Quime,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+021003_2,021003,2,Cajuata (Rural),021003,Cajuata,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+021004_1,021004,1,Colquiri (Urbano),021004,Colquiri,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+021004_2,021004,2,Colquiri (Rural),021004,Colquiri,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+021005_2,021005,2,Ichoca (Rural),021005,Ichoca,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+021006_2,021006,2,Villa Libertad Licoma (Rural),021006,Villa Libertad Licoma,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+021101_1,021101,1,Chulumani (Urbano),021101,Chulumani,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+021101_2,021101,2,Chulumani (Rural),021101,Chulumani,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+021102_2,021102,2,Irupana (Rural),021102,Irupana,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+021103_2,021103,2,Yanacachi (Rural),021103,Yanacachi,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+021104_2,021104,2,Palos Blancos (Rural),021104,Palos Blancos,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+021105_2,021105,2,La Asunta (Rural),021105,La Asunta,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+021201_2,021201,2,Pucarani (Rural),021201,Pucarani,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+021202_2,021202,2,Laja (Rural),021202,Laja,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+021203_2,021203,2,Batallas (Rural),021203,Batallas,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+021204_2,021204,2,Puerto Pérez (Rural),021204,Puerto Pérez,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+021301_1,021301,1,Sica Sica (Urbano),021301,Sicasica,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+021301_2,021301,2,Sica Sica (Rural),021301,Sicasica,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+021302_2,021302,2,Umala (Rural),021302,Umala,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+021303_2,021303,2,Ayo Ayo (Rural),021303,Ayo Ayo,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+021304_2,021304,2,Calamarca (Rural),021304,Calamarca,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+021305_1,021305,1,Patacamaya (Urbano),021305,Patacamaya,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+021305_2,021305,2,Patacamaya (Rural),021305,Patacamaya,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+021306_2,021306,2,Colquencha (Rural),021306,Colquencha,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+021307_2,021307,2,Collana (Rural),021307,Collana,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+021401_2,021401,2,Coroico (Rural),021401,Coroico,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+021402_1,021402,1,Coripata (Urbano),021402,Coripata,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+021402_2,021402,2,Coripata (Rural),021402,Coripata,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+021501_2,021501,2,Ixiamas (Rural),021501,Ixiamas,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+021502_2,021502,2,San Buenaventura (Rural),021502,San Buenaventura,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+021601_2,021601,2,Charazani (Rural),021601,Charazani,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+021602_2,021602,2,Curva (Rural),021602,Curva,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+021701_1,021701,1,Copacabana (Urbano),021701,Copacabana,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+021701_2,021701,2,Copacabana (Rural),021701,Copacabana,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+021702_2,021702,2,San Pedro de Tiquina (Rural),021702,San Pedro de Tiquina,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+021703_2,021703,2,Tito Yupanqui (Rural),021703,Tito Yupanqui,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+021801_2,021801,2,San Pedro de Curahuara (Rural),021801,San Pedro de Curahuara,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+021802_2,021802,2,Papel Pampa (Rural),021802,Papel Pampa,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+021803_2,021803,2,Chacarilla (Rural),021803,Chacarilla,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+021901_2,021901,2,Santiago de Machaca (Rural),021901,Santiago de Machaca,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+021902_2,021902,2,Catacora (Rural),021902,Catacora,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+022001_1,022001,1,Caranavi (Urbano),022001,Caranavi,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+022001_2,022001,2,Caranavi (Rural),022001,Caranavi,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+022002_2,022002,2,Alto Beni (Rural),022002,Alto Beni,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+030101_1,030101,1,Cochabamba (Urbano),030101,Cochabamba,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+030101_2,030101,2,Cochabamba (Rural),030101,Cochabamba,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+030201_1,030201,1,Aiquile (Urbano),030201,Aiquile,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+030201_2,030201,2,Aiquile (Rural),030201,Aiquile,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+030202_2,030202,2,Pasorapa (Rural),030202,Pasorapa,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+030203_2,030203,2,Omereque (Rural),030203,Omereque,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+030301_2,030301,2,Independencia (Rural),030301,Ayopaya,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+030302_2,030302,2,Morochata (Rural),030302,Morochata,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+030303_2,030303,2,Cocapata (Rural),030303,Cocapata,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+030401_1,030401,1,Tarata (Urbano),030401,Tarata,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+030401_2,030401,2,Tarata (Rural),030401,Tarata,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+030402_2,030402,2,Anzaldo (Rural),030402,Anzaldo,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+030403_2,030403,2,Arbieto (Rural),030403,Arbieto,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+030404_2,030404,2,Sacabamba (Rural),030404,Sacabamba,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+030501_1,030501,1,Arani (Urbano),030501,Arani,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+030501_2,030501,2,Arani (Rural),030501,Arani,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+030502_2,030502,2,Vacas (Rural),030502,Vacas,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+030601_2,030601,2,Arque (Rural),030601,Arque,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+030602_2,030602,2,Tacopaya (Rural),030602,Tacopaya,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+030701_1,030701,1,Capinota (Urbano),030701,Capinota,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+030701_2,030701,2,Capinota (Rural),030701,Capinota,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+030702_2,030702,2,Santiváñez (Rural),030702,Santivañez,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+030703_2,030703,2,Sicaya (Rural),030703,Sicaya,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+030801_1,030801,1,Cliza (Urbano),030801,Cliza,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+030801_2,030801,2,Cliza (Rural),030801,Cliza,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+030802_2,030802,2,Toco (Rural),030802,Toco,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+030803_2,030803,2,Tolata (Rural),030803,Tolata,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+030901_1,030901,1,Quillacollo (Urbano),030901,Quillacollo,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+030901_2,030901,2,Quillacollo (Rural),030901,Quillacollo,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+030902_1,030902,1,Sipesipe (Urbano),030902,Sipesipe,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+030902_2,030902,2,Sipesipe (Rural),030902,Sipesipe,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+030903_1,030903,1,Tiquipaya (Urbano),030903,Tiquipaya,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+030903_2,030903,2,Tiquipaya (Rural),030903,Tiquipaya,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+030904_1,030904,1,Vinto (Urbano),030904,Vinto,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+030904_2,030904,2,Vinto (Rural),030904,Vinto,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+030905_1,030905,1,Colcapirhua (Urbano),030905,Colcapirhua,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+030905_2,030905,2,Colcapirhua (Rural),030905,Colcapirhua,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+031001_1,031001,1,Sacaba (Urbano),031001,Sacaba,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+031001_2,031001,2,Sacaba (Rural),031001,Sacaba,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+031002_1,031002,1,Colomi (Urbano),031002,Colomi,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+031002_2,031002,2,Colomi (Rural),031002,Colomi,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+031003_2,031003,2,Villa Tunari (Rural),031003,Villa Tunari,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+031101_2,031101,2,Tapacarí (Rural),031101,Tapacarí,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+031201_2,031201,2,Totora (Rural),031201,Totora,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+031202_2,031202,2,Pojo (Rural),031202,Pojo,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+031203_2,031203,2,Pocona (Rural),031203,Pocona,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+031204_1,031204,1,Chimoré (Urbano),031204,Chimoré,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+031204_2,031204,2,Chimoré (Rural),031204,Chimoré,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+031205_1,031205,1,Puerto Villarroel (Urbano),031205,Puerto Villarroel,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+031205_2,031205,2,Puerto Villarroel (Rural),031205,Puerto Villarroel,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+031206_2,031206,2,Entre Ríos (Rural),031206,Entre Ríos,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+031301_2,031301,2,Mizque (Rural),031301,Mizque,INFERRED_ADMINISTRATIVE,CPV2001 343M + fondos_cantones_geo.geojson + SDSN 343,"Mizque rural (cantones P06C=1, 10, 4, excluyendo P06C∈{2,5} asignados a Raqaypampa) asignado íntegro a 031301 Mizque.",MEDIUM
+031301_2_TIOC_RAQ,031301,2,Mizque (Rural) [TIOC_RAQ],031304,TIOC-Raqaypampa,INFERRED_ADMINISTRATIVE,CPV2001 343M + fondos_cantones_geo.geojson + SDSN 343,"Mizque cantones P06C∈{2,5} (perfil rural quechua 79%, 0,7% elec., ~4.700 hab. vs. 5.287 en CPV2001 343M) asignados íntegros a 031304 TIOC-Raqaypampa (autorizado por supervisor).",MEDIUM
+031302_2,031302,2,Vila Vila (Rural),031302,Vila Vila,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+031303_2,031303,2,Alalay (Rural),031303,Alalay,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+031401_1,031401,1,Punata (Urbano),031401,Punata,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+031401_2,031401,2,Punata (Rural),031401,Punata,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+031402_2,031402,2,Villa Rivero (Rural),031402,Villa Rivero,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+031403_2,031403,2,San Benito (Rural),031403,San Benito,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+031404_2,031404,2,Tacachi (Rural),031404,Tacachi,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+031405_2,031405,2,Cuchumuela (Rural),031405,Villa Gualberto Villarroel,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+031501_2,031501,2,Bolívar (Rural),031501,Bolívar,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+031601_2,031601,2,Tiraque (Rural),031601,Tiraque,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+031602_1,031602,1,Shinahota (Urbano),031602,Shinahota,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+031602_2,031602,2,Shinahota (Rural),031602,Shinahota,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+040101_1,040101,1,Oruro (Urbano),040101,Oruro,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+040101_2,040101,2,Oruro (Rural),040101,Oruro,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+040102_1,040102,1,Caracollo (Urbano),040102,Caracollo,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+040102_2,040102,2,Caracollo (Rural),040102,Caracollo,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+040103_2,040103,2,El Choro (Rural),040103,El Choro,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+040104_2,040104,2,Pari - Paria - Soracachi (Rural),040104,Paria,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+040201_1,040201,1,Challapata (Urbano),040201,Challapata,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+040201_2,040201,2,Challapata (Rural),040201,Challapata,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+040202_2,040202,2,Quillacas (Rural),040202,Santuario de Quillacas,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+040301_2,040301,2,Corque (Rural),040301,Corque,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+040302_2,040302,2,Choque Cota (Rural),040302,Choquecota,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+040401_2,040401,2,Curahuara de Carangas (Rural),040401,Curahuara de Carangas,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+040402_2,040402,2,Turco (Rural),040402,Turco,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+040501_2,040501,2,Huachacalla (Rural),040501,Huachacalla,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+040502_2,040502,2,Escara (Rural),040502,Escara,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+040503_2,040503,2,Cruz de Machacamarca (Rural),040503,Cruz de Machacamarca,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+040504_2,040504,2,Yunguyo de Litoral (Rural),040504,Yunguyo del Litoral,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+040505_2,040505,2,Esmeralda (Rural),040505,Esmeralda,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+040601_1,040601,1,Poopó (Urbano),040601,Poopó,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+040601_2,040601,2,Poopó (Rural),040601,Poopó,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+040602_1,040602,1,Pazña (Urbano),040602,Pazña,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+040602_2,040602,2,Pazña (Rural),040602,Pazña,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+040603_2,040603,2,Antequera (Rural),040603,Antequera,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+040701_1,040701,1,Huanuni (Urbano),040701,Huanuni,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+040701_2,040701,2,Huanuni (Rural),040701,Huanuni,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+040702_1,040702,1,Machacamarca (Urbano),040702,Machacamarca,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+040702_2,040702,2,Machacamarca (Rural),040702,Machacamarca,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+040801_2,040801,2,Salinas de Garci Mendoza (Rural),040801,Salinas de Garci Mendoza (Autonomía Indígena Originario Campesina de Salinas),EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+040802_2,040802,2,Pampa Aullagas (Rural),040802,Pampa Aullagas,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+040901_2,040901,2,Sabaya (Rural),040901,Sabaya,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+040902_2,040902,2,Coipasa (Rural),040902,Coipasa,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+040903_2,040903,2,Chipaya (Rural),040903,Uru Chipaya (Nación Originaria Uru Chipaya),EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+041001_2,041001,2,Toledo (Rural),041001,Toledo,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+041101_1,041101,1,Eucaliptus (Urbano),041101,Eucaliptus,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+041101_2,041101,2,Eucaliptus (Rural),041101,Eucaliptus,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+041201_2,041201,2,Santiago de Andamarca (Rural),041201,Andamarca,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+041202_2,041202,2,Belén de Andamarca (Rural),041202,Belén de Andamarca,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+041301_2,041301,2,San Pedro de Totora (Rural),041301,Totora,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+041401_1,041401,1,Huari (Urbano),041401,Santiago de Huari,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+041401_2,041401,2,Huari (Rural),041401,Santiago de Huari,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+041501_2,041501,2,La Rivera (Rural),041501,La Rivera,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+041502_2,041502,2,Todos Santos (Rural),041502,Todos Santos,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+041503_2,041503,2,Carangas (Rural),041503,Carangas,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+041601_2,041601,2,Huayllamarca (Rural),041601,Santiago de Huayllamarca,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+050101_1,050101,1,Potosí (Urbano),050101,Potosí,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+050101_2,050101,2,Potosí (Rural),050101,Potosí,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+050102_2,050102,2,Tinguipaya (Rural),050102,Tinguipaya,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+050103_2,050103,2,Yocalla (Rural),050103,Yocalla,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+050104_2,050104,2,Urmiri (Rural),050104,Urmiri,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+050201_1,050201,1,Uncía (Urbano),050201,Uncía,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+050201_2,050201,2,Uncía (Rural),050201,Uncía,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+050202_2,050202,2,Chayanta (Rural),050202,Chayanta,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+050203_1,050203,1,Llallagua (Urbano),050203,Llallagua,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+050203_2,050203,2,Llallagua (Rural),050203,Llallagua,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+050204_2,050204,2,Chuquihuta (Rural),050204,Chuquihuta Ayllu Jucumani,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+050301_1,050301,1,Betanzos (Urbano),050301,Betanzos,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+050301_2,050301,2,Betanzos (Rural),050301,Betanzos,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+050302_2,050302,2,Chaquí (Rural),050302,Chaquí,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+050303_2,050303,2,Tacobamba (Rural),050303,Tacobamba,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+050401_1,050401,1,Colquechaca (Urbano),050401,Colquechaca,EXACT_SPATIAL,Maps/centros_poblados.zip + SDSN 343,"Centro urbano Colquechaca (COD_BD_CEN 05040101002001) verificado dentro de 050401 a 6,36 km del límite con 050405 San Pedro de Macha.",HIGH
+050401_2,050401,2,Colquechaca (Rural),050405,San Pedro de Macha,INFERRED_ADMINISTRATIVE,CPV2001 343M + fondos_cantones_geo.geojson + SDSN 343,Colquechaca rural (21.416 hab.) asignado íntegro a 050405 San Pedro de Macha por mayor peso rural (~60% vs. ~40% Colquechaca rural en CPV2001 343M).,MEDIUM
+050402_2,050402,2,Ravelo (Rural),050402,Ravelo,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+050403_2,050403,2,Pocoata (Rural),050403,Pocoata,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+050404_2,050404,2,Ocurí (Rural),050404,Ocurí,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+050501_2,050501,2,San Pedro de Buena Vista (Rural),050501,San Pedro,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+050502_2,050502,2,Toro Toro (Rural),050502,Toro Toro,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+050601_2,050601,2,Cotagaita (Rural),050601,Cotagaita,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+050602_2,050602,2,Vitichi (Rural),050602,Vitiche,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+050701_2,050701,2,Villa de Sacaca (Rural),050701,Sacaca,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+050702_2,050702,2,Caripuyo (Rural),050702,Caripuyo,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+050801_1,050801,1,Tupiza (Urbano),050801,Tupiza,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+050801_2,050801,2,Tupiza (Rural),050801,Tupiza,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+050802_1,050802,1,Atocha (Urbano),050802,Atocha,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+050802_2,050802,2,Atocha (Rural),050802,Atocha,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+050901_2,050901,2,"Colcha ""K"" (Rural)",050901,"Colcha ""K""",EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+050902_2,050902,2,San Pedro de Quemes (Rural),050902,San Pedro de Quemes,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+051001_2,051001,2,San Pablo de Lípez (Rural),051001,San Pablo,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+051002_2,051002,2,Mojinete (Rural),051002,Mojinete,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+051003_2,051003,2,San Antonio de Esmoruco (Rural),051003,San Antonio de Esmoruco,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+051101_2,051101,2,Puna (Rural),051101,Puna,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+051102_2,051102,2,"Caiza ""D"" (Rural)",051102,"Caiza ""D""",EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+051103_2,051103,2,Ckochas (Rural),051103,Ckochas,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+051201_1,051201,1,Uyuni (Urbano),051201,Uyuni,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+051201_2,051201,2,Uyuni (Rural),051201,Uyuni,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+051202_2,051202,2,Tomave (Rural),051202,Tomave,INFERRED_ADMINISTRATIVE,CPV2001 343M + fondos_cantones_geo.geojson + SDSN 343,Tomave rural (cantones P06C≠21) asignado íntegro a 051202 Tomave.,MEDIUM
+051202_2_TIOC_YURA,051202,2,Tomave (Rural) [TIOC_YURA],051204,TIOC-Jatun Ayllu Yura,INFERRED_ADMINISTRATIVE,CPV2001 343M + fondos_cantones_geo.geojson + SDSN 343,"Tomave cantón P06C=21 (4.632 hab., 36,1% elec. por central hidroeléctrica Kilpani/Yura, vs. 4.794 en CPV2001 343M) asignado íntegro a 051204 TIOC-Jatun Ayllu Yura (autorizado por supervisor).",MEDIUM
+051203_2,051203,2,Porco (Rural),051203,Porco,VERIFIED_HISTORICAL,centros_poblados.zip (2001: 5959/5959 en 051203) + INE 2012 (10866/10866 en 051203),100% de la población observada de Porco en 2001 y 2012 pertenece íntegra a 051203 Porco.,HIGH
+051301_2,051301,2,Arampampa (Rural),051301,Arampampa,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+051302_2,051302,2,Acasio (Rural),051302,Acasio,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+051401_2,051401,2,Llica (Rural),051401,Llica,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+051402_2,051402,2,Tahua (Rural),051402,Tahua,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+051501_1,051501,1,Villazón (Urbano),051501,Villazón,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+051501_2,051501,2,Villazón (Rural),051501,Villazón,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+051601_2,051601,2,San Agustín (Rural),051601,San Agustín,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+060101_1,060101,1,Tarija (Urbano),060101,Tarija,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+060101_2,060101,2,Tarija (Rural),060101,Tarija,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+060201_2,060201,2,Padcaya (Rural),060201,Padcaya,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+060202_1,060202,1,Bermejo (Urbano),060202,Bermejo,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+060202_2,060202,2,Bermejo (Rural),060202,Bermejo,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+060301_1,060301,1,Yacuiba (Urbano),060301,Yacuiba,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+060301_2,060301,2,Yacuiba (Rural),060301,Yacuiba,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+060302_2,060302,2,Caraparí (Rural),060302,Caraparí,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+060303_1,060303,1,Villamontes (Urbano),060303,Villa Montes,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+060303_2,060303,2,Villamontes (Rural),060303,Villa Montes,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+060401_2,060401,2,Uriondo (Rural),060401,Uriondo,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+060402_2,060402,2,Yunchará (Rural),060402,Yunchará,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+060501_1,060501,1,Villa San Lorenzo (Urbano),060501,San Lorenzo,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+060501_2,060501,2,Villa San Lorenzo (Rural),060501,San Lorenzo,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+060502_2,060502,2,El Puente (Rural),060502,El Puente,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+060601_2,060601,2,Entre Ríos (Rural),060601,Entre Ríos,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070101_1,070101,1,Santa Cruz de la Sierra (Urbano),070101,Santa Cruz de la Sierra,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070101_2,070101,2,Santa Cruz de la Sierra (Rural),070101,Santa Cruz de la Sierra,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070102_1,070102,1,Cotoca (Urbano),070102,Cotoca,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070102_2,070102,2,Cotoca (Rural),070102,Cotoca,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070103_2,070103,2,Porongo (Rural),070103,Porongo,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070104_1,070104,1,La Guardia (Urbano),070104,La Guardia,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070104_2,070104,2,La Guardia (Rural),070104,La Guardia,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070105_1,070105,1,El Torno (Urbano),070105,El Torno,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070105_2,070105,2,El Torno (Rural),070105,El Torno,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070201_1,070201,1,Warnes (Urbano),070201,Warnes,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070201_2,070201,2,Warnes (Rural),070201,Warnes,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070202_1,070202,1,Okinawa Uno (Urbano),070202,Okinawa Uno,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070202_2,070202,2,Okinawa Uno (Rural),070202,Okinawa Uno,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070301_1,070301,1,San Ignacio de Velasco (Urbano),070301,San Ignacio de Velasco,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070301_2,070301,2,San Ignacio de Velasco (Rural),070301,San Ignacio de Velasco,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070302_1,070302,1,San Miguel de Velasco (Urbano),070302,San Miguel de Velasco,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070302_2,070302,2,San Miguel de Velasco (Rural),070302,San Miguel de Velasco,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070303_2,070303,2,San Rafael (Rural),070303,San Rafael,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070401_1,070401,1,Buena Vista (Urbano),070401,Buena Vista,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070401_2,070401,2,Buena Vista (Rural),070401,Buena Vista,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070402_1,070402,1,San Carlos (Urbano),070402,San Carlos,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070402_2,070402,2,San Carlos (Rural),070402,San Carlos,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070403_1,070403,1,Yapacaní (Urbano),070403,Yapacaní,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070403_2,070403,2,Yapacaní (Rural),070403,Yapacaní,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070404_1,070404,1,San Juan de Yapacaní (Urbano),070404,San Juan,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070404_2,070404,2,San Juan de Yapacaní (Rural),070404,San Juan,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070501_1,070501,1,San José de Chiquitos (Urbano),070501,San José de Chiquitos,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070501_2,070501,2,San José de Chiquitos (Rural),070501,San José de Chiquitos,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070502_1,070502,1,Pailón (Urbano),070502,Pailón,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070502_2,070502,2,Pailón (Rural),070502,Pailón,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070503_1,070503,1,Roboré (Urbano),070503,Roboré,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070503_2,070503,2,Roboré (Rural),070503,Roboré,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070601_1,070601,1,Portachuelo (Urbano),070601,Portachuelo,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070601_2,070601,2,Portachuelo (Rural),070601,Portachuelo,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070602_1,070602,1,Santa Rosa del Sara (Urbano),070602,Santa Rosa del Sara,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070602_2,070602,2,Santa Rosa del Sara (Rural),070602,Santa Rosa del Sara,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070603_2,070603,2,Colpa Bélgica (Rural),070603,Colpa Bélgica,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070701_2,070701,2,Lagunillas (Rural),070701,Lagunillas,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070702_1,070702,1,Charagua (Urbano),070702,Charagua (Autonomía Guarani Charagua Iyambae),EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070702_2,070702,2,Charagua (Rural),070702,Charagua (Autonomía Guarani Charagua Iyambae),EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070703_2,070703,2,Cabezas (Rural),070703,Cabezas,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070704_1,070704,1,Cuevo (Urbano),070704,Cuevo,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070704_2,070704,2,Cuevo (Rural),070704,Cuevo,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070705_2,070705,2,Gutiérrez (Rural),070705,Gutierrez (Autonomía Indígena Kereimba Iyaambae),EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070706_1,070706,1,Camiri (Urbano),070706,Camiri,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070706_2,070706,2,Camiri (Rural),070706,Camiri,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070707_1,070707,1,Boyuibe (Urbano),070707,Boyuibe,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070707_2,070707,2,Boyuibe (Rural),070707,Boyuibe,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070801_1,070801,1,Vallegrande (Urbano),070801,Vallegrande,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070801_2,070801,2,Vallegrande (Rural),070801,Vallegrande,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070802_2,070802,2,Trigal (Rural),070802,Trigal,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070803_2,070803,2,Moro Moro (Rural),070803,Moromoro,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070804_2,070804,2,Postrer Valle (Rural),070804,Postrervalle,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070805_2,070805,2,Pucará (Rural),070805,Pucará,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070901_1,070901,1,Samaipata (Urbano),070901,Samaipata,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070901_2,070901,2,Samaipata (Rural),070901,Samaipata,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070902_2,070902,2,Pampa Grande (Rural),070902,Pampagrande,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070903_1,070903,1,Mairana (Urbano),070903,Mairana,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070903_2,070903,2,Mairana (Rural),070903,Mairana,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+070904_2,070904,2,Quirusillas (Rural),070904,Quirusillas,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+071001_1,071001,1,Montero (Urbano),071001,Montero,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+071001_2,071001,2,Montero (Rural),071001,Montero,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+071002_1,071002,1,Gral. Saavedra (Urbano),071002,General Saavedra,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+071002_2,071002,2,Gral. Saavedra (Rural),071002,General Saavedra,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+071003_1,071003,1,Mineros (Urbano),071003,Mineros,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+071003_2,071003,2,Mineros (Rural),071003,Mineros,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+071004_1,071004,1,Fernández Alonso (Urbano),071004,Fernández Alonso,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+071004_2,071004,2,Fernández Alonso (Rural),071004,Fernández Alonso,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+071005_1,071005,1,San Pedro (Urbano),071005,San Pedro,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+071005_2,071005,2,San Pedro (Rural),071005,San Pedro,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+071101_1,071101,1,Concepción (Urbano),071101,Concepción,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+071101_2,071101,2,Concepción (Rural),071101,Concepción,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+071102_1,071102,1,San Javier (Urbano),071102,San Javier,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+071102_2,071102,2,San Javier (Rural),071102,San Javier,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+071103_2,071103,2,San Ramón (Rural),071103,San Ramón,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+071104_1,071104,1,San Julián (Urbano),071104,San Julián,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+071104_2,071104,2,San Julián (Rural),071104,San Julián,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+071105_2,071105,2,San Antonio de Lomerío (Rural),071105,San Antonio de Lomerío,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+071106_2,071106,2,Cuatro Cañadas (Rural),071106,Cuatro Cañadas,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+071201_1,071201,1,San Matías (Urbano),071201,San Matías,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+071201_2,071201,2,San Matías (Rural),071201,San Matías,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+071301_1,071301,1,Comarapa (Urbano),071301,Comarapa,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+071301_2,071301,2,Comarapa (Rural),071301,Comarapa,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+071302_2,071302,2,Saipina (Rural),071302,Saipina,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+071401_1,071401,1,Puerto Suárez (Urbano),071401,Puerto Suárez,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+071401_2,071401,2,Puerto Suárez (Rural),071401,Puerto Suárez,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+071402_1,071402,1,Puerto Quijarro (Urbano),071402,Puerto Quijarro,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+071402_2,071402,2,Puerto Quijarro (Rural),071402,Puerto Quijarro,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+071403_1,071403,1,Carmen Rivero Tórrez (Urbano),071403,El Carmen Rivero Tórrez,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+071403_2,071403,2,Carmen Rivero Tórrez (Rural),071403,El Carmen Rivero Tórrez,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+071501_1,071501,1,Ascensión de Guarayos (Urbano),071501,Ascensión de Guarayos,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+071501_2,071501,2,Ascensión de Guarayos (Rural),071501,Ascensión de Guarayos,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+071502_1,071502,1,Urubichá (Urbano),071502,Urubichá,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+071502_2,071502,2,Urubichá (Rural),071502,Urubichá,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+071503_2,071503,2,El Puente (Rural),071503,El Puente,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+080101_1,080101,1,Trinidad (Urbano),080101,Trinidad,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+080101_2,080101,2,Trinidad (Rural),080101,Trinidad,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+080102_2,080102,2,San Javier (Rural),080102,San Javier,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+080201_1,080201,1,Riberalta (Urbano),080201,Riberalta,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+080201_2,080201,2,Riberalta (Rural),080201,Riberalta,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+080202_1,080202,1,Guayaramerín (Urbano),080202,Guayaramerín,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+080202_2,080202,2,Guayaramerín (Rural),080202,Guayaramerín,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+080301_1,080301,1,Reyes (Urbano),080301,Reyes,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+080301_2,080301,2,Reyes (Rural),080301,Reyes,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+080302_1,080302,1,San Borja (Urbano),080302,San Borja,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+080302_2,080302,2,San Borja (Rural),080302,San Borja,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+080303_1,080303,1,Santa Rosa (Urbano),080303,Santa Rosa,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+080303_2,080303,2,Santa Rosa (Rural),080303,Santa Rosa,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+080304_1,080304,1,Rurrenabaque (Urbano),080304,Puerto Menor de Rurrenabaque,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+080304_2,080304,2,Rurrenabaque (Rural),080304,Puerto Menor de Rurrenabaque,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+080401_1,080401,1,Santa Ana de Yacuma (Urbano),080401,Santa Ana,EXACT_SPATIAL,Maps/centros_poblados.zip + SDSN 343,"Ciudad Santa Ana de Yacuma (COD_BD_CEN 08040101001000) verificada dentro de 080401 a 111,47 km del límite con 080901 TIOC-TIM.",HIGH
+080401_2,080401,2,Santa Ana de Yacuma (Rural),080401,Santa Ana,INFERRED_ADMINISTRATIVE,CPV2001 343M + fondos_cantones_geo.geojson + SDSN 343,"Todos los cantones históricos de Santa Ana (Santa Ana 99,6%; José A. de Palacios 78,5% área / 87,4% pob. 2001) tienen mayoría en 080401 Santa Ana.",HIGH
+080402_2,080402,2,Exaltación (Rural),080402,Exaltación,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+080501_1,080501,1,San Ignacio (Urbano),080501,San Ignacio,EXACT_SPATIAL,Maps/centros_poblados.zip + SDSN 343,"Ciudad San Ignacio de Moxos (COD_BD_CEN 08050101025007) verificada dentro de 080501 a 14,93 km del límite con 080901 TIOC-TIM.",HIGH
+080501_2,080501,2,San Ignacio (Rural),080501,San Ignacio,INFERRED_ADMINISTRATIVE,CPV2001 343M + fondos_cantones_geo.geojson + SDSN 343,San Ignacio rural (excluyendo cantón P06C=3 asignado a TIM) asignado íntegro a 080501 San Ignacio.,HIGH
+080501_2_TIOC_TIM,080501,2,San Ignacio (Rural) [TIOC_TIM],080901,TIOC-Territorio Indígena Multiétnico,INFERRED_ADMINISTRATIVE,CPV2001 343M + fondos_cantones_geo.geojson + SDSN 343,"San Ignacio cantón P06C=3 (1.774 hab., 31,3% lengua indígena nativa, vs. 2.013 en CPV2001 343M) asignado íntegro a 080901 TIOC-TIM (autorizado por supervisor).",HIGH
+080601_2,080601,2,Loreto (Rural),080601,Loreto,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+080602_2,080602,2,San Andrés (Rural),080602,San Andrés,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+080701_1,080701,1,San Joaquín (Urbano),080701,San Joaquín,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+080701_2,080701,2,San Joaquín (Rural),080701,San Joaquín,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+080702_1,080702,1,San Ramón (Urbano),080702,San Ramón,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+080702_2,080702,2,San Ramón (Rural),080702,San Ramón,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+080703_2,080703,2,Puerto Siles (Rural),080703,Puerto Siles,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+080801_1,080801,1,Magdalena (Urbano),080801,Magdalena,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+080801_2,080801,2,Magdalena (Rural),080801,Magdalena,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+080802_2,080802,2,Baures (Rural),080802,Baures,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+080803_2,080803,2,Huacaraje (Rural),080803,Huacaraje,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+090101_1,090101,1,Cobija (Urbano),090101,Cobija,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+090101_2,090101,2,Cobija (Rural),090101,Cobija,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+090102_2,090102,2,Porvenir (Rural),090102,Porvenir,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+090103_2,090103,2,Bolpebra (Rural),090103,Bolpebra,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+090104_2,090104,2,Bella Flor (Rural),090104,Bella Flor,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+090201_2,090201,2,Puerto Rico (Rural),090201,Puerto Rico,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+090202_2,090202,2,San Pedro (Rural),090202,San Pedro,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+090203_2,090203,2,Filadelfia (Rural),090203,Filadelfia,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+090301_2,090301,2,Puerto Gonzalo Moreno (Rural),090301,Puerto Gonzalo Moreno,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+090302_2,090302,2,San Lorenzo (Rural),090302,San Lorenzo,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+090303_2,090303,2,Sena (Rural),090303,Sena,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+090401_2,090401,2,Santa Rosa (Rural),090401,Santa Rosa,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+090402_2,090402,2,Ingavi (Rural),090402,Ingavi,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+090501_2,090501,2,Nueva Esperanza (Rural),090501,Nueva Esperanza,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+090502_2,090502,2,Villa Nueva (Loma Alta) (Rural),090502,Villa Nueva,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH
+090503_2,090503,2,Santos Mercado (Rural),090503,Santos Mercado,EXACT_CODE,Maps/SDSN_Límites_Municipales_Bolivia_2026.zip + C06,Municipio no escindido entre 339 y 343.,HIGH

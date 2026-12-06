@@ -1,0 +1,20 @@
+{
+  "version": "1.1.0",
+  "data_version": "1.1.0-rc.5",
+  "status": "accepted_with_qualifications",
+  "accepted_date": "2026-12-06",
+  "published_date": null,
+  "data_schema": "c15-canonical-v1",
+  "public_redistribution": "SDSN_CC_BY_4_0_DOCUMENTED_OTHER_SOURCE_TERMS_APPLY",
+  "presentation_revision": "citation.2",
+  "project_status": "ACTIVE",
+  "project_closed": false,
+  "contract_number": 15,
+  "contract_status": "CLOSED — ACCEPTED WITH QUALIFICATIONS",
+  "development_milestone": "COMPLETE",
+  "supervisor_release_authorization": "GRANTED_SUBJECT_TO_APPLICABLE_RIGHTS_AND_VERIFIED_HOSTING",
+  "metadata_revision": "project-active.1",
+  "additional_development_authorized": false,
+  "T20": "PASS",
+  "rights_resolution_date": "2026-12-06"
+}

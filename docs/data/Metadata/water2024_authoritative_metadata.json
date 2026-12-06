@@ -1,0 +1,15 @@
+{
+  "dictionary_sha256": "a0b2eaaf6c96d954f6c081cee704f217ac217fab355448eb8bf8cd4b80dc1f87",
+  "variable_xml": "<variable>\n              <name>V07_AGUAPRO</name>\n              <alias>AGUAORIG</alias>\n              <label>7. Principalmente, el agua que usan en la vivienda proviene de:</label>\n              <group>SERVICIOS</group>\n              <fieldSize>2</fieldSize>\n              <range>\n                <rangeItemType>4</rangeItemType>\n                <rangeMin>1</rangeMin>\n                <rangeMax>9</rangeMax>\n              </range>\n              <notappl>0</notappl>\n              <missing>10</missing>\n              <tag>9</tag>\n              <valueLabels>\n                <valueLabelElement>\n                  <value>1</value>\n                  <label>Cañería de red</label>\n                </valueLabelElement>\n                <valueLabelElement>\n                  <value>2</value>\n                  <label>Pileta pública</label>\n                </valueLabelElement>\n                <valueLabelElement>\n                  <value>3</value>\n                  <label>Cosecha de agua de lluvia</label>\n                </valueLabelElement>\n                <valueLabelElement>\n                  <value>4</value>\n                  <label>Pozo excavado o perforado con bomba</label>\n                </valueLabelElement>\n                <valueLabelElement>\n                  <value>5</value>\n                  <label>Pozo no protegido o sin bomba</label>\n                </valueLabelElement>\n                <valueLabelElement>\n                  <value>6</value>\n                  <label>Manantial o vertiente protegida</label>\n                </valueLabelElement>\n                <valueLabelElement>\n                  <value>7</value>\n                  <label>Río, acequia o vertiente no protegida</label>\n                </valueLabelElement>\n                <valueLabelElement>\n                  <value>8</value>\n                  <label>Carro repartidor (aguatero)</label>\n                </valueLabelElement>\n                <valueLabelElement>\n                  <value>9</value>\n                  <label>Otro</label>\n                </valueLabelElement>\n              </valueLabels>\n              <datasetID />\n              <filename>.\\cen24014.rbf</filename>\n              <varDicChoice>\n                <datasetType>PCK</datasetType>\n                <datasetSize>4</datasetSize>\n              </varDicChoice>\n            </variable>\n            ",
+  "labels": {
+    "1": "Cañería de red",
+    "2": "Pileta pública",
+    "3": "Cosecha de agua de lluvia",
+    "4": "Pozo excavado o perforado con bomba",
+    "5": "Pozo no protegido o sin bomba",
+    "6": "Manantial o vertiente protegida",
+    "7": "Río, acequia o vertiente no protegida",
+    "8": "Carro repartidor (aguatero)",
+    "9": "Otro"
+  }
+}

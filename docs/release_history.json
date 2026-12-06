@@ -1,0 +1,124 @@
+[
+  {
+    "version": "1.1.0",
+    "date": "2026-12-06",
+    "title_es": "Observatorio censal de Bolivia",
+    "title_en": "Bolivia Census Observatory",
+    "changes_es": [
+      "Licencia municipal SDSN CC BY 4.0 verificada contra la fuente oficial y las 343 geometrías aceptadas; T20 PASS. Atribución, modificaciones y evidencia incorporadas a la documentación descargable. Datos científicos sin cambios.",
+      "Geo4Bolivia destacado como referencia cartográfica principal; cita oficial archivada, reconocimiento a Carlos Méndez y QuaRCS Lab y atribución SDSN incorporados a documentación y descargas. La licencia SDSN se documenta en la adenda de derechos.",
+      "El supervisor acepta v1.1.0 y cierra exclusivamente el Contrato 15 con salvedades. El proyecto permanece ACTIVO como infraestructura científica permanente y evolutiva. No se inicia el Contrato 16 ni se autoriza desarrollo adicional. La publicación manual está autorizada bajo derechos de redistribución aplicables y requisitos de alojamiento verificados; T20 PASS: licencia SDSN documentada.",
+      "Publicación completa conservando docs/, todos los mapas y descargas; archivos grandes gestionados con Git LFS.",
+      "Enlaces directos Shapefile corregidos para las tres arquitecturas, conservando los archivos geográficos originales.",
+      "Cita APA 7 completa en un recuadro superior visible, con botón para copiar e interfaz bilingüe.",
+      "Pestaña Actualizaciones restaurada; historial bilingüe sincronizado con cada publicación.",
+      "Recuperación censal histórica y preservación de las 127 medidas C14, con sus definiciones, universos, componentes, procedencia y calificaciones científicas.",
+      "Concordancias territoriales complementarias para unidades no resueltas; conservación de asignaciones aceptadas y una armonización operativa por arquitectura.",
+      "Correcciones semánticas versionadas; recuperación de 36.036 celdas históricas desde componentes preservados y mantenimiento de las exclusiones justificadas.",
+      "Consolidación de alias equivalentes: 297 variables públicas, 34 temas ordenados por idioma, modalidades de conteo/porcentaje agrupadas y clasificación temática corregida.",
+      "Disponibilidad dinámica por año, sexo y modalidad; AMC 1976–2024 y municipios 1992–2024.",
+      "Leyendas conjuntas comparables, conteos logarítmicos, porcentajes lineales y diferencias de sexo con asinh simétrica, colores de signo, cero neutral y faltantes diferenciados.",
+      "Series nacionales y territoriales simultáneas, referencias por componentes agregados, continuidad defendible y discontinuidades conceptuales explícitas, sin interpolación.",
+      "Índice educativo de años aproximados, adaptado a Bolivia y claramente diferenciado de los años observados efectivamente aprobados.",
+      "Proxy de cuidado del hogar por sexo, con conteos, porcentajes y limitaciones históricas explícitas; no se presenta como medición directa del trabajo de cuidado.",
+      "Explorador compacto con mapa, gráfico y rankings Top/Bottom 10 completos; interfaz bilingüe y móvil adaptable, conservando el arte y la identidad original.",
+      "Limpiar conserva zoom, desplazamiento y posición de página; Restaurar controla el encuadre.",
+      "Descargas completas, mapas de alta resolución, diccionarios, concordancias, procedencia y paquete reproducible portable; acceso directo al Observatorio desde la raíz.",
+      "Publicación definitiva de versión y cita; datos científicos conservan su linaje."
+    ],
+    "changes_en": [
+      "SDSN municipal CC BY 4.0 license verified against the official source and all 343 accepted geometries; T20 PASS. Attribution, modifications and evidence added to downloadable documentation. Scientific data unchanged.",
+      "Geo4Bolivia identified as the primary cartographic reference; archived official citation, Carlos Méndez and QuaRCS Lab acknowledgment and SDSN attribution added to documentation and downloads. SDSN licensing is documented in the rights addendum.",
+      "The supervisor accepts v1.1.0 and closes Contract 15 only, with qualifications. The project remains ACTIVE as permanent, evolving scientific infrastructure. Contract 16 is not initiated and no additional development is authorized. Manual publication is authorized subject to applicable redistribution rights and verified hosting requirements; T20 PASS: SDSN license documented.",
+      "Complete publication preserving docs/, all maps and downloads; large files managed with Git LFS.",
+      "Direct Shapefile links corrected for all three architectures, preserving original geographic files.",
+      "Full APA 7 citation in a visible top box, with a copy button and bilingual interface.",
+      "Updates tab restored; bilingual history synchronized with each publication.",
+      "Historical census recovery and preservation of all 127 C14 measures, definitions, universes, components, provenance and scientific qualifications.",
+      "Supplementary territorial correspondences for unresolved units, accepted-assignment preservation and one operational harmonization per architecture.",
+      "Versioned semantic corrections; restoration of 36,036 historical cells from preserved components; justified exclusions retained.",
+      "Equivalent alias consolidation into 297 public variables and 34 language-sorted themes; grouped count/percentage modalities and corrected thematic classification.",
+      "Data-driven year/sex/modality availability; AMC 1976–2024, municipalities 1992–2024.",
+      "Comparable pooled legends, logarithmic counts, linear percentages and symmetric asinh sex differences with signed colors, neutral zero and separate missing observations.",
+      "Simultaneous national/territorial series, component-based national references, defensible continuity and documented conceptual boundaries, without interpolation.",
+      "Bolivia-adapted approximate-years educational attainment index, distinguished from observed completed schooling years.",
+      "Sex-disaggregated household-care proxy with counts, percentages and explicit historical limitations; no claim of directly measuring unpaid care.",
+      "Compact map/chart/complete Top and Bottom 10 explorer; bilingual responsive interface; original Bolivia artwork and identity preserved.",
+      "Clear preserves zoom, pan and page position; Reset independently restores the viewport.",
+      "Complete downloads, high-resolution maps, dictionaries, crosswalks, provenance and portable reproducible research; root URL opens the Observatory directly.",
+      "Stable release metadata and citation; scientific data lineage remains unchanged."
+    ]
+  },
+  {
+    "version": null,
+    "date": "2026-11-28",
+    "title_es": "Observatorio censal integrado",
+    "title_en": "Integrated census observatory",
+    "changes_es": [
+      "Tres paneles con 255 conteos, 69 tasas derivadas y 193 indicadores del visor; revisión posterior documenta inconsistencias residenciales."
+    ],
+    "changes_en": [
+      "Three panels with 255 counts, 69 derived rates and 193 viewer indicators; later review documents residential inconsistencies."
+    ]
+  },
+  {
+    "version": null,
+    "date": "2026-11-28",
+    "title_es": "Diccionario y motor censal",
+    "title_en": "Census dictionary and processing engine",
+    "changes_es": [
+      "Auditoría de códigos de cinco censos, diccionario canónico y lector binario en Python."
+    ],
+    "changes_en": [
+      "Five-census code audit, canonical dictionary and Python binary reader."
+    ]
+  },
+  {
+    "version": null,
+    "date": "2026-11-28",
+    "title_es": "Tres arquitecturas territoriales",
+    "title_en": "Three geographic architectures",
+    "changes_es": [
+      "Doce diccionarios indivisibles y panel 343 integrado con AMC y 339."
+    ],
+    "changes_en": [
+      "Twelve indivisible crosswalks and 343 panel integrated with AMC and 339."
+    ]
+  },
+  {
+    "version": null,
+    "date": "2026-11-27",
+    "title_es": "Estabilidad visual del panel AMC",
+    "title_en": "AMC panel layout stability",
+    "changes_es": [
+      "Corrección del desplazamiento vertical entre ondas e idiomas del panel AMC."
+    ],
+    "changes_en": [
+      "Correction of vertical movement between waves and languages in the AMC panel."
+    ]
+  },
+  {
+    "version": null,
+    "date": "2026-11-27",
+    "title_es": "Interacción y diseño municipal",
+    "title_en": "Municipal interaction and design",
+    "changes_es": [
+      "Selección, rankings, diseño adaptable y escala continua logarítmica autorizada."
+    ],
+    "changes_en": [
+      "Selection, rankings, responsive design and authorized continuous logarithmic scale."
+    ]
+  },
+  {
+    "version": null,
+    "date": "2026-11-27",
+    "title_es": "Geografía histórica 1976 y áreas comunes",
+    "title_en": "1976 historical geography and common areas",
+    "changes_es": [
+      "Reconstrucción territorial y panel de 290 AMC; componentes exactos, estimados y pendientes documentados."
+    ],
+    "changes_en": [
+      "Territorial reconstruction and 290 common-area panel; documented exact, estimated and unresolved components."
+    ]
+  }
+]
